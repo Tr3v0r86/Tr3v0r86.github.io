@@ -1072,7 +1072,7 @@
       "links": [
         {
           "label": "View source",
-          "href": "https://github.com/Tr3v0r86/trevos-esp32-s3-knob/tree/main/apps/pomodoist"
+          "href": "https://github.com/Tr3v0r86/trevos/tree/main/apps/pomodoist"
         },
         {
           "label": "Explore TrevOS",
@@ -2221,7 +2221,7 @@
       "links": [
         {
           "label": "View source",
-          "href": "https://github.com/Tr3v0r86/trevos-esp32-s3-knob"
+          "href": "https://github.com/Tr3v0r86/trevos"
         },
         {
           "label": "Explore Pomodoist",
@@ -2233,7 +2233,7 @@
         },
         {
           "label": "Design system",
-          "href": "https://github.com/Tr3v0r86/trevos-esp32-s3-knob/tree/main/design"
+          "href": "https://github.com/Tr3v0r86/trevos/tree/main/design"
         }
       ]
     },
@@ -2313,7 +2313,7 @@
       "links": [
         {
           "label": "View source",
-          "href": "https://github.com/Tr3v0r86/trevos-esp32-s3-knob/tree/main/apps/cal"
+          "href": "https://github.com/Tr3v0r86/trevos/tree/main/apps/cal"
         },
         {
           "label": "Explore TrevOS",

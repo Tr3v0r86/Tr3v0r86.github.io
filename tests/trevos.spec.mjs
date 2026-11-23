@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 
 test('TrevOS and both independent apps expose their source and label visual evidence',async({page})=>{
- const repo='https://github.com/Tr3v0r86/trevos-esp32-s3-knob';
+ const repo='https://github.com/Tr3v0r86/trevos';
  for(const [slug,source] of [['trevos',repo],['pomodoist',repo+'/tree/main/apps/pomodoist'],['cal',repo+'/tree/main/apps/cal']]){
   await page.goto('/work/'+slug+'/');
   await expect(page.locator('main a').filter({hasText:/source/i})).toHaveAttribute('href',source);
