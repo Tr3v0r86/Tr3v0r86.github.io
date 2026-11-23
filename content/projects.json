@@ -22,7 +22,8 @@
     "esp32-experiments",
     "trips",
     "custom-media-databank",
-    "minutes"
+    "minutes",
+    "daybook"
   ],
   "projects": [
     {
@@ -2053,7 +2054,7 @@
       "order": 3,
       "featured": true,
       "collectionFrame": "photo",
-      "summary": "I wanted my plan within sight without opening another laptop tab or reaching for my phone. TrevOS puts that idea on a small desk puck: turn the dial, choose a task, and stay with it. Built for the Waveshare ESP32-S3-Knob-Touch-LCD-1.8 hardware family, its shared shell and design system host Pomodoist for Todoist focus sessions and Cal for a calendar glance. Makers can build the whole device or adapt one app.",
+      "summary": "I wanted my plan within sight without opening another laptop tab or reaching for my phone. TrevOS puts that idea on small desk hardware and runs on two boards: the Waveshare ESP32-S3-Knob-Touch-LCD-1.8, a round dial puck where you turn, choose a task and stay with it, and the ESP32-S3-RLCD-4.2 desk display, Daybook. Its shared shell and design system host Pomodoist for Todoist focus sessions and Cal for a calendar glance. Makers can build the whole device or adapt one app.",
       "cover": {
         "src": "/media/trevos-product-concept-1536-d674f8d2f2.webp",
         "width": 1536,
@@ -2230,6 +2231,10 @@
         {
           "label": "Explore Cal",
           "href": "/work/cal/"
+        },
+        {
+          "label": "Explore Daybook",
+          "href": "/work/daybook/"
         },
         {
           "label": "Design system",
@@ -2591,6 +2596,116 @@
         }
       ],
       "links": []
+    },
+    {
+      "slug": "daybook",
+      "title": "Daybook",
+      "descriptor": "A paper-like desk screen for the day's calendar and big tasks",
+      "role": "Product design, firmware",
+      "status": "Hardware/software prototype",
+      "dateLabel": "2026 \u2014 in daily use",
+      "order": 20,
+      "featured": true,
+      "collectionFrame": "screen",
+      "collectionTint": "plum",
+      "summary": "Daybook is a black-and-white desk display that answers two questions without opening a laptop: what is left of today, and which tasks matter most. The left column shows a rolling seven hours of the calendar, with the meeting in progress filled in and counting down. The right side lists high-priority Todoist tasks first, through a filter that keeps recurring chores off the desk. It runs TrevOS on the Waveshare ESP32-S3-RLCD-4.2, a 4.2-inch reflective screen that needs no backlight, and only ever reads Todoist.",
+      "cover": {
+        "src": "/media/daybook-home-1037-1200-14abe3abd1.webp",
+        "width": 1200,
+        "height": 900,
+        "variants": [
+          {
+            "src": "/media/daybook-home-1037-400-e21ea605c5.webp",
+            "width": 400,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/daybook-home-1037-800-bd0648e1e2.webp",
+            "width": 800,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/daybook-home-1037-1200-14abe3abd1.webp",
+            "width": 1200,
+            "type": "image/webp"
+          }
+        ],
+        "alt": "Daybook Home at 10:37 on a black-and-white 400 by 300 screen. A calendar column on the left shows hour blocks, with the Design review meeting filled in beside a now line. On the right, two priority tasks are marked first, then an Also today list of two more tasks.",
+        "caption": "Home at 10:37 · rendered in the desktop simulator from invented tasks",
+        "textEquivalent": "Desktop-simulator render of the Home screen at 10:37 on a 400 by 300 one-bit screen. Left: a calendar column from 09 to 15 with blocks for Creative work, Design review (filled, at the now line), Lunch break and Reading hour. Right: tasks Draft the next chapter and Sketch a small idea marked first, then Also today with Read a few pages and Water the plants. Footer: 4 tasks, 3 focus blocks done. All tasks and events are invented."
+      },
+      "gallery": [
+        {
+          "src": "/media/daybook-home-1140-1200-50b1c6ff6a.webp",
+          "width": 1200,
+          "height": 900,
+          "variants": [
+            {
+              "src": "/media/daybook-home-1140-400-4a52390bbd.webp",
+              "width": 400,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/daybook-home-1140-800-fcbffa6881.webp",
+              "width": 800,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/daybook-home-1140-1200-50b1c6ff6a.webp",
+              "width": 1200,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Daybook Home at 11:40, between meetings. The calendar column shows the Design review block above a now line, then a Lunch break block counting down to one hour twenty minutes. The task list again shows two priority tasks first, then Also today.",
+          "caption": "Home at 11:40 · rendered in the desktop simulator from invented tasks",
+          "layout": "wide",
+          "textEquivalent": "Desktop-simulator render of Home at 11:40. Calendar column: Design review, a now line, then Lunch break labelled 1h 20m, Reading hour at 14:00. Task list: Draft the next chapter and Sketch a small idea first, then Also today with Read a few pages and Water the plants. All tasks and events are invented."
+        },
+        {
+          "src": "/media/daybook-focus-1200-8c6e04aa5b.webp",
+          "width": 1200,
+          "height": 900,
+          "variants": [
+            {
+              "src": "/media/daybook-focus-400-302f2b3d01.webp",
+              "width": 400,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/daybook-focus-800-f087de409d.webp",
+              "width": 800,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/daybook-focus-1200-8c6e04aa5b.webp",
+              "width": 1200,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Daybook Focus time screen with a header bar reading Focus time until 16:30 and 50 min left. A full-width task list shows two priority tasks first, then Also today with a longer list of invented tasks, each with small focus-block circles.",
+          "caption": "Focus time list · rendered in the desktop simulator from invented tasks",
+          "layout": "wide",
+          "textEquivalent": "Desktop-simulator render of Focus time until 16:30, 50 minutes left. Two priority tasks, Draft the next chapter and Sketch a small idea, then an Also today list of seven further invented tasks with focus-block markers. All tasks are invented."
+        }
+      ],
+      "links": [
+        {
+          "label": "View source",
+          "href": "https://github.com/Tr3v0r86/trevos/tree/main/boards/esp32-s3-rlcd-4-2"
+        },
+        {
+          "label": "Explore TrevOS",
+          "href": "/work/trevos/"
+        },
+        {
+          "label": "Explore Pomodoist",
+          "href": "/work/pomodoist/"
+        },
+        {
+          "label": "Explore Cal",
+          "href": "/work/cal/"
+        }
+      ]
     }
   ]
 }
