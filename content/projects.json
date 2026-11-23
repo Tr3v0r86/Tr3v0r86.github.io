@@ -2048,7 +2048,7 @@
     {
       "slug": "trevos",
       "title": "TrevOS",
-      "descriptor": "A focus device for the desk, built around a physical dial",
+      "descriptor": "A small OS for focus devices on the desk, from a dial to a paper-like screen",
       "status": "Hardware/software prototype",
       "role": "Firmware, interaction design and design system",
       "order": 3,
