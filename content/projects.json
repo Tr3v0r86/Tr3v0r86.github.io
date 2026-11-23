@@ -2600,41 +2600,65 @@
     {
       "slug": "daybook",
       "title": "Daybook",
-      "descriptor": "A paper-like desk screen for the day's calendar and big tasks",
+      "descriptor": "A paper-like desk screen for Google Calendar and Todoist",
       "role": "Product design, firmware",
       "status": "Hardware/software prototype",
-      "dateLabel": "2026 \u2014 in daily use",
+      "dateLabel": "2026 — in daily use",
       "order": 20,
       "featured": true,
-      "collectionFrame": "screen",
-      "collectionTint": "plum",
-      "summary": "Daybook is a black-and-white desk display that answers two questions without opening a laptop: what is left of today, and which tasks matter most. The left column shows a rolling seven hours of the calendar, with the meeting in progress filled in and counting down. The right side lists high-priority Todoist tasks first, through a filter that keeps recurring chores off the desk. It runs TrevOS on the Waveshare ESP32-S3-RLCD-4.2, a 4.2-inch reflective screen that needs no backlight, and only ever reads Todoist.",
+      "collectionFrame": "photo",
+      "summary": "Daybook is a black-and-white desk display that answers two questions without opening a laptop: what is left of today, and which tasks matter most. The left column shows a rolling seven hours of Google Calendar, with the meeting in progress filled in and counting down. The right side lists high-priority Todoist tasks first, filtered so recurring chores stay off the desk. It runs TrevOS on the Waveshare ESP32-S3-RLCD-4.2, a 4.2-inch reflective screen with no backlight. I plan to open-source it so anyone can build their own.",
       "cover": {
-        "src": "/media/daybook-home-1037-1200-14abe3abd1.webp",
-        "width": 1200,
-        "height": 900,
+        "src": "/media/daybook-device-1600-1cf8f85973.webp",
+        "width": 1600,
+        "height": 1200,
         "variants": [
           {
-            "src": "/media/daybook-home-1037-400-e21ea605c5.webp",
-            "width": 400,
+            "src": "/media/daybook-device-480-2bd9a2f237.webp",
+            "width": 480,
             "type": "image/webp"
           },
           {
-            "src": "/media/daybook-home-1037-800-bd0648e1e2.webp",
-            "width": 800,
+            "src": "/media/daybook-device-960-f2cc4bd657.webp",
+            "width": 960,
             "type": "image/webp"
           },
           {
-            "src": "/media/daybook-home-1037-1200-14abe3abd1.webp",
-            "width": 1200,
+            "src": "/media/daybook-device-1600-1cf8f85973.webp",
+            "width": 1600,
             "type": "image/webp"
           }
         ],
-        "alt": "Daybook Home at 10:37 on a black-and-white 400 by 300 screen. A calendar column on the left shows hour blocks, with the Design review meeting filled in beside a now line. On the right, two priority tasks are marked first, then an Also today list of two more tasks.",
-        "caption": "Home at 10:37 · rendered in the desktop simulator from invented tasks",
-        "textEquivalent": "Desktop-simulator render of the Home screen at 10:37 on a 400 by 300 one-bit screen. Left: a calendar column from 09 to 15 with blocks for Creative work, Design review (filled, at the now line), Lunch break and Reading hour. Right: tasks Draft the next chapter and Sketch a small idea marked first, then Also today with Read a few pages and Water the plants. Footer: 4 tasks, 3 focus blocks done. All tasks and events are invented."
+        "alt": "Daybook standing at a 60 degree angle on a light wood desk, seen from slightly above and to the left. Its black-and-white screen shows a calendar column on the left and a priority task list on the right. A laptop corner, a mug and a notebook sit at the edges.",
+        "caption": "Daybook on a desk · 3D render from the board's published dimensions",
+        "textEquivalent": "3D render of the Daybook board on its black 60 degree stand on a wooden desk, with a closed laptop, a mug and a notebook at the edges. The matte one-bit screen shows the invented Home at 10:37 capture: a calendar column with Design review filled in, and priority tasks Draft the next chapter and Sketch a small idea above an Also today list. USB-C port on the left edge, orange flex tab at the right."
       },
       "gallery": [
+        {
+          "src": "/media/daybook-home-1037-1200-14abe3abd1.webp",
+          "width": 1200,
+          "height": 900,
+          "variants": [
+            {
+              "src": "/media/daybook-home-1037-400-e21ea605c5.webp",
+              "width": 400,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/daybook-home-1037-800-bd0648e1e2.webp",
+              "width": 800,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/daybook-home-1037-1200-14abe3abd1.webp",
+              "width": 1200,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Daybook Home at 10:37 on a black-and-white 400 by 300 screen. A calendar column on the left shows hour blocks, with the Design review meeting filled in beside a now line. On the right, two priority tasks are marked first, then an Also today list of two more tasks.",
+          "caption": "Home at 10:37 · rendered in the desktop simulator from invented tasks",
+          "textEquivalent": "Desktop-simulator render of the Home screen at 10:37 on a 400 by 300 one-bit screen. Left: a calendar column from 09 to 15 with blocks for Creative work, Design review (filled, at the now line), Lunch break and Reading hour. Right: tasks Draft the next chapter and Sketch a small idea marked first, then Also today with Read a few pages and Water the plants. Footer: 4 tasks, 3 focus blocks done. All tasks and events are invented."
+        },
         {
           "src": "/media/daybook-home-1140-1200-50b1c6ff6a.webp",
           "width": 1200,

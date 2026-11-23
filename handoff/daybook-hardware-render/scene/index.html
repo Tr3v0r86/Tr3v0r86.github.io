@@ -1,0 +1,134 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Daybook desk scene</title>
+<style>html,body{margin:0;background:#d8c3a4}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+// Units: millimetres. World: x right, y up, z toward camera. Desk is y=0.
+import * as THREE from 'three';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const W = +new URLSearchParams(location.search).get('w') || 2400, H = Math.round(W * 3 / 4);
+const SCREEN_SRC = '../../../public/media/daybook-home-1037-1200-14abe3abd1.webp';
+const PAPER = [0xC4, 0xC8, 0xBD], INK = [0x1F, 0x23, 0x1E];
+
+const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+renderer.setPixelRatio(1); renderer.setSize(W, H);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xd8c3a4);
+scene.add(new THREE.HemisphereLight(0xfff4e6, 0xb89c78, 0.9));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.4);
+sun.position.set(-260, 300, 160); sun.target.position.set(0, 0, -20);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 5; sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.3;
+Object.assign(sun.shadow.camera, {left: -260, right: 260, top: 260, bottom: -260, near: 50, far: 900});
+scene.add(sun, sun.target);
+
+const mat = (c, r = 0.85, m = 0) => new THREE.MeshStandardMaterial({color: c, roughness: r, metalness: m});
+const shadowed = o => (o.traverse(n => {if (n.isMesh) {n.castShadow = n.receiveShadow = true;}}), o);
+const rbox = (w, h, d, r, material) => shadowed(new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 3, r), material));
+
+// ---- desk: warm matte light wood, procedural grain
+function woodTexture() {
+  const c = document.createElement('canvas'); c.width = 2048; c.height = 2048; const g = c.getContext('2d');
+  g.fillStyle = '#c9a678'; g.fillRect(0, 0, 2048, 2048);
+  let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 900; i++) { // long grain lines along x
+    const y = rnd() * 2048, a = 0.03 + rnd() * 0.07, dark = rnd() < 0.6;
+    g.strokeStyle = dark ? `rgba(120,80,40,${a})` : `rgba(240,215,170,${a})`; g.lineWidth = 0.6 + rnd() * 2.2;
+    g.beginPath(); g.moveTo(0, y); for (let x = 0; x <= 2048; x += 128) g.lineTo(x, y + Math.sin(x * 0.004 + i) * 5 + (rnd() - 0.5) * 2); g.stroke();
+  }
+  for (let i = 1; i < 5; i++) { g.fillStyle = 'rgba(110,75,40,0.10)'; g.fillRect(0, i * 410, 2048, 3); } // plank seams
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 16; return t;
+}
+const desk = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), new THREE.MeshStandardMaterial({map: woodTexture(), roughness: 0.9}));
+desk.rotation.x = -Math.PI / 2; desk.receiveShadow = true; scene.add(desk);
+
+// ---- Daybook: local frame, front face at z=0, +x right, +y up, depth toward -z
+const BLACK = mat(0x121311, 0.55), PLASTIC = mat(0x1a1b1a, 0.7);
+const device = new THREE.Group();
+const MW = 92.5, MH = 69.1, SW = 84.8, SH = 63.6;
+const front = rbox(MW, MH, 3.75, 0.8, BLACK); front.position.z = -3.75 / 2; device.add(front);              // glass + panel stack
+const pcb = rbox(MW - 0.6, MH - 0.6, 1.6, 0.3, mat(0x15241c, 0.6)); pcb.position.z = -3.75 - 0.8; device.add(pcb);
+const plate = rbox(MW, 70.1, 1.2, 0.5, BLACK); plate.position.set(0, -0.5, -3.75 - 1.6 - 0.6); device.add(plate);
+const zBack = -3.75 - 1.6 - 1.2;
+for (const sx of [-1, 1]) for (const sy of [-1, 1]) { // four M2.5 screw heads, hole spacing 85.5 x 62.1
+  const s = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(2.1, 2.1, 1, 24), mat(0x2a2b2a, 0.4, 0.7)));
+  s.rotation.x = Math.PI / 2; s.position.set(sx * 42.75, sy * 31.05 - 0.5, zBack - 0.5); device.add(s);
+}
+const cell = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(9.3, 9.3, 70, 32), mat(0x2b3a52, 0.5, 0.1))); // 18650 in its holder
+cell.rotation.z = Math.PI / 2; cell.position.set(0, -20, zBack - 9.3 + 0.0 - 0.6 + (-0)); device.add(cell);
+const holder = rbox(74, 20, 8, 1, PLASTIC); holder.position.set(0, -20, zBack - 4.2); holder.visible = false; // (cell sits directly on the plate)
+// screen: active area inset 1.5 from left, 2.0 from bottom; extra width = dark strip on the right
+const cx = -MW / 2 + 1.5 + SW / 2, cy = -MH / 2 + 2 + SH / 2;
+const screenMat = new THREE.MeshStandardMaterial({color: 0xffffff, roughness: 0.92, metalness: 0});
+const screen = new THREE.Mesh(new THREE.PlaneGeometry(SW, SH), screenMat); screen.position.set(cx, cy, 0.04); screen.receiveShadow = true; device.add(screen);
+const flex = rbox(1.4, 11, 0.5, 0.2, mat(0xd9732b, 0.6)); flex.position.set(MW / 2 + 0.3, -8, -1.4); device.add(flex);
+// USB-C on the left edge, three buttons on the bottom edge (PWR, BOOT, KEY; 10 mm apart, ~36 mm from the left)
+const usbShell = rbox(1.4, 3.3, 9, 0.8, mat(0x9a9c9e, 0.35, 0.9)); usbShell.position.set(-MW / 2 - 0.3, 6, -4.55); device.add(usbShell);
+const usbSlot = new THREE.Mesh(new THREE.BoxGeometry(0.4, 1.6, 7), mat(0x050505, 1)); usbSlot.position.set(-MW / 2 - 1.05, 6, -4.55); device.add(usbSlot);
+for (let i = 0; i < 3; i++) { const b = rbox(3.2, 1.6, 3.2, 0.4, mat(0xcfcfc8, 0.5)); b.position.set(-MW / 2 + 36 + i * 10, -MH / 2 - 0.6, -4.5); device.add(b); }
+
+// pose: screen plane 60 deg from the desk => tilt back 30 deg from vertical
+device.rotation.x = -Math.PI / 6; device.updateMatrixWorld(true);
+const FOOT_H = 3; device.position.y = FOOT_H + 1.2 - new THREE.Box3().setFromObject(device).min.y; device.updateMatrixWorld(true);
+scene.add(device);
+
+// stand: black foot plate, two side clips on the module edges, and two struts down to the foot
+const wp = (x, y, z) => device.localToWorld(new THREE.Vector3(x, y, z));
+const bb = new THREE.Box3().setFromObject(device);
+const footBack = bb.min.z - 14, footFront = bb.max.z - 6;
+const foot = rbox(MW + 14, FOOT_H, footFront - footBack, 1, BLACK); foot.position.set(0, FOOT_H / 2, (footFront + footBack) / 2); scene.add(foot);
+const strut = (a, b, w, t, material) => { const d = b.clone().sub(a), m = rbox(w, t, d.length(), 0.6, material);
+  m.position.copy(a).add(b).multiplyScalar(0.5); m.lookAt(b); return m; };
+for (const sx of [-1, 1]) {
+  const x = sx * (MW / 2 + 2.2);
+  const clip = rbox(3.2, 40, 12, 0.8, BLACK); clip.position.copy(wp(x, -2, -6)); clip.rotation.copy(device.rotation); scene.add(clip);
+  const top = wp(x, 16, -9), foot2 = new THREE.Vector3(x, FOOT_H, footBack + 6);
+  scene.add(strut(top, foot2, 3.2, 5, BLACK));
+}
+
+// ---- desk props, all at the edges and clear of the screen
+const props = new THREE.Group();
+const lap = new THREE.Group(); // corner of a closed laptop, back left
+const lid = rbox(330, 14, 230, 3, mat(0x9c9fa3, 0.4, 0.75)); lid.position.y = 7; lap.add(lid);
+const base = rbox(326, 3, 226, 1, mat(0x3a3b3d, 0.6, 0.3)); base.position.y = 1.5; lap.add(base);
+lap.position.set(-262, 0, -125); lap.rotation.y = 0.25; props.add(lap);
+const nb = new THREE.Group(); // notebook with a pen, front right
+const cover = rbox(130, 11, 180, 1.5, mat(0x3f5a4b, 0.85)); cover.position.y = 5.5; nb.add(cover);
+const pages = rbox(120, 7.5, 172, 0.4, mat(0xefe7d4, 0.95)); pages.position.set(3, 5.2, 0); nb.add(pages);
+const band = rbox(5, 11.4, 181, 0.5, mat(0x1b1b1b, 0.8)); band.position.set(52, 5.6, 0); nb.add(band);
+const pen = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(3.3, 3.3, 138, 20), mat(0x20252e, 0.4, 0.3)));
+pen.rotation.set(Math.PI / 2, 0, 0.05); pen.rotation.z = 0; pen.position.set(-1, 13.2, 6); pen.rotation.order = 'YXZ'; nb.add(pen);
+const penTip = shadowed(new THREE.Mesh(new THREE.ConeGeometry(3.3, 9, 20), mat(0xc9c9c4, 0.3, 0.8))); penTip.rotation.x = -Math.PI / 2; penTip.position.set(-1, 13.2, 6 + 73.5); nb.add(penTip);
+nb.position.set(190, 0, 72); nb.rotation.y = 0.4; props.add(nb);
+const mug = new THREE.Group(); // mug, back right
+const ceramic = mat(0xe8e4dc, 0.35);
+const body = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(40, 37, 92, 56, 1, true), ceramic)); body.material.side = THREE.DoubleSide; body.position.y = 46; mug.add(body);
+const bottom = shadowed(new THREE.Mesh(new THREE.CylinderGeometry(37, 37, 3, 56), ceramic)); bottom.position.y = 1.5; mug.add(bottom);
+const coffee = new THREE.Mesh(new THREE.CylinderGeometry(37, 35, 1, 56), mat(0x3b2418, 0.25)); coffee.position.y = 80; mug.add(coffee);
+const rim = shadowed(new THREE.Mesh(new THREE.TorusGeometry(39.5, 1.6, 12, 56), ceramic)); rim.rotation.x = Math.PI / 2; rim.position.y = 92; mug.add(rim);
+const handle = shadowed(new THREE.Mesh(new THREE.TorusGeometry(24, 5, 12, 32, Math.PI), ceramic)); handle.rotation.z = -Math.PI / 2; handle.position.set(38, 48, 0); handle.scale.set(0.85, 1, 1); mug.add(handle);
+mug.position.set(185, 0, -160); mug.scale.setScalar(0.85); props.add(mug);
+scene.add(props);
+
+// ---- screen texture: remap the simulator capture to reflective paper/ink, nearest-neighbour
+const img = new Image(); img.src = SCREEN_SRC; await img.decode();
+const cv = document.createElement('canvas'); cv.width = img.naturalWidth; cv.height = img.naturalHeight;
+const g2 = cv.getContext('2d'); g2.drawImage(img, 0, 0); const id = g2.getImageData(0, 0, cv.width, cv.height), d = id.data;
+for (let i = 0; i < d.length; i += 4) { const l = (d[i] * 0.3 + d[i + 1] * 0.59 + d[i + 2] * 0.11) / 255; for (let k = 0; k < 3; k++) d[i + k] = INK[k] + (PAPER[k] - INK[k]) * l; }
+g2.putImageData(id, 0, 0);
+const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.magFilter = THREE.NearestFilter; tex.minFilter = THREE.LinearMipmapLinearFilter; tex.anisotropy = 16;
+screenMat.map = tex; screenMat.needsUpdate = true;
+
+// ---- camera: three-quarter front, slightly above and to the left
+const cam = new THREE.PerspectiveCamera(+(new URLSearchParams(location.search).get('fov') || 24), W / H, 10, 3000);
+const T = new THREE.Vector3(2, 26, -12), az = THREE.MathUtils.degToRad(-24), el = THREE.MathUtils.degToRad(24), dist = +(new URLSearchParams(location.search).get('dist') || 370);
+cam.position.set(T.x + dist * Math.cos(el) * Math.sin(az), T.y + dist * Math.sin(el), T.z + dist * Math.cos(el) * Math.cos(az));
+cam.lookAt(T);
+renderer.render(scene, cam);
+window.__ready = true;
+</script>
