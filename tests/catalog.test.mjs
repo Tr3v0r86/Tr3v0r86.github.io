@@ -23,6 +23,7 @@ test('invalid content fails with an actionable field',()=>{
   [c=>c.projects[0].status='Shipped to thousands',/status/],
   [c=>c.projects.find(p=>p.slug==='learning-and-making').dateLabel='2026',/anonymous/],
   [c=>c.projects.find(p=>p.slug==='learning-and-making').summary='A school at ELC',/anonymous/],
+  [c=>c.projects.find(p=>p.slug==='learning-and-making').links=[{label:'x',href:'https://example.com/'}],/anonymous/],
   [c=>c.projects.pop(),/manifest/],
   [c=>c.projects[0].collectionFrame='poster',/collectionFrame/],
   [c=>c.projects[0].collectionTint='magenta',/collectionTint/],

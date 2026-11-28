@@ -53,7 +53,7 @@ export function validateCatalog(catalog){
   if(p.collectionTint!==undefined&&!['sea','persimmon','cobalt','plum','chartreuse','sky'].includes(p.collectionTint))fail(ctx+'.collectionTint','must be sea, persimmon, cobalt, plum, chartreuse or sky');
   if(p.collectionFrame==='screen'&&p.collectionTint===undefined)fail(ctx+'.collectionTint','required when collectionFrame is screen');
   if(p.slug==='custom-media-databank'&&(p.links.length||/\belc\b|elc\.ac\.th|tauquil|payal/i.test(JSON.stringify(p))))fail(ctx,'databank case must remain anonymous');
-  if(p.slug==='learning-and-making'&&(p.dateLabel||p.links.length||/\belc\b|tauquil|payal|bangkok|elc\.ac\.th/i.test(JSON.stringify(p))))fail(ctx,'school case must remain anonymous and undated');
+  if(p.slug==='learning-and-making'&&(p.dateLabel||p.links.some(l=>l.href!=='https://specifics.trevorcardozo.com/')||/\belc\b|tauquil|payal|bangkok|elc\.ac\.th/i.test(JSON.stringify(p))))fail(ctx,'school case must remain anonymous and undated');
  }
  if(catalog.expectedSlugs.length!==ids.size||catalog.expectedSlugs.some(id=>!ids.has(id)))fail('catalog','release slug manifest differs from projects');
  if(!catalog.projects.some(p=>p.featured))fail('catalog','at least one featured project required');
