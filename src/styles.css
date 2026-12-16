@@ -192,7 +192,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 .site-footer h2,.home .site-footer h2{font-size:clamp(36px,min(4.4vw,7.5vh),68px)}
 }
 
-/* Five versions of the personal system, on the builder's existing case page. */
+/* Six versions of the personal system, on the builder's existing case page. */
 .brain-evolution{margin:0 auto 6rem;max-width:1200px;padding:0 5vw}
 .brain-evolution-intro{max-width:650px;margin-bottom:2rem}
 .brain-evolution h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.12;letter-spacing:-.04em}
