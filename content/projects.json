@@ -953,65 +953,166 @@
           "textEquivalent": "A guiding reference for a workshop culture built on trust, experimentation, sustained practice and learning with other people. The linked source provides the complete rules."
         }
       ],
-      "links": [{"label": "See the full case study", "href": "https://specifics.trevorcardozo.com/"}]
+      "links": [
+        {
+          "label": "See the full case study",
+          "href": "https://specifics.trevorcardozo.com/"
+        }
+      ]
     },
     {
       "slug": "elc-portal",
       "title": "Parent Portal",
-      "descriptor": "Activities, events and calendars in one family portal",
+      "descriptor": "A family app, with a staff editor and database behind it",
       "status": "Live school platform",
-      "role": "Family experience design and web development",
+      "role": "Family experience design, app and database development",
       "order": 7,
       "featured": true,
       "collectionFrame": "screen",
       "collectionTint": "cobalt",
-      "summary": "I designed and built a parent portal around a parent's practical questions: what is happening, what can my child join, and where do I go next? It brings school activities, events, calendars and useful information into one family-facing website, with links to the existing registration systems. My work joins school operations with interface design: organising the information and building a consistent route through it. The mobile views are de-identified for this portfolio.",
+      "summary": "Version 2 turns the parent portal from a website into a phone app with a database behind it. The app answers a parent’s practical questions: what is on this week, what can my child join and where do I go next? One codebase covers iPhone and Android and opens offline. Staff change events and pages in a browser editor, an approver publishes, and the app and calendar feeds update together. Version 1 is the live website. Version 2 is built and tested on my own machine, not yet released.",
       "cover": {
-        "src": "/media/parent-portal-mobile-390.webp",
-        "width": 390,
-        "height": 844,
+        "src": "/media/parent-portal-v2-week-1170.webp",
+        "width": 1170,
+        "height": 2532,
         "variants": [
           {
-            "src": "/media/parent-portal-mobile-390.webp",
+            "src": "/media/parent-portal-v2-week-390.webp",
             "width": 390,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/parent-portal-v2-week-780.webp",
+            "width": 780,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/parent-portal-v2-week-1170.webp",
+            "width": 1170,
             "type": "image/webp"
           }
         ],
-        "alt": "De-identified parent portal on mobile, showing school updates and upcoming events",
-        "caption": "Mobile home · de-identified for this portfolio"
+        "alt": "De-identified parent portal app on a phone, showing today, an open registration and the week ahead",
+        "caption": "Version 2 app · this week · de-identified"
       },
       "gallery": [
         {
-          "src": "/media/parent-portal-calendar-390.webp",
+          "src": "/media/parent-portal-v2-calendar-1170.webp",
+          "width": 1170,
+          "height": 2532,
+          "variants": [
+            {
+              "src": "/media/parent-portal-v2-calendar-390.webp",
+              "width": 390,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/parent-portal-v2-calendar-780.webp",
+              "width": 780,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/parent-portal-v2-calendar-1170.webp",
+              "width": 1170,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "De-identified app calendar with a month grid, audience filters and the chosen day’s event",
+          "caption": "Calendar · month view with audience filters",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/parent-portal-v2-signup-1170.webp",
+          "width": 1170,
+          "height": 2532,
+          "variants": [
+            {
+              "src": "/media/parent-portal-v2-signup-390.webp",
+              "width": 390,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/parent-portal-v2-signup-780.webp",
+              "width": 780,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/parent-portal-v2-signup-1170.webp",
+              "width": 1170,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "De-identified app sign-up screen with one open registration and coming events",
+          "caption": "Sign up · what is open now and what is coming",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/parent-portal-v2-editor-1600.webp",
+          "width": 1600,
+          "height": 1086,
+          "variants": [
+            {
+              "src": "/media/parent-portal-v2-editor-480.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/parent-portal-v2-editor-960.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/parent-portal-v2-editor-1600.webp",
+              "width": 1600,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "De-identified staff editor in a browser, listing calendar events with filters and a confirmed status on each",
+          "caption": "Staff editor · events are saved, approved, then published to the app",
+          "layout": "wide"
+        },
+        {
+          "src": "/media/parent-portal-mobile-390.webp",
           "width": 390,
           "height": 844,
           "variants": [
             {
-              "src": "/media/parent-portal-calendar-390.webp",
+              "src": "/media/parent-portal-mobile-390.webp",
               "width": 390,
               "type": "image/webp"
             }
           ],
-          "alt": "De-identified mobile school calendar with event categories",
-          "caption": "School calendar · de-identified mobile view",
+          "alt": "De-identified parent portal on mobile, showing school updates and upcoming events",
+          "caption": "Version 1 · the live website on a phone",
           "layout": "detail"
         }
       ],
       "links": [],
       "collectionCover": {
-        "src": "/media/parent-portal-mobile-390.webp",
-        "width": 390,
-        "height": 844,
+        "src": "/media/parent-portal-v2-week-1170.webp",
+        "width": 1170,
+        "height": 2532,
         "variants": [
           {
-            "src": "/media/parent-portal-mobile-390.webp",
+            "src": "/media/parent-portal-v2-week-390.webp",
             "width": 390,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/parent-portal-v2-week-780.webp",
+            "width": 780,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/parent-portal-v2-week-1170.webp",
+            "width": 1170,
             "type": "image/webp"
           }
         ],
-        "alt": "De-identified parent portal on mobile, showing school updates and upcoming events",
-        "caption": "Mobile home · de-identified for this portfolio"
-      }
+        "alt": "De-identified parent portal app on a phone, showing today, an open registration and the week ahead",
+        "caption": "Version 2 app · this week · de-identified"
+      },
+      "dateLabel": "Version 1 live · version 2 in testing, December 2026"
     },
     {
       "slug": "pomodoist",

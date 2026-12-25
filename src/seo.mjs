@@ -10,7 +10,7 @@ const descriptions={
  '/work/learning-and-making/':'An alternative middle school and community maker-space concept by Trevor Cardozo, with woodshop and fablab visualisations. A learning model in development.',
  '/work/turnkeep/':'Turnkeep by Trevor Cardozo: a printed tabletop character case with a digital companion. Explore the physical prototype, editable CAD, firmware and build files.',
  '/work/padlano/':'Padlano by Trevor Cardozo: a live padel app for Americano rotations, scoring and shared leagues, alongside sketches for a physical scoring companion.',
- '/work/elc-portal/':'Parent Portal by Trevor Cardozo brings school activities, events, calendars and registration links into one family-facing website.',
+ '/work/elc-portal/':'Parent Portal by Trevor Cardozo: a family app for school activities, events and calendars, with a staff editor and database behind it. Version 2 is in testing.',
  '/work/trevos/':'TrevOS by Trevor Cardozo: a modular desk focus device for the Waveshare ESP32-S3-Knob-Touch-LCD-1.8 hardware family, with Pomodoist, Cal and an open design system.',
  '/work/pomodoist/':'Pomodoist by Trevor Cardozo puts Todoist tasks and a focus timer on a physical desk dial. Explore the TrevOS app, firmware captures and reusable source.',
  '/work/cal/':'Cal by Trevor Cardozo: a glanceable calendar app for the TrevOS desk puck. See the firmware interface and adapt the independent calendar module.',
