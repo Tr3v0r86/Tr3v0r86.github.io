@@ -40,7 +40,7 @@ test('Jarvis case renders its status, section, media and no links',async({page})
  const p=projects.find(p=>p.slug==='jarvis');await page.goto('/work/jarvis/');
  await expect(page.locator('.case-meta')).toContainText('In development');
  await expect(page.locator('.jarvis-harness h3')).toHaveText(['What it does','What stays with me','Why it’s model-agnostic']);
- await expect(page.locator('.jarvis-harness')).toContainText('Version 2 is in development, October 2026.');
+ await expect(page.locator('.jarvis-harness')).toContainText('Version 2 is built and not yet switched on.');
  await expect(page.locator('.project-links a')).toHaveCount(0);
  await expect(page.locator(`main img[src="${p.cover.src}"]`)).toHaveCount(1);
  expect(await page.locator(`main img[src="${p.gallery[0].src}"]`).count()).toBeGreaterThanOrEqual(1);

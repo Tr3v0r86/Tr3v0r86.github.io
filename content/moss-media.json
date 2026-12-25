@@ -176,7 +176,7 @@
       "id": 4,
       "slug": "antler",
       "name": "Antler spirit",
-      "tier": "rare",
+      "tier": "common",
       "description": "A round woodland face framed by spreading antlers and new leaves.",
       "stages": [
         {
@@ -219,7 +219,7 @@
       "id": 5,
       "slug": "hollow-lantern",
       "name": "Hollow-lantern spirit",
-      "tier": "legendary",
+      "tier": "common",
       "description": "A pointed leafy hood shelters a pale face and a softly glowing belly.",
       "stages": [
         {
@@ -262,7 +262,7 @@
   "legendaries": [
     {
       "slug": "fire",
-      "name": "Fire Legendary",
+      "name": "Fire spirit",
       "element": "Fire",
       "color": "#D95645",
       "forms": [
@@ -287,12 +287,12 @@
         "src": "/media/moss-habitat-fire.webp",
         "width": 360,
         "height": 360,
-        "alt": "Hearth courtyard, habitat artwork for the planned Fire Legendary"
+        "alt": "Hearth courtyard, habitat artwork for the Fire spirit"
       }
     },
     {
       "slug": "water",
-      "name": "Water Legendary",
+      "name": "Water spirit",
       "element": "Water",
       "color": "#559FCF",
       "forms": [
@@ -317,12 +317,12 @@
         "src": "/media/moss-habitat-water.webp",
         "width": 360,
         "height": 360,
-        "alt": "Tidepool shore, habitat artwork for the planned Water Legendary"
+        "alt": "Tidepool shore, habitat artwork for the Water spirit"
       }
     },
     {
       "slug": "electric",
-      "name": "Electric Legendary",
+      "name": "Electric spirit",
       "element": "Electric",
       "color": "#EDC84B",
       "forms": [
@@ -347,12 +347,12 @@
         "src": "/media/moss-habitat-electric.webp",
         "width": 360,
         "height": 360,
-        "alt": "Sunlit workshop, habitat artwork for the planned Electric Legendary"
+        "alt": "Sunlit workshop, habitat artwork for the Electric spirit"
       }
     },
     {
       "slug": "ghost",
-      "name": "Ghost Legendary",
+      "name": "Ghost spirit",
       "element": "Ghost",
       "color": "#A88AC7",
       "forms": [
@@ -377,12 +377,12 @@
         "src": "/media/moss-habitat-ghost.webp",
         "width": 360,
         "height": 360,
-        "alt": "Lantern hollow, habitat artwork for the planned Ghost Legendary"
+        "alt": "Lantern hollow, habitat artwork for the Ghost spirit"
       }
     },
     {
       "slug": "earth",
-      "name": "Earth Legendary",
+      "name": "Earth spirit",
       "element": "Earth",
       "color": "#A47C55",
       "forms": [
@@ -407,12 +407,12 @@
         "src": "/media/moss-habitat-earth.webp",
         "width": 360,
         "height": 360,
-        "alt": "Sandstone terrace, habitat artwork for the planned Earth Legendary"
+        "alt": "Sandstone terrace, habitat artwork for the Earth spirit"
       }
     },
     {
       "slug": "air",
-      "name": "Air Legendary",
+      "name": "Air spirit",
       "element": "Air",
       "color": "#F7F5EE",
       "forms": [
@@ -437,12 +437,12 @@
         "src": "/media/moss-habitat-air.webp",
         "width": 360,
         "height": 360,
-        "alt": "Cloud garden, habitat artwork for the planned Air Legendary"
+        "alt": "Cloud garden, habitat artwork for the Air spirit"
       }
     },
     {
       "slug": "space",
-      "name": "Space Legendary",
+      "name": "Space spirit",
       "element": "Space",
       "color": "#E9D275",
       "forms": [
@@ -467,7 +467,7 @@
         "src": "/media/moss-habitat-space.webp",
         "width": 360,
         "height": 360,
-        "alt": "Star observatory, habitat artwork for the planned Space Legendary"
+        "alt": "Star observatory, habitat artwork for the Space spirit"
       }
     }
   ]

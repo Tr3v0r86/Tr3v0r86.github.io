@@ -543,7 +543,7 @@
       "featured": true,
       "collectionFrame": "screen",
       "collectionTint": "chartreuse",
-      "summary": "I built Padlano for the organising that happens between games of padel. From one phone, it creates Americano rotations, records scores and ranks players by average points when someone sits out. Players can use it without an account, keep a session on their device or choose to share sessions and leagues. The notebook and electronics shown here belong to a related scoring-device experiment; the web app is live.",
+      "summary": "I built Padlano for the organising that happens between games of padel. From one phone, it creates Americano rotations, records scores and ranks players by average points when someone sits out. Players can use it without an account, keep a session on their device or choose to share sessions and leagues. Latecomers can join mid-session, and a game can move between one and two courts. The notebook and electronics shown here belong to a related scoring-device experiment; the web app is live, and an Android version is in preparation.",
       "cover": {
         "src": "/media/padlano-court-390-4ddf100364.webp",
         "width": 390,
@@ -752,13 +752,13 @@
     {
       "slug": "learning-and-making",
       "title": "A school for making",
-      "descriptor": "An alternative middle school & community maker space",
+      "descriptor": "An alternative middle school built around making",
       "status": "In development",
-      "role": "Learning model, programme and spatial concept",
+      "role": "Project lead: learning model, programme and spaces",
       "order": 12,
       "featured": true,
       "collectionFrame": "photo",
-      "summary": "This alternative middle school and community maker-space concept brings together my training in alternative education, professional work in school operations and practice as a maker. Young people investigate questions by designing, building and testing things in shared workshops. I am connecting that learning model with the programme, tools, materials and spaces it needs. The woodshop and fablab renders explore those conditions; the diagrams show the inquiry cycle. These are concept visualisations for a school in development.",
+      "summary": "This alternative middle school concept brings together my training in alternative education, professional work in school operations and practice as a maker. Young people investigate questions by designing, building and testing things in shared workshops. I lead the project, connecting that learning model with the programme, tools, materials and spaces it needs. A community maker space is a later ambition. The woodshop and fablab renders explore those conditions; the diagrams show the inquiry cycle. These are concept visualisations for a school in development.",
       "cover": {
         "src": "/media/school-woodshop-concept-1600-d327961310.webp",
         "width": 1600,
@@ -1308,7 +1308,7 @@
       "order": 16,
       "featured": true,
       "collectionFrame": "photo",
-      "summary": "I am building TrevOS, a shared launcher and software foundation for my ESP32 devices. A timer, a padel scoreboard and a desk display can reuse app logic while each board supplies its own screen and controls. This collection shows the work underneath individual products: board experiments, interface sketches and a saved launcher simulation. The aim is to carry what I learn from one device into the next, instead of starting again with every screen.",
+      "summary": "I am building TrevOS, a shared launcher and software foundation for my ESP32 devices. A timer, a calendar and a desk display can reuse app logic while each board supplies its own screen and controls. This collection shows the work underneath individual products: board experiments, interface sketches and a saved launcher simulation. The aim is to carry what I learn from one device into the next, instead of starting again with every screen.",
       "cover": {
         "src": "/media/espprojects-1000-90e2849eac.webp",
         "width": 1000,
@@ -1663,7 +1663,7 @@
       "featured": true,
       "collectionFrame": "screen",
       "collectionTint": "sea",
-      "summary": "Jarvis is my personal assistant on Telegram. It runs on a Raspberry Pi at home that also holds my second brain as plain Markdown files under Git. Version 1 has run since August 2026. It keeps everything I send, transcribes voice notes with Whisper and answers questions from the whole brain inside a read-only sandbox. Version 2 makes it two-way. It reads photos, transcribes recordings, keeps each conversation as a page, suggests where a note belongs and files it only when I reply yes.",
+      "summary": "Jarvis is my personal assistant on Telegram. It runs on a Raspberry Pi at home that also holds my second brain as plain Markdown files under Git. Version 1 has run since August 2026. It keeps everything I send, transcribes voice notes with Whisper and answers questions from the whole brain inside a read-only sandbox. Version 2 is built but not yet switched on. It is two-way: it reads photos, keeps each conversation as a page, suggests where a note belongs and files it only when I reply yes.",
       "cover": {
         "src": "/media/jarvis-harness-1400-566a20f1e8.webp",
         "width": 1400,
@@ -1743,7 +1743,7 @@
       "featured": true,
       "collectionFrame": "screen",
       "collectionTint": "sea",
-      "summary": "I build small apps for friends and loved ones around something we want to do together. Trips turns a day out into an installable guide with stops, stories, practical details and a shared checklist. The Île d’Orléans guide shown here brings those pieces into a page people can keep on their phone and use offline. It is a small piece of software made for a particular occasion and the people sharing it.",
+      "summary": "I build small apps for friends and loved ones around something we want to do together. Trips turns a day out into an installable guide with stops, stories, practical details and a shared checklist. The Île d’Orléans guide shown here brings those pieces into a page people can keep on their phone and use offline. Since then I have added city guides for Hangzhou and Shanghai. It is a small piece of software made for a particular occasion and the people sharing it.",
       "cover": {
         "src": "/media/trips-app-v3-1440.webp",
         "width": 1440,
@@ -1892,12 +1892,12 @@
       "title": "Bodybrain",
       "descriptor": "Training, nutrition, recovery and bloodwork in context",
       "status": "In development",
-      "role": "Data system, product thesis and coaching workflow",
+      "role": "Data system and product thesis",
       "order": 10,
       "featured": true,
       "collectionFrame": "screen",
       "collectionTint": "persimmon",
-      "summary": "Bodybrain began as a way to read my training, nutrition and recovery together, instead of opening separate apps and guessing how the pieces connect. I am developing that personal data system into a coaching platform: bringing context to a conversation, agreeing a plan and adjusting it as someone’s life changes. MacroFactor, InBody, Hevy, Google Fit and bloodwork show the kinds of information I want to connect. The screens here are illustrative; the coaching platform is in active development.",
+      "summary": "Bodybrain began as a way to read my training, nutrition and recovery together, instead of opening separate apps and guessing how the pieces connect. It is a personal data system for one person, me. MacroFactor, InBody, Hevy, Google Health and bloodwork are the sources it connects, and it can now write an agreed training block into Hevy. Coaching other people is an idea I have not built. The screens here are illustrative concepts with fictional data.",
       "cover": {
         "src": "/media/bodybrain-app-v3-1440.webp",
         "width": 1440,
@@ -2019,7 +2019,7 @@
             }
           ],
           "alt": "Illustrative weekly coaching review: notice a pattern, discuss context, agree a change, review next week",
-          "caption": "The coaching direction · concept interface, fictional example",
+          "caption": "A coaching idea, not built · concept interface, fictional example",
           "layout": "wide",
           "textEquivalent": "Proposed coaching loop: notice patterns across sources, discuss the person’s context, agree one adjustment, and review it together. This is a concept interface, not a released coaching product."
         }
@@ -2520,7 +2520,7 @@
       "collectionFrame": "screen",
       "collectionTint": "chartreuse",
       "dateLabel": "2026 — ongoing",
-      "summary": "Moss is a small physical focus companion. Finish a 25-minute session and a pixel creature grows a little. I’m building a round-screen device for the desk and an invite-only web farm where raised companions can settle into a collection. The first five woodland species are running in the prototype, with seven elemental Legendaries waiting in the wings. It is a gentler reason to return to focused work: something alive to come back to, with no penalty for stepping away.",
+      "summary": "Moss is a small physical focus companion. Finish a 25-minute session and a pixel creature grows a little. I’m building a round-screen device for the desk and an invite-only web farm where raised companions can settle into a collection. Twelve species are in the game: five common woodland companions and seven rare elementals. It is a gentler reason to return to focused work: something alive to come back to, with no penalty for stepping away.",
       "cover": {
         "src": "/media/moss-garden.webp",
         "width": 1440,
@@ -2708,7 +2708,7 @@
       "order": 20,
       "featured": true,
       "collectionFrame": "photo",
-      "summary": "Daybook is a black-and-white desk display that answers two questions without opening a laptop: what is left of today, and which tasks matter most. The left column shows a rolling seven hours of Google Calendar, with the meeting in progress filled in and counting down. The right side lists high-priority Todoist tasks first, filtered so recurring chores stay off the desk. It runs TrevOS on the Waveshare ESP32-S3-RLCD-4.2, a 4.2-inch reflective screen with no backlight. I plan to open-source it so anyone can build their own.",
+      "summary": "Daybook is a black-and-white desk display that answers two questions without opening a laptop: what is left of today, and which tasks matter most. The left column shows a rolling seven hours of Google Calendar, with the meeting in progress filled in and counting down. The right side lists high-priority Todoist tasks first, filtered so recurring chores stay off the desk. It runs TrevOS on the Waveshare ESP32-S3-RLCD-4.2, a 4.2-inch reflective screen with no backlight. Its source is not public yet; I plan to open-source it.",
       "cover": {
         "src": "/media/daybook-device-1600-1cf8f85973.webp",
         "width": 1600,
@@ -2814,10 +2814,6 @@
         }
       ],
       "links": [
-        {
-          "label": "View source",
-          "href": "https://github.com/Tr3v0r86/trevos/tree/main/boards/esp32-s3-rlcd-4-2"
-        },
         {
           "label": "Explore TrevOS",
           "href": "/work/trevos/"

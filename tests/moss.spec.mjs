@@ -19,7 +19,7 @@ test('Moss preview changes species and growth without contacting the farm',async
  await expect(page.getByLabel('Growth stage',{exact:true})).toHaveValue('1');
  await expect(page.locator('[data-preview-status]')).toContainText('5 completed sessions · Youngster');
  await page.getByLabel('Companion species').selectOption('antler');
- await expect(page.locator('[data-preview-status]')).toContainText('10 completed sessions');
+ await expect(page.locator('[data-preview-status]')).toContainText('5 completed sessions');
  await page.getByLabel('Growth stage',{exact:true}).selectOption('3');
  await expect(page.locator('[data-preview-sprite]')).toHaveAttribute('src',/stage-4/);
  await expect(page.locator('[data-preview-note]')).toContainText('Illustrative preview');

@@ -46,7 +46,7 @@ test('Jarvis case stays public-safe and renders its bespoke section',()=>{
  assert(p);assert.equal(p.status,'In development');assert.deepEqual(p.links,[]);assert.equal(p.featured,true);
  assert.doesNotMatch(JSON.stringify(p),priv);
  const html=renderCase(p,validateCatalog(catalog)),section=html.match(/<section class="jarvis-harness"[\s\S]*?<\/section>/)[0];
- assert(section.includes('Version 2 is in development, October 2026.'));
+ assert(section.includes('Version 2 is built and not yet switched on.'));
  assert(!section.includes('—'));assert(!section.includes('!'));assert.doesNotMatch(section,priv);
  assert(!renderCase(catalog.projects.find(p=>p.slug==='second-brain-builder'),validateCatalog(catalog)).includes('jarvis-harness'));
 });
