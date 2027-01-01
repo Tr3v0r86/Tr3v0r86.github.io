@@ -23,14 +23,13 @@ function screen(e){
 }
 
 export function render(p,kit){
- const {e}=kit,half='(max-width: 760px) 92vw, 45vw';
+ const {e}=kit,half='(max-width: 760px) 92vw, 34vw';
  return `<div class="db-nameplate">${kit.masthead()}</div>
-${kit.hero(p.cover,{fit:'cover',ratio:'2/1',sizes:'100vw'})}
-${kit.intro()}
+<div class="db-lead">${kit.hero(p.cover,{fit:'cover',ratio:'8/5',sizes:'(max-width: 760px) 92vw, 56vw'})}${kit.intro()}</div>
 <section class="db-day" data-demo="daybook" aria-labelledby="db-day-title"><h2 id="db-day-title">Seven hours at a glance</h2>
 <div class="db-stage"><div class="db-reading"><p class="db-time" data-time>${clock(NOW)}</p><p class="db-says" data-says>Reading hour, 40 min left</p><p class="db-window">On screen: <span data-window>13:00 to 20:00</span></p></div><div class="db-device">${screen(e)}</div></div>
 <div class="db-slider needs-script"><label for="db-range">Move through the day</label><input id="db-range" type="range" min="480" max="1080" step="5" value="${NOW}" aria-valuetext="${clock(NOW)}, Reading hour, 40 min left"><div class="db-ticks" aria-hidden="true">${[8,9,10,11,12,13,14,15,16,17,18].map(h=>`<span>${String(h).padStart(2,'0')}</span>`).join('')}</div></div>
 <p class="db-note">An illustrative recreation of the Home screen. The tasks and events are fictional.</p></section>
 <section class="db-pair" aria-labelledby="db-pair-title"><h2 id="db-pair-title">During a meeting, and 40 minutes after it</h2><div class="db-pair-grid">${kit.figure(kit.pick('home-1037'),{sizes:half})}${kit.figure(kit.pick('home-1140'),{sizes:half})}</div></section>
-<section class="db-focus" aria-labelledby="db-focus-title"><h2 id="db-focus-title">In focus time, the task list takes the whole screen</h2>${kit.figure(kit.pick('focus-1200'),{sizes:'(max-width: 760px) 92vw, 62vw'})}</section>${kit.rest()}`;
+<section class="db-focus" aria-labelledby="db-focus-title"><h2 id="db-focus-title">In focus time, the task list takes the whole screen</h2>${kit.figure(kit.pick('focus-1200'),{sizes:'(max-width: 760px) 92vw, 600px'})}</section>${kit.rest()}`;
 }

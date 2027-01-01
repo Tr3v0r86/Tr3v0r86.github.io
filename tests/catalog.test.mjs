@@ -116,7 +116,7 @@ test('Atlas case renders its questions, six stops, limits and spec sheet',()=>{
  assert.equal(p.cover.caption,'Each box is a folder or file, coloured by age. Demo data.');
  assert(p.cover.textEquivalent.endsWith('This demo shows 1,085 files and hides 682 more in folders of build output and dependencies.'));
  for(const s of ['open promises by date, mine and other people','orange some time in the last year, and grey longer ago than that','as it was last written down.','so I can check what they','for a list of file names','reads pages and folder lists','by itself. If I start a Claude chat','give an agent new orders.','suggest a next step and change nothing','My PC, Mac and phone, in a browser','tried it on my own devices','Open promises by date, late ones first. Demo data.'])assert(section.includes(s),s);
- assert(!html.includes('A closer look'));assert(html.includes('href="/assets/atlas.css"'));assert(html.includes('href="/work/second-brain-builder/"'));
+ assert(!html.includes('A closer look'));assert(/href="\/assets\/atlas\.css\?v=\w{10}"/.test(html));assert(html.includes('href="/work/second-brain-builder/"'));
  assert(!section.includes('—'));assert(!section.includes('!'));assert(!p.summary.includes('—'));
  assert.throws(()=>renderCase({...p,gallery:p.gallery.slice(1)},catalog.projects),/missing atlas-today-due/);
 });

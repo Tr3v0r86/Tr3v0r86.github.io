@@ -6,24 +6,24 @@
 .case--learning-and-making .lm-pair{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.774fr);gap:var(--gap)}
 
 /* plan */
-.case--learning-and-making .lm-plan-band{--paper:var(--board);--ink:#f6f3ea;--muted:#c9cfc6;--line:#61705f;--accent:#f0cf9a;background:var(--board);color:var(--ink);margin-top:var(--space);padding-block:clamp(48px,6vw,104px)}
-.case--learning-and-making .lm-controls{margin-bottom:20px}
+.case--learning-and-making .lm-plan-band{--paper:var(--board);--ink:#f6f3ea;--muted:#c9cfc6;--line:#61705f;--accent:#f0cf9a;background:var(--board);color:var(--ink);margin-top:var(--space);padding-block:clamp(40px,4.4vw,64px)}
+.case--learning-and-making .lm-controls{margin-bottom:16px}
 .case--learning-and-making .lm-sheet{position:relative;container-type:inline-size;transform-origin:0 0;transition:transform .55s cubic-bezier(.3,0,.1,1)}
 .case--learning-and-making .lm-card{position:absolute;padding:1cqw;background:#fbfaf5;color:#191a1c;font:600 1.55cqw/1.24 var(--font);box-shadow:0 .1cqw .5cqw #0004}
-.case--learning-and-making .lm-rooms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px var(--gap);margin-top:clamp(32px,3.4vw,56px)}
+.case--learning-and-making .lm-rooms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px var(--gap);margin-top:clamp(24px,2.4vw,32px)}
 .case--learning-and-making .lm-rooms>div{border-top:1px solid var(--line);padding-top:12px}
 .case--learning-and-making .lm-rooms>.is-shown{border-color:var(--accent);box-shadow:inset 0 3px var(--accent)}
-.case--learning-and-making .lm-rooms h3{font-size:1.5rem;margin-bottom:8px}
-.case--learning-and-making .lm-rooms ul{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.55}
+.case--learning-and-making .lm-rooms h3{font-size:1.375rem;margin-bottom:4px}
+.case--learning-and-making .lm-rooms ul{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.45}
 
 /* fablab */
 .case--learning-and-making .lm-pin,.case--learning-and-making .lm-number{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--board);color:#fff;font:600 18px/1 var(--font)}
 .case--learning-and-making .lm-pin{position:absolute;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
-.case--learning-and-making .lm-key{display:flex;flex-wrap:wrap;gap:12px clamp(24px,3vw,48px);list-style:none;margin:24px 0 0;padding:0}
+.case--learning-and-making .lm-key{display:flex;flex-wrap:wrap;gap:12px clamp(24px,3vw,48px);list-style:none;margin:20px 0 0;padding:0}
 .case--learning-and-making .lm-key li{display:flex;align-items:center;gap:10px}
 
 /* first ideas */
-.case--learning-and-making .lm-first{background:var(--clay);margin-top:var(--space);padding-block:clamp(48px,6vw,104px);--muted:#4d4a46}
+.case--learning-and-making .lm-first{background:var(--clay);margin-top:var(--space);padding-block:clamp(40px,4.4vw,64px);--muted:#4d4a46}
 .case--learning-and-making .lm-first-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--gap);align-items:start}
 
 /* poster */
@@ -40,4 +40,20 @@
 .case--learning-and-making .is-live.is-close .lm-plan .case-figure-media{aspect-ratio:1/1}
 .case--learning-and-making .lm-rooms{grid-template-columns:repeat(2,minmax(0,1fr))}
 .case--learning-and-making .lm-pin,.case--learning-and-making .lm-number{width:28px;height:28px;font-size:15px}
+}
+/* Desktop: the lists sit beside the plan, and the key beside the render, so each is read in one view. */
+@media(min-width:1001px){
+.case--learning-and-making .lm-plan-band .case-section-head h2{grid-column:1/9}
+.case--learning-and-making .lm-plan-band .case-section-head p{grid-column:9/-1}
+.case--learning-and-making .lm-card{font-size:max(14px,1.55cqw)}
+.case--learning-and-making .lm-fablab{display:grid;grid-template-columns:minmax(0,min(930px,118vh)) minmax(190px,1fr);column-gap:clamp(24px,3vw,40px)}
+.case--learning-and-making .lm-fablab .case-section-head{grid-column:1/-1}
+.case--learning-and-making .lm-key{display:grid;gap:16px;align-content:start;margin:0}
+}
+/* Any narrower and the plan's labels no longer fit their cards, so the lists go below it. */
+@media(min-width:1201px){
+.case--learning-and-making .lm-plan-band [data-demo]{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);column-gap:clamp(24px,3vw,40px);align-items:start}
+.case--learning-and-making .lm-controls{grid-column:1/-1}
+.case--learning-and-making .lm-rooms{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px var(--gap);margin-top:0}
+.case--learning-and-making .lm-rooms ul{font-size:15px;line-height:1.4}
 }

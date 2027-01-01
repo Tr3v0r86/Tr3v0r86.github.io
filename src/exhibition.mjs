@@ -7,12 +7,12 @@ const pad=n=>String(n).padStart(2,'0');
 
 export const madeUp=m=>/AI-|concept|render/i.test(m.caption??'');
 
-// Slot widths as [small screens, large screens] in vw, used for srcset selection.
-const slots={wide:[92,54],narrow:[92,38],full:[84,46],third:[92,30],strip:[64,23],index:[44,23]};
+// Slot widths as [phone vw, tablet vw, large-screen px], used for srcset selection.
+const slots={card:[92,46,410],full:[92,46,480],strip:[56,30,250],index:[44,30,310]};
 function sizes(slot,slim){
- if(slot==='bench')return '96px';
- const [small,large]=slots[slot].map(n=>slim?Math.ceil(n/2):n);
- return `(max-width: 820px) ${small}vw, ${large}vw`;
+ if(slot==='bench')return '88px';
+ const [small,medium,large]=slots[slot].map(n=>slim?Math.ceil(n*.6):n);
+ return `(max-width: 560px) ${small}vw, (max-width: 820px) ${medium}vw, ${large}px`;
 }
 
 // Photos crop to the frame. Screens always sit whole on a tint.
@@ -35,15 +35,14 @@ function card(p,image,slot,eager=false){
 
 export function home(projects,image,about){
  const shown=projects.filter(p=>p.featured),of=name=>shown.filter(p=>tier(p)===name);
- // Selected work reads 7:5, 5:7, full, then three. Moss takes the full-width slot.
+ // Selected work sits three across. Moss takes two places.
  const lead=of('Signature'),feature=lead.find(p=>p.slug==='moss')??lead[4],others=lead.filter(p=>p!==feature);
  const selected=[...others.slice(0,4),feature,...others.slice(4)].filter(Boolean);
- const layout=['wide','narrow','narrow','wide','full','third','third','third'];
  const all=`<a class="ex-all" href="/work/">All ${projects.length} projects <span aria-hidden="true">↗</span></a>`;
  const section=(id,heading,link,list)=>`<section class="ex-section" aria-labelledby="${id}"><div class="ex-heading"><h2 id="${id}">${heading}</h2>${link}</div>${list}</section>`;
  const list=(cls,items,slot)=>`<ol class="${cls}" role="list">${items.map(p=>card(p,image,slot)).join('')}</ol>`;
  const hero=`<section class="ex-hero" aria-labelledby="ex-hero-title"><h1 id="ex-hero-title">I make things.</h1><div class="ex-hero-foot"><p class="ex-statement">For work, for play, and sometimes just to see if I can.</p><p class="ex-place">Bangkok, Thailand</p></div></section>`;
- const main=`<section class="ex-section" id="work" aria-labelledby="ex-selected-title"><div class="ex-heading"><h2 id="ex-selected-title">Selected work</h2>${all}</div><ol class="ex-selected" role="list">${selected.map((p,i)=>card(p,image,layout[i],i<2)).join('')}</ol></section>`;
+ const main=`<section class="ex-section" id="work" aria-labelledby="ex-selected-title"><div class="ex-heading"><h2 id="ex-selected-title">Selected work</h2>${all}</div><ol class="ex-selected" role="list">${selected.map((p,i)=>card(p,image,p===feature?'full':'card',i<3)).join('')}</ol></section>`;
  const portrait=`<section class="ex-section ex-about" aria-labelledby="ex-about-title"><div class="ex-about-portrait">${image(about.portrait,{sizes:'(max-width: 820px) 40vw, 22vw'})}</div><div><h2 id="ex-about-title">A little about me.</h2><p>I’m Trevor. I live in Bangkok and work in education and school operations. Outside school I tinker with electronics, make things for tabletop games and build small apps for friends.</p><p class="ex-about-links"><a href="/about/">About me <span aria-hidden="true">↗</span></a><a href="mailto:trevor.cardozo@gmail.com">Say hello <span aria-hidden="true">↗</span></a></p></div></section>`;
  return `<main id="main" class="exhibition exhibition--home">${hero}${main}${section('ex-strip-title','The collection',all,list('ex-strip',of('Selected'),'strip'))}${section('ex-bench-title','On the workbench','<a class="ex-all" href="/work/?filter=experiments">Experiments <span aria-hidden="true">↗</span></a>',list('ex-bench',of('Workbench'),'bench'))}${portrait}</main>`;
 }

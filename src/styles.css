@@ -5,11 +5,11 @@
 :root{
 --paper:#f5f3ee;--card:#fcfbf8;--ink:#191a1c;--muted:#55575b;--line:#d5d2cb;--accent:#244bdb;--deep:#151719;
 --sea:#1c6b66;--persimmon:#e2552e;--cobalt:#244bdb;--plum:#5e2750;--chartreuse:#d4e157;--sky:#a9d2ec;
---gutter:clamp(20px,5vw,96px);--gap:clamp(16px,2vw,32px);--space:clamp(64px,8vw,136px);
+--page:1360px;--gutter:clamp(20px,4vw,56px);--gap:clamp(16px,1.8vw,24px);--space:clamp(56px,5.6vw,88px);
 --display:'Trevor Hand',Hanken,system-ui,sans-serif;--font:Hanken,system-ui,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 clamp(17px,.96rem + .15vw,19px)/1.55 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,figure,dl,dd{margin:0}
 h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:.012em;line-height:1.34;text-wrap:balance}
 p{text-wrap:pretty}
@@ -18,13 +18,13 @@ a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}a:hove
 :is(a,button,summary,select,input,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
 button,a,summary{-webkit-tap-highlight-color:transparent}
 ::selection{background:#d3dbfa;color:#191a1c}
-main{display:block;max-width:1600px;margin-inline:auto;padding-inline:var(--gutter)}
+main{display:block;max-width:var(--page);margin-inline:auto;padding-inline:var(--gutter)}
 .skip{position:absolute;top:-100px;left:20px;background:var(--ink);color:var(--paper);padding:12px 16px;z-index:20}.skip:focus{top:12px}
 .tint-sea{--tint:#1c6b66}.tint-persimmon{--tint:#e2552e}.tint-cobalt{--tint:#244bdb}.tint-plum{--tint:#5e2750}.tint-chartreuse{--tint:#d4e157}.tint-sky{--tint:#a9d2ec}
 
 /* header and footer */
-.site-header,.site-footer{max-width:1600px;margin-inline:auto;padding-inline:var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:8px 24px}
-.site-header{padding-block:18px}
+.site-header,.site-footer{max-width:var(--page);margin-inline:auto;padding-inline:var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:8px 24px}
+.site-header{padding-block:12px}
 .signature{display:flex;align-items:center;gap:10px;min-height:44px;font:600 22px/1.24 var(--display);text-decoration:none;white-space:nowrap}
 .signature-mark{font-weight:400;color:var(--accent)}
 .site-header nav{display:flex;gap:clamp(16px,2.6vw,36px)}
@@ -43,11 +43,11 @@ main{display:block;max-width:1600px;margin-inline:auto;padding-inline:var(--gutt
 .image-failed{opacity:0}.image-fallback{position:absolute;inset:0;padding:20px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:16px;background:var(--card)}
 
 /* About */
-.about-layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,7vw,120px);align-items:end;padding-block:clamp(32px,5vw,80px) var(--space)}
-.about-story h1{font-size:clamp(3rem,8.4vw,8.5rem);line-height:1.24;margin-bottom:clamp(28px,4vw,64px)}
+.about-layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,88px);align-items:center;padding-block:clamp(20px,2.4vw,36px) var(--space)}
+.about-story h1{font-size:clamp(2.75rem,5vw,4.5rem);line-height:1.24;margin-bottom:clamp(20px,2.4vw,32px)}
 .about-story p{max-width:36rem}.about-story p+p{margin-top:1.1em}
-.about-story .about-lead{font-size:clamp(1.3rem,2vw,1.875rem);line-height:1.3;max-width:28ch}
-.about-portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;border-radius:3px}
+.about-story .about-lead{font-size:clamp(1.25rem,1.6vw,1.5rem);line-height:1.3;max-width:28ch}
+.about-portrait img{width:100%;max-height:min(520px,66vh);aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;border-radius:3px}
 .about-portrait figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .about-notes,.about-now,.about-contact{border-top:1px solid var(--ink);padding-block:20px var(--space)}
 :is(.about-notes,.about-now,.about-contact)>h2{font-size:clamp(1.5rem,1.9vw,1.75rem)}

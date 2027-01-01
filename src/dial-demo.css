@@ -1,5 +1,5 @@
 /* The playable scanner, after the photographed receiver: green plastic round a clear grey face, a dark screen, its own orange knob and seven lights. */
-.dial-demo{container-type:inline-size;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:clamp(8px,2.5vw,32px);font-size:16px;line-height:1.35}
+.dial-demo{container-type:inline-size;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:clamp(8px,1.8vw,24px);font-size:16px;line-height:1.35}
 .dial-demo [hidden]{display:none!important}.dial-demo p{margin:0;max-width:none}
 .dial-demo .dial-nojs{font-weight:600;text-align:center}
 .dial-nojs:not([hidden])~.dial-status,.dial-nojs:not([hidden])~.dial-hint{display:none}
@@ -78,7 +78,7 @@
 .dial-demo button.dial-knob:focus-visible{outline:3px solid var(--chartreuse);outline-offset:4px}
 .dial-demo .dial-status{min-height:2.7em;margin-top:6px;color:var(--sea);font-weight:700;text-align:center;text-wrap:balance}
 .dial-demo .dial-hint{min-height:2.7em;text-align:center;text-wrap:balance}
-.dial-book{margin-top:20px}
+.dial-book{margin-top:12px}
 .dial-bookhead{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--muted);padding-bottom:8px;margin-bottom:12px;font-weight:600}
 .dial-demo .dial-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0;padding:0;max-width:none;list-style:none}
 .dial-demo .dial-slot{display:grid;margin:0;padding:0;max-width:none;min-width:0;min-height:84px;border:1px dashed var(--muted);border-radius:6px}
@@ -91,7 +91,7 @@
 .dial-demo .dial-again:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
 @container (min-width:300px){.dial-demo .dial-slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @container (min-width:760px){
-.dial-device{max-width:940px}
+.dial-device{max-width:880px}
 .dial-aerial{right:200px}
 .dial-case{display:grid;grid-template-columns:minmax(0,1fr) 276px;column-gap:24px;align-items:center;border-radius:128px;padding:22px 30px 16px 58px}
 .dial-case::before{inset:13px;border-radius:115px;background:var(--screw) left 20px center/16px 16px no-repeat,var(--screw) right 12px center/16px 16px no-repeat,linear-gradient(168deg,#d3dcd5,#a6b3aa 38%,#95a29a 62%,#bac6bd)}

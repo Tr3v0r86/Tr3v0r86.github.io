@@ -23,7 +23,7 @@ export function render(p,kit){
 
  return `<div class="tv-top">
 <div class="tv-words">${kit.masthead()}${kit.story()}</div>
-${kit.hero(p.cover,{fit:'cover',sizes:'(max-width: 1000px) 100vw, 50vw'})}
+${kit.hero(p.cover,{fit:'cover',sizes:'(max-width: 1000px) 100vw, 44vw'})}
 ${kit.facts()}
 </div>
 <section class="tv-bench tone-dark" aria-labelledby="bench" data-demo data-trevos-bench>

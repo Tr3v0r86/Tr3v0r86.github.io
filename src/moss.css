@@ -5,89 +5,90 @@
 .case--moss .project-links a:hover{color:var(--moss-forest)}
 
 /* growing one comes first */
-.case--moss .moss-hero{background:var(--moss-forest);color:var(--case-ground-ink);margin-top:14px;padding-block:clamp(28px,3.4vw,56px)}
-.case--moss .moss-hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;gap:clamp(20px,2.4vw,40px) clamp(32px,6vw,104px)}
-.case--moss .moss-title h1{font-size:clamp(5.5rem,13.5vw,13.5rem);line-height:1.24;color:var(--moss-leaf);margin-left:-.04em}
-.case--moss .moss-title p{font-size:clamp(1.25rem,1.9vw,1.875rem);line-height:1.2;margin-top:clamp(18px,2vw,32px)}
+.case--moss .moss-hero{background:var(--moss-forest);color:var(--case-ground-ink);margin-top:8px;padding-block:clamp(20px,1.8vw,28px) clamp(28px,2.4vw,36px)}
+.case--moss .moss-hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;gap:20px clamp(32px,5vw,80px)}
+.case--moss .moss-title h1{font-size:clamp(4.5rem,5.9vw,5.25rem);line-height:1.24;color:var(--moss-leaf);margin-left:-.04em}
+.case--moss .moss-title p{font-size:clamp(1.2rem,1.5vw,1.375rem);line-height:1.3;margin-top:0}
 .case--moss .moss-device-wrap{grid-column:2;grid-row:1/3;align-self:center}
-.case--moss .moss-device{max-width:min(600px,72vh);margin-inline:auto;padding:clamp(10px,1.3vw,18px);border-radius:50%;background:#101a13}
+.case--moss .moss-device{max-width:min(480px,62vh);margin-inline:auto;padding:clamp(10px,1.3vw,18px);border-radius:50%;background:#101a13}
 .case--moss .moss-device-screen{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden}
 .case--moss .moss-preview-habitat{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .case--moss .moss-preview-sprite{position:absolute;width:44%;height:auto;left:28%;top:33%}
 .case--moss :is(.moss-device-label,.moss-device-stage){position:absolute;left:50%;transform:translateX(-50%);padding:5px 12px;background:#f5f3ee;color:var(--moss-forest);border-radius:3px;font-size:16px;line-height:1.3;font-weight:600;white-space:nowrap}
 .case--moss .moss-device-label{top:14%}.case--moss .moss-device-stage{bottom:13%;font-weight:500}
-.case--moss .moss-device-wrap>p{margin-top:16px;text-align:center;font-size:14px;color:#cfdac2}
+.case--moss .moss-device-wrap>p{margin-top:10px;text-align:center;font-size:14px;color:#cfdac2}
 .case--moss .moss-grow{align-self:end;max-width:560px}
 .case--moss .moss-hero :is(button,select):focus-visible{outline-color:var(--moss-leaf)}
-.case--moss .moss-button{width:100%;min-height:58px;padding:14px 20px;border:0;border-radius:4px;background:var(--moss-leaf);color:var(--moss-night);font:600 19px/1.25 var(--font);text-align:left;cursor:pointer}
+.case--moss .moss-button{width:100%;min-height:52px;padding:12px 18px;border:0;border-radius:4px;background:var(--moss-leaf);color:var(--moss-night);font:600 18px/1.25 var(--font);text-align:left;cursor:pointer}
 .case--moss .moss-button:hover{background:#d8e8bd}
 .case--moss .moss-button:active{background:#aec78a}
-.case--moss .moss-preview-status{margin-top:18px;font-size:20px;line-height:1.3;font-weight:600;font-variant-numeric:tabular-nums}
+.case--moss .moss-preview-status{margin-top:14px;font-size:18px;line-height:1.3;font-weight:600;font-variant-numeric:tabular-nums}
 .case--moss .moss-growth-track{height:8px;margin-top:10px;background:#47654f}
 .case--moss .moss-growth-track>span{display:block;width:0;height:100%;background:var(--moss-leaf);transition:width .25s ease}
 .case--moss .moss-next-stage{margin-top:8px;font-size:16px}
-.case--moss .moss-selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.case--moss .moss-selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
 .case--moss .moss-selects label{display:grid;gap:5px;font-size:15px}
 .case--moss .moss-selects select{width:100%;min-height:46px;padding:8px 6px;font:500 16px/1.3 var(--font);color:var(--case-ground-ink);background:var(--moss-night);border:1px solid #7f9a80;border-radius:4px}
-.case--moss .moss-small-controls{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:10px}
+.case--moss .moss-small-controls{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:6px}
 .case--moss .moss-small-controls button{min-height:44px;padding:0;background:none;border:0;color:inherit;font:500 16px/1.3 var(--font);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em;cursor:pointer}
 .case--moss .moss-small-controls button:hover{text-decoration-thickness:2px}
 .case--moss .moss-small-controls button:disabled{cursor:wait;opacity:.75}
 .case--moss .moss-audio-status{font-size:15px}
 .case--moss .moss-noscript{font-size:20px}
-.case--moss .moss-preview-note{margin-top:12px;font-size:14px;line-height:1.5;color:#cfdac2}
+.case--moss .moss-preview-note{margin-top:6px;font-size:14px;line-height:1.5;color:#cfdac2}
 
 /* what it is, and the farm */
 /* Two bands hold something that runs to the window edge, so their children carry the side padding. */
 .case--moss :is(.moss-about,.moss-elementals){padding-inline:0}
 .case--moss :is(.moss-introduction,.moss-elementals .moss-section-intro,.moss-elementals .moss-small-note){padding-inline:var(--edge)}
-.case--moss .moss-about{padding-top:clamp(40px,5vw,80px)}
+.case--moss .moss-about{padding-top:clamp(28px,3vw,44px)}
 .case--moss .moss-introduction{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
 .case--moss .moss-introduction .case-story{grid-column:1/8}.case--moss .moss-introduction .case-facts{grid-column:9/-1}
-.case--moss .moss-garden{margin-top:clamp(40px,5vw,80px)}
-.case--moss .moss-garden img{width:100%;height:auto;max-height:1120px;object-fit:cover;object-position:top;image-rendering:pixelated}
+.case--moss .moss-garden{margin-top:clamp(36px,3.6vw,56px)}
+.case--moss .moss-garden img{width:100%;height:auto;max-height:min(520px,65vh);object-fit:cover;object-position:top;image-rendering:pixelated}
+@media(min-width:1500px){.case--moss .moss-garden img{max-height:600px;object-position:0 15%}}
 .case--moss .moss-garden figcaption{padding:10px var(--edge) 0;font-size:14px;color:var(--muted)}
 
 /* shared by the two families and the notebook */
 .case--moss .moss-section{padding-top:var(--space)}
-.case--moss .moss-section-intro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:end;margin-bottom:clamp(28px,3.4vw,52px)}
-.case--moss .moss-section-intro h2{grid-column:1/8;font-size:clamp(1.875rem,3.9vw,3.5rem);line-height:1.34;}
+.case--moss .moss-section-intro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:end;margin-bottom:clamp(20px,2.2vw,32px)}
+.case--moss .moss-section-intro h2{grid-column:1/8;font-size:clamp(1.75rem,2.7vw,2.375rem);line-height:1.34;}
 .case--moss .moss-section-intro p{grid-column:8/-1;max-width:44ch}
 .case--moss .moss-scene{position:relative;aspect-ratio:1;overflow:hidden}
 .case--moss .moss-scene>img:first-child{width:100%;height:100%;object-fit:cover}
 .case--moss .moss-resident{position:absolute;width:48%;height:auto;left:26%;top:33%}
 .case--moss .moss-life-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
 .case--moss .moss-life-strip img{width:100%;max-width:64px;height:auto}
-.case--moss .moss-small-note{margin-top:28px;font-size:15px;color:var(--muted);max-width:70ch}
+.case--moss .moss-small-note{margin-top:20px;font-size:15px;color:var(--muted);max-width:70ch}
 
 .case--moss .moss-field-guide{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:40px clamp(12px,1.4vw,24px)}
-.case--moss .moss-species h3{margin:16px 0 8px;font-size:1.5rem;}
+.case--moss .moss-species h3{margin:8px 0 4px;font-size:1.5rem;}
 .case--moss .moss-species p{margin-top:10px;font-size:16px;line-height:1.5}
 
 /* device, farm and what is finished */
-.case--moss .moss-notebook{margin-top:var(--space);padding-block:clamp(48px,6vw,104px);background:var(--moss-fog)}
+.case--moss .moss-notebook{margin-top:var(--space);padding-block:clamp(40px,4.4vw,64px);background:var(--moss-fog)}
 .case--moss .moss-device-evidence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,5vw,88px)}
-.case--moss .moss-device-evidence img{width:100%;max-width:360px;height:auto;margin-inline:auto;border-radius:50%}
-.case--moss .moss-device-evidence figcaption{margin-top:14px;text-align:center;font-size:15px;color:#44503f}
-.case--moss .moss-build-notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px var(--gap);margin-top:clamp(44px,5vw,80px)}
-.case--moss .moss-notebook h3{font-size:1.5rem;line-height:1.3;margin-bottom:8px}
+.case--moss .moss-device-evidence img{width:100%;max-width:270px;height:auto;margin-inline:auto;border-radius:50%}
+.case--moss .moss-device-evidence figcaption{margin-top:10px;text-align:center;font-size:15px;color:#44503f}
+.case--moss .moss-build-notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px var(--gap);margin-top:clamp(32px,3.2vw,44px)}
+.case--moss .moss-notebook h3{font-size:1.5rem;line-height:1.3;margin-bottom:4px}
 .case--moss .moss-notebook :is(.moss-build-notes,.moss-state) p{font-size:17px;max-width:38ch}
-.case--moss .moss-state{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(44px,5vw,80px)}
-.case--moss .moss-state>div{padding:22px clamp(18px,2vw,32px) 26px}
+.case--moss .moss-state{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(32px,3.2vw,44px)}
+.case--moss .moss-state>div{padding:16px clamp(18px,1.8vw,26px) 20px}
 .case--moss .moss-state>:nth-child(1){background:var(--moss-forest);color:var(--case-ground-ink)}
 .case--moss .moss-state>:nth-child(2){background:var(--moss-leaf)}
 .case--moss .moss-state>:nth-child(3){border:2px dashed #5d7a5c}
 
-.case--moss .moss-elementals{padding-block:clamp(48px,6vw,104px);background:var(--moss-night);color:var(--case-ground-ink)}
+.case--moss .moss-elementals{padding-block:clamp(40px,4.4vw,64px);background:var(--moss-night);color:var(--case-ground-ink)}
 .case--moss .moss-elementals .moss-small-note{color:#cfdac2;max-width:none}
 .case--moss .moss-legendaries{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 .case--moss .moss-legendary .moss-resident{width:56%;left:22%;top:30%}
-.case--moss .moss-legendary figcaption{padding:16px clamp(8px,1vw,18px) 0}
-.case--moss .moss-legendary h3{font-size:clamp(1.5rem,1.8vw,1.75rem);margin-bottom:8px}
+.case--moss .moss-legendary figcaption{padding:8px clamp(8px,1vw,18px) 0}
+.case--moss .moss-legendary h3{font-size:1.5rem;margin-bottom:4px}
 
 @media(max-width:1100px){
 .case--moss :is(.moss-field-guide,.moss-legendaries){grid-template-columns:repeat(12,minmax(0,1fr))}
-.case--moss .moss-species{grid-column:span 6}.case--moss .moss-species:first-child{grid-column:1/-1}
+.case--moss .moss-species{grid-column:span 4}.case--moss .moss-species:nth-child(n+4){grid-column:span 6}
 .case--moss .moss-legendary{grid-column:span 4}.case--moss .moss-legendary:nth-child(n+4){grid-column:span 3}
 .case--moss .moss-legendaries{row-gap:32px}
 .case--moss .moss-build-notes{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -99,23 +100,29 @@
 }
 @media(max-width:760px){
 .case--moss .moss-hero{padding-block:24px 32px}
-.case--moss .moss-hero-grid{display:flex;flex-direction:column;gap:22px}
+.case--moss .moss-hero-grid{display:flex;flex-direction:column;gap:18px}
 .case--moss .moss-title{display:flex;align-items:end;justify-content:space-between;gap:16px}
-.case--moss .moss-title h1{font-size:clamp(4.5rem,25vw,8rem)}
+.case--moss .moss-title h1{font-size:clamp(3.75rem,20vw,5.25rem)}
 .case--moss .moss-title p{margin:0;max-width:7.5em;font-size:18px}
 .case--moss .moss-device-wrap{width:100%;align-self:stretch}
-.case--moss .moss-device{max-width:min(320px,100%)}
+.case--moss .moss-device{max-width:min(290px,100%)}
 .case--moss .moss-device-wrap>p{margin-top:10px}
 .case--moss .moss-grow{align-self:stretch;max-width:none}
-.case--moss .moss-garden img{aspect-ratio:1;object-position:30% 50%}
-.case--moss .moss-device-evidence{grid-template-columns:minmax(0,1fr)}
-.case--moss .moss-device-evidence img{max-width:260px}
+.case--moss .moss-garden img{aspect-ratio:4/3;object-position:0 20%}
+.case--moss .moss-device-evidence{grid-template-columns:minmax(0,1fr);gap:28px}
+.case--moss .moss-device-evidence figure{display:grid;grid-template-columns:min(190px,52vw) minmax(0,1fr);gap:16px;align-items:center}
+.case--moss .moss-device-evidence figcaption{margin:0;text-align:left}
 .case--moss .moss-state{grid-template-columns:minmax(0,1fr)}
 .case--moss :is(.moss-species,.moss-species:nth-child(n+4)){grid-column:span 6}
-.case--moss .moss-species:first-child{grid-column:1/-1}
+.case--moss :is(.moss-species,.moss-legendary):first-child{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:center}
+.case--moss .moss-field-guide{row-gap:32px}
 .case--moss :is(.moss-legendary,.moss-legendary:nth-child(n+4)){grid-column:span 6}
 .case--moss .moss-legendary:first-child{grid-column:1/-1}
 .case--moss .moss-life-strip img{max-width:56px}
+.case--moss .moss-legendary figcaption{padding-inline:var(--gutter) 6px}
+.case--moss .moss-device-stage{bottom:6%}
 }
 @media(max-width:359px){.case--moss .moss-title{display:block}.case--moss .moss-title p{max-width:none;margin-top:14px}}
 @media(max-width:480px){.case--moss .moss-build-notes{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(min-width:900px) and (max-width:1100px){.case--moss .moss-field-guide{grid-template-columns:repeat(5,minmax(0,1fr))}.case--moss :is(.moss-species,.moss-species:nth-child(n+4)){grid-column:auto}}
+@media(min-width:761px) and (max-width:899px){.case--moss .moss-species:nth-child(n+4){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;align-items:center}}

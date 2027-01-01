@@ -1,54 +1,58 @@
 /* Jarvis: the diagrams' olive and lichen. Solid lines are version 1, dashed lines are version 2. */
 .case--jarvis{--lichen:#e8ebd8;--olive:#23241b;--moss:#4a5a2c;--case-accent:var(--moss);--line:#c5cab0;--muted:#50553f;background:var(--lichen)}
-.case--jarvis .case-heading{padding-bottom:clamp(20px,2.4vw,40px)}
+.case--jarvis .case-heading{padding-bottom:clamp(16px,1.6vw,24px)}
 .case--jarvis .case-intro{padding-top:0}
 
-.case--jarvis .jarvis-thought{padding-block:var(--space)}
-.case--jarvis .jarvis-thought-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:baseline;border-top:1px solid var(--ink);padding-top:20px}
+.case--jarvis .jarvis-thought{padding-block:clamp(40px,3.4vw,52px) clamp(44px,4.4vw,64px)}
+.case--jarvis .jarvis-thought-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:baseline;border-top:1px solid var(--ink);padding-top:16px}
 .case--jarvis .jarvis-thought-head h2{grid-column:1/7;font-size:clamp(1.5rem,1.9vw,1.75rem)}
 .case--jarvis .jarvis-thought-head p{grid-column:7/-1;max-width:44ch}
-.case--jarvis .jarvis-said{margin:clamp(40px,6vw,104px) 0 clamp(28px,3vw,48px)}
-.case--jarvis .jarvis-said p{font:600 clamp(2.25rem,6.3vw,6rem)/1.34 var(--display);}
-.case--jarvis .jarvis-said span{display:block;width:fit-content;text-decoration-line:underline;text-decoration-thickness:.045em;text-underline-offset:.32em;line-height:1.62}
+.case--jarvis .jarvis-said{margin:clamp(24px,2.2vw,32px) 0 clamp(20px,1.8vw,28px)}
+.case--jarvis .jarvis-said p{font:600 clamp(2.25rem,4.2vw,3.75rem)/1.34 var(--display);}
+.case--jarvis .jarvis-said span{display:block;width:fit-content;text-decoration-line:underline;text-decoration-thickness:.045em;text-underline-offset:.3em;line-height:1.56}
 .case--jarvis .jarvis-said .jarvis-tell{text-decoration-style:dashed;margin-top:.1em}
 .case--jarvis .jarvis-kept{max-width:38em}
 
-.case--jarvis .jarvis-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px var(--gap);margin-top:clamp(48px,6vw,104px)}
-.case--jarvis .jarvis-path{border-top:4px solid var(--ink);padding-top:16px}
+.case--jarvis .jarvis-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(24px,3vw,48px);margin-top:clamp(32px,3vw,44px)}
+.case--jarvis .jarvis-path{border-top:4px solid var(--ink);padding-top:12px}
 .case--jarvis .jarvis-path--two{border-top-style:dashed}
 .case--jarvis .jarvis-version{color:var(--muted);font-size:16px}
-.case--jarvis .jarvis-path h3{font-size:clamp(1.5rem,2.6vw,2.5rem);margin:clamp(20px,2.4vw,40px) 0 12px}
+.case--jarvis .jarvis-path h3{font-size:1.5rem;margin:10px 0 6px}
 .case--jarvis .jarvis-path>p{max-width:34em}
-.case--jarvis .jarvis-reply{margin-block:28px;font-size:clamp(1.2rem,1.62vw,1.625rem);line-height:1.35;max-width:27em;border-left:2px solid var(--ink);padding-left:18px}
+.case--jarvis .jarvis-reply{margin-block:18px;font-size:1.25rem;line-height:1.35;max-width:27em;border-left:2px solid var(--ink);padding-left:18px}
 .case--jarvis .jarvis-path--two .jarvis-reply{border-left-style:dashed}
 .case--jarvis .jarvis-stop{color:var(--muted)}
-.case--jarvis .jarvis-result{margin-top:20px}
-.case--jarvis .jarvis-note{margin:20px 0 0;padding:clamp(18px,2vw,32px);background:#fbfcf5;font:400 16px/1.75 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.case--jarvis .jarvis-result{margin-top:14px}
+.case--jarvis .jarvis-note{margin:16px 0 0;padding:clamp(16px,1.6vw,22px);background:#fbfcf5;font:400 16px/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
 .case--jarvis .jarvis-note code{font:inherit}
 .case--jarvis .jarvis-added{background:#cfdd9b;padding:.15em 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .case--jarvis .jarvis-added[hidden]{display:inline;visibility:hidden}
 
 /* The diagrams sit on their own colour, so their edges disappear. */
 .case--jarvis :is(.jarvis-loop,.jarvis-harness){--ink:#f4f4e4;--muted:#bcc1a4;--line:#565c43;--accent:#d3de9f;background:var(--olive);color:var(--ink)}
-.case--jarvis .jarvis-loop{padding-block:clamp(40px,5vw,88px) 0}
-.case--jarvis .case-hero .case-figure-media img{max-height:none}
-.case--jarvis .jarvis-harness{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:start;padding-block:var(--space)}
-.case--jarvis .jarvis-harness-intro{grid-column:7/-1;grid-row:1}
-.case--jarvis .jarvis-harness-intro h2{font-size:clamp(1.875rem,3.9vw,3.5rem);line-height:1.34;margin-bottom:20px}
+.case--jarvis .jarvis-loop{padding-block:clamp(28px,3vw,44px) 0}
+.case--jarvis .case-hero .case-figure-media{padding:0;background:none}
+.case--jarvis .case-hero .case-figure-media img{max-height:min(540px,68vh);border-radius:0;box-shadow:none}
+/* A wide screen has room for the caption beside the diagram. */
+@media(min-width:1001px){.case--jarvis .case-hero{display:grid;grid-template-columns:auto minmax(180px,1fr);grid-template-rows:1fr auto;column-gap:clamp(24px,3vw,48px)}.case--jarvis .case-hero .case-figure-media{grid-row:1/3}.case--jarvis .case-hero>:not(.case-figure-media){grid-column:2}.case--jarvis .case-hero>figcaption{align-self:end}}
+.case--jarvis .jarvis-harness{display:grid;grid-template-rows:auto 1fr;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:start;padding-block:clamp(40px,3.6vw,56px) clamp(44px,4.4vw,64px)}
+.case--jarvis .jarvis-harness-intro{grid-column:6/-1;grid-row:1}
+.case--jarvis .jarvis-harness-intro h2{font-size:clamp(1.75rem,2.7vw,2.375rem);line-height:1.34;margin-bottom:8px}
 .case--jarvis .jarvis-harness .case-figure{grid-column:1/6;grid-row:1/3}
-.case--jarvis .jarvis-harness .case-figure img{max-height:none}
-.case--jarvis .jarvis-harness-parts{grid-column:7/-1;list-style:none;margin:clamp(32px,4vw,64px) 0 0;padding:0}
-.case--jarvis .jarvis-harness-parts li{border-top:1px solid var(--line);padding-block:20px 28px}
-.case--jarvis .jarvis-harness-parts h3{font-size:1.375rem;margin-bottom:8px}
+/* Height cap times shape: the width is known before a lazy picture loads, so nothing jumps. */
+.case--jarvis .jarvis-harness .case-figure img{width:min(100%,540px*.75,68vh*.75);max-height:none}
+.case--jarvis .jarvis-harness-parts{grid-column:6/-1;list-style:none;margin:clamp(20px,2vw,28px) 0 0;padding:0}
+.case--jarvis .jarvis-harness-parts li{border-top:1px solid var(--line);padding-block:14px 20px}
+.case--jarvis .jarvis-harness-parts h3{font-size:1.375rem;margin-bottom:4px}
 .case--jarvis .jarvis-harness-parts p{max-width:38em}
 
 @media(max-width:1000px){
 .case--jarvis .jarvis-thought-head :is(h2,p){grid-column:1/-1}.case--jarvis .jarvis-thought-head p{margin-top:8px}
 }
 @media(max-width:760px){
-.case--jarvis .jarvis-paths{grid-template-columns:minmax(0,1fr);gap:64px}
-.case--jarvis .jarvis-said p{font-size:clamp(2.25rem,11vw,5rem)}
+.case--jarvis .jarvis-paths{grid-template-columns:minmax(0,1fr);gap:44px}
+.case--jarvis .jarvis-said p{font-size:clamp(1.875rem,9vw,3.5rem)}
 .case--jarvis .jarvis-said span{width:auto}
-.case--jarvis .jarvis-harness{display:flex;flex-direction:column;align-items:stretch;gap:32px}
+.case--jarvis .jarvis-harness{display:flex;flex-direction:column;align-items:stretch;gap:24px}
 .case--jarvis .jarvis-harness-parts{margin:0}
 }

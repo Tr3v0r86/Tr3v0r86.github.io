@@ -4,7 +4,7 @@ const tasks=[['Draft the next chapter','Start with the outline'],['Sketch a smal
 export function render(p,kit){
  const {e}=kit,turn=(way,label,d)=>`<button type="button" class="control pm-turn" data-turn="${way}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>${label}</button>`;
  return `${kit.masthead()}
-<div class="pm-strip">${kit.figure(kit.pick('trevos-picker'),{eager:true,sizes:'360px'})}${kit.hero(p.cover,{sizes:'360px'})}${kit.figure(kit.pick('trevos-break'),{eager:true,sizes:'360px'})}</div>
+<div class="pm-strip">${kit.figure(kit.pick('trevos-picker'),{eager:true,sizes:'288px'})}${kit.hero(p.cover,{sizes:'288px'})}${kit.figure(kit.pick('trevos-break'),{eager:true,sizes:'288px'})}</div>
 ${kit.intro()}
 <section class="pm-demo" aria-labelledby="dial" data-demo data-pomo data-state="pick">
 <div class="pm-head"><h2 id="dial">Pick one and the rest go away</h2><p class="needs-script">Turn the dial by dragging its edge, with the arrow keys or with the two buttons.</p></div>
