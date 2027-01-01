@@ -1,0 +1,69 @@
+/* One ink, one paper: the two values the screen has. The desk render is the only colour on the page. */
+.case--daybook{--paper:#f2efe6;--card:#f2efe6;--ink:#1c1b19;--muted:#1c1b19;--line:#1c1b19;--accent:#1c1b19;--case-accent:#1c1b19;--case-ground:#1c1b19;--case-ground-ink:#f2efe6}
+
+.case--daybook .db-nameplate{container-type:inline-size}
+.case--daybook .case-heading{display:block;padding-block:clamp(8px,1.4vw,24px) 0}
+.case--daybook .case-heading h1{font-size:clamp(4rem,25cqi,27rem);line-height:1.24;font-weight:700;margin-left:-.045em;white-space:nowrap}
+.case--daybook .case-deck{border-block:1px solid var(--ink);border-top-width:5px;padding-block:12px;margin-block:clamp(36px,5.4cqi,92px) 0;max-width:none}
+.case--daybook .case-hero{padding-inline:0}
+.case--daybook .case-hero .case-figure-media{border-radius:0}
+.case--daybook .case-hero img{object-position:50% 47%}
+.case--daybook .case-hero :is(figcaption,.image-description){margin-inline:var(--edge)}
+.case--daybook .case-hero .image-description summary{padding-block:8px}
+
+.case--daybook :is(.db-day,.db-pair,.db-focus)>h2{font-size:clamp(2.25rem,6.2vw,6.5rem);line-height:1.34}
+.case--daybook .db-day{padding-top:var(--space)}
+.case--daybook .db-stage{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:var(--gap);margin-top:clamp(28px,4vw,64px);align-items:stretch}
+.case--daybook .db-reading{display:flex;flex-direction:column;border-top:5px solid var(--ink);padding-top:14px}
+.case--daybook .db-time{font:700 clamp(4rem,9.8vw,10rem)/.86 var(--font);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.case--daybook .db-says{margin-top:clamp(18px,2vw,32px);font-size:clamp(1.25rem,1.9vw,1.875rem);line-height:1.22;min-height:2.44em;max-width:15em}
+.case--daybook .db-window{margin-top:auto;border-top:1px solid var(--ink);padding-top:12px;font-variant-numeric:tabular-nums}
+.case--daybook .db-device{background:#000;padding:clamp(10px,1.5vw,26px)}
+.case--daybook .db-screen{display:block;width:100%;height:auto;font-family:var(--font);fill:var(--ink)}
+.case--daybook .db-screen :is(.db-head,.db-hour,.db-when){font-family:var(--mono)}
+.case--daybook .db-head{font-size:14px;font-weight:700}.case--daybook .db-hour{font-size:11px}.case--daybook .db-when{font-size:11px}
+.case--daybook .db-title{font-size:13px}.case--daybook .db-also{font-size:13.5px}.case--daybook .db-task{font-size:15px;font-weight:700}
+.case--daybook .db-paper{fill:var(--paper)}
+.case--daybook .db-onink{fill:var(--paper)}
+.case--daybook .db-ring{fill:none;stroke:var(--ink)}.case--daybook .db-onink .db-ring{stroke:var(--paper)}
+.case--daybook .db-open{fill:none;stroke:var(--ink);stroke-width:2.4}
+.case--daybook .db-rule{stroke:var(--ink)}.case--daybook .db-dots{stroke:var(--ink);stroke-dasharray:1 1.6}
+.case--daybook .db-now{stroke:var(--ink);stroke-width:2}.case--daybook .db-dot{fill:var(--ink)}
+/* The line stops at the meeting it would cross; the dot stays. */
+.case--daybook .is-covered .db-now{display:none}
+.case--daybook .db-event rect{fill:var(--paper);stroke:var(--ink)}
+.case--daybook .db-event[data-state=past] rect{stroke-dasharray:1 1.6}
+.case--daybook .db-event[data-state=current] rect{fill:var(--ink)}.case--daybook .db-event[data-state=current] text{fill:var(--paper)}
+
+.case--daybook .db-slider{margin-top:clamp(28px,3vw,48px)}
+.case--daybook .db-slider label{font-weight:600}
+.case--daybook .db-slider input{appearance:none;display:block;width:100%;height:52px;margin:4px 0 0;background:transparent;cursor:grab}
+.case--daybook .db-slider input:focus-visible{outline-offset:0}
+.case--daybook .db-slider input:active{cursor:grabbing}
+.case--daybook .db-slider input::-webkit-slider-runnable-track{height:5px;background:var(--ink)}
+.case--daybook .db-slider input::-moz-range-track{height:5px;background:var(--ink)}
+.case--daybook .db-slider input::-webkit-slider-thumb{appearance:none;width:24px;height:44px;margin-top:-19.5px;border:0;border-radius:2px;background:var(--ink);box-shadow:0 0 0 4px var(--paper)}
+.case--daybook .db-slider input::-moz-range-thumb{width:24px;height:44px;border:0;border-radius:2px;background:var(--ink);box-shadow:0 0 0 4px var(--paper)}
+/* Labels sit under the centre of the 24px thumb. */
+.case--daybook .db-ticks{display:flex;justify-content:space-between;margin:6px 12px 0;font-size:15px;font-variant-numeric:tabular-nums}
+.case--daybook .db-ticks span{width:0;display:flex;justify-content:center}
+.case--daybook .db-note{margin-top:24px;font-size:16px;max-width:60ch}
+
+.case--daybook .db-pair{padding-top:var(--space)}
+.case--daybook :is(.db-pair,.db-focus)>h2{font-size:clamp(1.875rem,3.9vw,3.5rem);line-height:1.34;max-width:18em}
+.case--daybook .db-pair-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px var(--gap);margin-top:clamp(24px,3vw,48px)}
+.case--daybook .db-pair .case-figure-media{border:1px solid var(--ink);border-radius:0}
+
+.case--daybook .db-focus{--paper:#1c1b19;--ink:#f2efe6;--muted:#f2efe6;--accent:#f2efe6;margin-top:var(--space);padding-block:clamp(48px,6vw,104px);background:#1c1b19;color:#f2efe6;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:var(--gap)}
+.case--daybook .db-focus .case-figure-media{border-radius:0}
+
+@media(max-width:760px){
+.case--daybook .case-hero .case-figure-media{aspect-ratio:4/3}
+.case--daybook .db-stage{display:flex;flex-direction:column;gap:20px}
+.case--daybook .db-reading{display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-items:end}
+.case--daybook .db-time{font-size:clamp(3.5rem,20vw,6rem)}.case--daybook .db-says{margin:0;font-size:1.125rem}
+.case--daybook .db-window{grid-column:1/-1;margin-top:16px}
+.case--daybook .db-slider{margin-top:20px}
+.case--daybook .db-pair-grid{grid-template-columns:1fr}
+.case--daybook .db-focus{display:flex;flex-direction:column;gap:28px}
+}

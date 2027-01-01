@@ -1,0 +1,90 @@
+/* Taken from the radio: silver scale, punched grille, one red pointer. */
+/* Own resets, at no specificity, so the page stands without shared element rules. */
+:where(.dial-main),:where(.dial-main *,.dial-main *::before,.dial-main *::after){box-sizing:border-box}
+:where(.dial-main h1,.dial-main h2,.dial-main h3,.dial-main p,.dial-main figure){margin:0}
+:where(.dial-main h1,.dial-main h2,.dial-main h3){font-weight:600;line-height:1.34}
+:where(.dial-main img){display:block;max-width:100%;height:auto}
+.dial-main{width:100%;max-width:none}
+.dial-nowrap{white-space:nowrap}
+.dial-main [hidden]{display:none!important}
+:where(.dial-main) svg{display:block;width:100%;height:auto}
+:where(.dial-main) :focus-visible{outline:3px solid var(--sea);outline-offset:4px}
+.dial-main ol,.dial-main ul{margin:0;padding:0 0 0 1.3em}
+.dial-main ol{padding-left:1.8em}
+.dial-main li{padding-left:4px}
+.dial-main li+li{margin-top:10px}
+.dial-main h2{font-size:clamp(2.25rem,4.6vw,4rem);max-width:18ch;text-wrap:balance}
+.dial-main h3{font-size:1.75rem}
+.dial-main p{max-width:62ch}
+.dial-main figcaption{font-size:14px;line-height:1.55;color:var(--muted);padding-top:10px;max-width:62ch}
+.dial-tag{display:inline-block;font-size:14px;line-height:1.3;font-weight:600;color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:4px;padding:1px 7px;margin-right:4px}
+.dial-tag--mock{border-style:dashed}
+
+/* Each section starts with a printed scale; the pointer moves along as you read. */
+.dial-section{--at:18%;position:relative;padding-top:88px}
+.dial-section+.dial-section{margin-top:72px}
+.dial-section+.dial-section::before{content:"";position:absolute;top:0;left:0;right:0;height:28px;background:repeating-linear-gradient(90deg,var(--muted) 0 1px,transparent 1px 48px) bottom/100% 14px no-repeat,repeating-linear-gradient(90deg,var(--muted) 0 1px,transparent 1px 12px) bottom/100% 7px no-repeat,var(--card);border:1px solid var(--line);border-radius:4px}
+.dial-section+.dial-section::after{content:"";position:absolute;top:-5px;left:var(--at);width:3px;height:40px;background:var(--persimmon)}
+.dial-plan{--at:40%}.dial-home{--at:64%}.dial-input{--at:86%}
+
+.dial-idea{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding-top:8px}
+.dial-chip{display:inline-block;font-size:16px;font-weight:600;border:1px dashed var(--ink);border-radius:6px;padding:3px 10px}
+.dial-idea h1{font-size:clamp(3.25rem,8.6vw,8.5rem);line-height:1.2;margin:10px 0 12px}
+.dial-thesis{font-size:clamp(23px,2.5vw,32px);line-height:1.25;letter-spacing:-.025em;text-wrap:balance}
+.dial-hero{justify-self:center;width:100%;max-width:560px}
+.dial-hero img,.dial-product img,.dial-open img{width:100%;border-radius:8px}
+.dial-about{display:grid;gap:24px;align-content:start}
+.dial-main .dial-summary{color:var(--muted);font-size:1.125rem;line-height:1.5}
+.dial-meta{margin:0}
+.dial-product{width:100%;max-width:860px;justify-self:center}
+.dial-credit{font-size:14px;color:var(--muted)}
+a.dial-credit{color:var(--ink);text-decoration:underline}
+.dial-key{font-size:16px;border-block:1px solid var(--ink);padding-block:14px;max-width:none!important}
+
+.dial-intro{font-size:21px;margin-top:20px}
+.dial-try{margin-top:32px}
+.dial-subhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:64px 0 24px}
+.dial-main .dial-screens{list-style:none;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.dial-main .dial-screens li{margin:0;padding:0}
+.dial-screens figure{max-width:480px;margin-inline:auto}
+.dial-screens strong{display:block;font-size:18px;font-weight:600;color:var(--ink)}
+.dial-screens figcaption{font-size:16px!important}
+.dial-note{font-size:16px;color:var(--muted);margin-top:32px}
+
+.dial-columns{display:grid;gap:18px;margin-top:28px}
+.dial-pair{max-width:780px;margin:44px auto 0}
+.dial-main .dial-open{margin-top:32px}
+.dial-inside{display:grid;grid-template-columns:minmax(0,1fr);gap:56px;align-items:start;margin-top:64px}
+.dial-cutaway{max-width:620px;width:100%;justify-self:center}
+.dial-cutaway>figcaption{margin-bottom:8px}
+.dial-logbook{width:100%;max-width:280px;justify-self:center}
+.dial-cutaway ol{margin-top:12px;font-size:17px}
+.dial-cutaway li+li{margin-top:6px}
+.dial-warning{font-size:20px;font-weight:600;line-height:1.35;border:2px dashed var(--ink);border-radius:8px;padding:16px 18px;margin-top:24px}
+
+.dial-split{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:start}
+.dial-copy p{margin-top:20px}
+.dial-plan .dial-split,.dial-input .dial-split{margin-top:36px}
+.dial-plan .dial-copy p:first-child{margin-top:0}
+.dial-idea-box{border:1px solid var(--ink);border-radius:8px;padding:14px 18px}
+.dial-system{width:100%;max-width:480px;margin-inline:auto}
+.dial-plan h3,.dial-input h3{margin-bottom:16px}
+.dial-plan ul+h3,.dial-input ul+h3{margin-top:40px}
+.dial-questions{font-size:20px;line-height:1.4}
+.dial-reply a{display:inline-block;min-height:44px;font-weight:600}
+
+/* On a phone the drawn-on photos run nearly edge to edge, so their words stay readable. */
+@media(max-width:499px){.dial-main .dial-screens svg,.dial-main .dial-pair>svg{width:calc(100% + 28px);margin-inline:-14px}}
+@media(min-width:700px){.dial-main .dial-screens{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){
+.dial-idea{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px;align-items:start}
+.dial-lead{grid-column:1}.dial-about{grid-column:1}
+.dial-hero{grid-column:2;grid-row:1/3}
+.dial-product,.dial-key{grid-column:1/-1}
+.dial-columns{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.dial-inside{grid-template-columns:minmax(0,1fr) minmax(0,300px);column-gap:64px}
+.dial-cutaway ol{columns:2;column-gap:40px}
+.dial-cutaway li{break-inside:avoid}
+.dial-logbook{max-width:300px}
+.dial-split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+}

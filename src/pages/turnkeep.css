@@ -1,0 +1,121 @@
+/* Turnkeep version 2. The teal of the illustration, its brass, and a pale sheet for the CAD. */
+.case--turnkeep{--case-accent:#8a5a14;--felt:#183b46;--brass:#e2b96f;--sheet:#e9ece6}
+.case--turnkeep .case-figure-media{border-radius:0}
+.case--turnkeep :is(.tk-open,.tk-case,.tk-screens){--ink:#f0f1e8;--muted:#b7cdd0;--line:#ffffff38;--accent:var(--brass);background:var(--felt);color:var(--ink)}
+
+/* Opening: the photograph on the left edge, title and story beside it. */
+.case--turnkeep .tk-open{display:grid;grid-template-columns:min(46vw,760px) minmax(0,1fr);column-gap:clamp(32px,5vw,88px);padding-left:0;align-items:start}
+.case--turnkeep .case-hero{padding-bottom:20px}
+.case--turnkeep .case-hero .case-figure-media{aspect-ratio:1000/1400;overflow:hidden}
+/* The crop keeps the case and trims the tools above it. */
+.case--turnkeep .case-hero img{display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 63%}
+.case--turnkeep .case-hero figcaption{padding-left:var(--edge)}
+.case--turnkeep .tk-open-text{display:grid;gap:clamp(28px,3.4vw,56px);padding-block:clamp(28px,4vw,72px)}
+.case--turnkeep .case-heading{display:block;padding:0}
+.case--turnkeep .case-heading h1{font-size:clamp(3.25rem,8.6vw,8.5rem)}
+.case--turnkeep .case-deck{margin-top:18px;max-width:22ch}
+.case--turnkeep .tk-open .case-story p{font-size:clamp(1.15rem,1.45vw,1.5rem)}
+
+/* Version 2: the illustration shares the band's colour, so the case sits straight on the page. */
+.case--turnkeep .tk-case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(24px,3vw,56px);align-items:center;padding-block:clamp(40px,5vw,88px)}
+.case--turnkeep .tk-art{grid-column:2;grid-row:1}
+.case--turnkeep .tk-art .case-figure-media{position:relative}
+.case--turnkeep .tk-art img{display:block;width:100%;height:auto;max-height:none}
+.case--turnkeep .tk-marks{position:absolute;inset:0;width:100%;height:100%}
+
+.case--turnkeep .tk-anatomy{grid-column:1;grid-row:1}
+.case--turnkeep .tk-anatomy h2{font-size:clamp(2rem,3.2vw,3.25rem);line-height:1.34}
+.case--turnkeep .tk-parts{margin-top:16px;border-top:1px solid var(--line)}
+.case--turnkeep .tk-part{border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);column-gap:20px;align-items:baseline}
+.case--turnkeep .tk-part :is(button,h3){font:600 clamp(1.5rem,1.8vw,1.75rem)/1.2 var(--display)}
+.case--turnkeep .tk-part h3{padding-block:10px}
+.case--turnkeep .tk-part p{font-size:16px;line-height:1.45;padding-block:10px;max-width:38ch}
+.case--turnkeep .tk-part button{min-height:48px;padding:8px 0;border:0;background:none;color:inherit;text-align:left;cursor:pointer}
+.case--turnkeep .tk-part button:hover,.case--turnkeep .tk-part button[aria-pressed=true]{color:var(--brass)}
+/* With the script running: names in one column, the chosen note in the other. */
+.case--turnkeep .is-live .tk-parts{display:grid;grid-template-columns:minmax(0,8.5rem) minmax(0,1fr);column-gap:clamp(16px,2vw,32px);border:0;margin-top:24px}
+.case--turnkeep .is-live .tk-part{display:contents}
+.case--turnkeep .is-live .tk-part h3{display:none}
+.case--turnkeep .is-live .tk-part button{grid-column:1;border-top:1px solid var(--line)}
+.case--turnkeep .is-live :is(.tk-part p,.tk-hint){grid-column:2;grid-row:1/span 6;border-top:1px solid var(--line);padding-top:12px;font-size:clamp(1.0625rem,1.3vw,1.25rem);line-height:1.45;max-width:30ch}
+.case--turnkeep .is-live .tk-part:not(.is-active) p,.case--turnkeep .has-part .tk-hint{display:none}
+.case--turnkeep .tk-hint{color:var(--muted)}
+
+.case--turnkeep .tk-marks g{pointer-events:none}
+.case--turnkeep .tk-shade{fill:#183b46d9;opacity:0;transition:opacity .2s}
+.case--turnkeep .tk-line{fill:transparent;stroke:var(--brass);stroke-width:3;stroke-linejoin:round;stroke-opacity:0;pointer-events:all;cursor:pointer}
+.case--turnkeep .tk-line:hover{stroke-opacity:.8}
+.case--turnkeep .tk-marks .is-active .tk-shade{opacity:1}
+.case--turnkeep .tk-marks .is-active .tk-line{stroke-opacity:1}
+
+/* Multiply drops the models' white ground. */
+.case--turnkeep .tk-cad{background:var(--sheet)}
+.case--turnkeep .tk-cad img{mix-blend-mode:multiply;width:100%;height:auto;max-height:none}
+
+.case--turnkeep .tk-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:end;margin-bottom:clamp(32px,4vw,64px)}
+.case--turnkeep .tk-head h2{grid-column:1/9;font-size:clamp(2.25rem,5vw,4.75rem);line-height:1.34}
+.case--turnkeep .tk-head p{grid-column:9/-1;max-width:34ch;padding-bottom:.6em}
+
+/* The screens at their real pixel size. */
+.case--turnkeep .tk-screens{padding-block:clamp(56px,7vw,120px)}
+.case--turnkeep .tk-screens .tk-head p{color:var(--muted)}
+.case--turnkeep .tk-screens ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px var(--gap)}
+.case--turnkeep :is(.tk-screens,.tk-receiving) .case-figure-media,.case--turnkeep .tk-receiving .case-figure-media{width:190px;max-width:100%;padding:10px;background:#000;border-radius:12px}
+.case--turnkeep :is(.tk-screens,.tk-receiving) img{width:170px;height:auto}
+.case--turnkeep .tk-screens h3{margin-top:20px;font-size:clamp(1.5rem,1.9vw,1.875rem);line-height:1.34}
+.case--turnkeep .tk-screens li p{margin-top:6px;max-width:28ch;line-height:1.5}
+
+/* The web app, with the box's side of the exchange next to it. */
+.case--turnkeep .tk-app{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:center;padding-block:clamp(56px,7vw,120px)}
+.case--turnkeep .tk-app-text{grid-column:1/7;display:grid;gap:20px;max-width:38rem}
+.case--turnkeep .tk-app-text h2{font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.34}
+.case--turnkeep .tk-phone{grid-column:7/10}
+.case--turnkeep .tk-phone .case-figure-media{border:1px solid #c9ccc4;border-radius:14px;overflow:hidden}
+.case--turnkeep .tk-phone img{width:100%;height:auto;max-height:none}
+.case--turnkeep .tk-receiving{grid-column:10/-1;align-self:end}
+.case--turnkeep .tk-receiving figcaption{max-width:26ch}
+
+.case--turnkeep .tk-cad{display:grid;grid-template-columns:5fr 5fr 4fr;column-gap:var(--gap);align-items:end;padding-block:clamp(56px,7vw,120px)}
+.case--turnkeep .tk-cad .tk-head{grid-column:1/-1}
+
+/* Version 1. */
+.case--turnkeep .tk-first{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:start;padding-block:clamp(56px,7vw,120px)}
+.case--turnkeep .tk-first-text{grid-column:1/8;display:grid;gap:20px;align-self:center;max-width:44rem}
+.case--turnkeep .tk-first h2{font-size:clamp(2.25rem,4.4vw,4.25rem);line-height:1.34}
+.case--turnkeep .tk-first .case-figure{grid-column:9/-1}
+.case--turnkeep .tk-first :is(img,video){display:block;width:100%;height:auto;max-height:none;margin:0;border-radius:3px;aspect-ratio:478/850;object-fit:cover}
+
+.case--turnkeep .tk-state{border-top:1px solid var(--ink);margin-inline:var(--edge);padding-inline:0;padding-block:clamp(32px,4vw,64px) var(--space)}
+.case--turnkeep .tk-state>h2{font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.34}
+.case--turnkeep .tk-lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px var(--gap);margin-top:24px}
+.case--turnkeep .tk-lists h3{font-size:1.625rem;line-height:1.34}
+.case--turnkeep .tk-lists ul{list-style:none;margin:8px 0 0;padding:0}
+.case--turnkeep .tk-lists li{border-top:1px solid var(--line);padding-block:12px;line-height:1.5}
+.case--turnkeep .tk-files li{padding-block:2px}
+.case--turnkeep .tk-files a{display:inline-flex;gap:8px;align-items:center;min-height:44px}
+
+@media(max-width:1000px){
+.case--turnkeep .tk-case{display:flex;flex-direction:column;align-items:stretch;gap:28px}
+.case--turnkeep .is-live .tk-parts{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 16px;min-height:236px;align-content:start}
+.case--turnkeep .is-live .tk-part button{grid-column:auto;font-size:1.5rem}
+.case--turnkeep .is-live :is(.tk-part p,.tk-hint){order:1;grid-area:auto/1/auto/-1;max-width:52ch}
+.case--turnkeep .tk-screens ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case--turnkeep .tk-app-text{grid-column:1/-1;margin-bottom:40px}
+.case--turnkeep .tk-phone{grid-column:1/8}.case--turnkeep .tk-receiving{grid-column:8/-1}
+.case--turnkeep .tk-head :is(h2,p){grid-column:1/-1}
+}
+@media(max-width:760px){
+.case--turnkeep .tk-open{display:flex;flex-direction:column;align-items:stretch;padding-inline:0}
+.case--turnkeep .tk-open-text{padding:8px var(--edge) 48px}
+.case--turnkeep .case-hero .case-figure-media{aspect-ratio:1000/1150}
+.case--turnkeep :is(.tk-app,.tk-cad){display:flex;flex-direction:column;align-items:stretch;gap:32px}
+.case--turnkeep .tk-head{margin-bottom:24px}.case--turnkeep .tk-cad .tk-head{margin-bottom:0}
+.case--turnkeep .tk-app-text{margin-bottom:0}.case--turnkeep .tk-receiving{align-self:start}
+.case--turnkeep .tk-first{display:flex;flex-direction:column;align-items:stretch;gap:32px}
+.case--turnkeep .tk-first .case-figure{width:min(100%,300px)}
+.case--turnkeep .tk-lists{grid-template-columns:1fr}
+.case--turnkeep .tk-screens li{display:grid;grid-template-columns:132px minmax(0,1fr);column-gap:20px;align-items:center}
+.case--turnkeep .tk-screens ol{grid-template-columns:1fr;gap:28px}
+.case--turnkeep .tk-screens .case-figure-media{width:132px;padding:8px}.case--turnkeep .tk-screens img{width:100%}
+.case--turnkeep .tk-screens h3{margin-top:0}
+}

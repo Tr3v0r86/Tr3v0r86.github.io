@@ -1,0 +1,50 @@
+.case--esp32-experiments{--case-accent:#1d5a49;--mat:#1d5a49;--accent:#1d5a49}
+.case--esp32-experiments .case-heading{padding-bottom:clamp(24px,2.6vw,40px)}
+/* a cutting mat: 1 cm squares with a heavier line every fifth */
+.case--esp32-experiments .es-mat{--muted:#dbe8e1;color:#fff;background-color:var(--mat);background-position:center top;background-size:200px 200px,200px 200px,40px 40px,40px 40px;
+background-image:linear-gradient(#ffffff2b 1px,#0000 1px),linear-gradient(90deg,#ffffff2b 1px,#0000 1px),linear-gradient(#ffffff12 1px,#0000 1px),linear-gradient(90deg,#ffffff12 1px,#0000 1px);
+display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding-block:clamp(24px,3.4vw,56px) clamp(64px,8vw,136px)}
+.case--esp32-experiments .case-figure-media{border-radius:0}
+.case--esp32-experiments .es-mat figcaption{font-size:15px}
+.case--esp32-experiments .case-hero{grid-column:1/7;grid-row:1/3}
+.case--esp32-experiments .case-hero img{max-height:none}
+.case--esp32-experiments .es-sheet{grid-column:7/-1;background:var(--card);color:var(--ink);--muted:#55575b;padding:clamp(22px,3vw,52px);display:grid;gap:clamp(24px,2.4vw,40px);align-self:start}
+.case--esp32-experiments .case-story p{font-size:clamp(1.15rem,1.5vw,1.5rem);line-height:1.42}
+.case--esp32-experiments .es-note h2{font-size:clamp(1.5rem,2.5vw,2.375rem);line-height:1.34}
+.case--esp32-experiments .es-note p{margin-top:12px;max-width:36ch}
+.case--esp32-experiments .es-mat>.es-note{grid-column:7/11;align-self:end;padding-block:40px 34px}
+
+.case--esp32-experiments .es-piece{display:grid;grid-template-columns:subgrid;grid-column:1/-1;margin-top:clamp(64px,8vw,136px);align-items:end}
+.case--esp32-experiments .es-piece .es-note{padding-top:20px}
+.case--esp32-experiments :is(.es-lamp,.es-desk){display:block}
+.case--esp32-experiments .es-lamp{grid-column:8/-1;grid-row:3;margin-top:clamp(150px,19vw,330px)}
+.case--esp32-experiments .es-lamp img{object-position:0 38%}
+.case--esp32-experiments .es-desk{grid-column:1/8;grid-row:3}
+.case--esp32-experiments .es-desk img{object-position:0 78%}
+.case--esp32-experiments .es-box .case-figure{grid-column:5/-1;grid-row:1}.case--esp32-experiments .es-box .es-note{grid-column:1/5;grid-row:1;padding-bottom:34px}
+.case--esp32-experiments .es-box img{object-position:0 24%}
+
+/* the whole bench, edge to edge */
+.case--esp32-experiments .es-wide{padding-inline:0}
+.case--esp32-experiments .es-wide img{max-height:none}
+.case--esp32-experiments .es-wide figcaption{padding-inline:var(--edge);max-width:none}
+
+.case--esp32-experiments .es-shared{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(24px,3vw,48px) var(--gap);align-items:start;padding-block:var(--space) 0}
+.case--esp32-experiments .es-shared h2{grid-column:1/-1;font-size:clamp(1.875rem,3.9vw,3.5rem);}
+.case--esp32-experiments .es-shared>.case-figure{grid-column:1/9}
+.case--esp32-experiments .es-launcher{grid-column:9/-1}
+.case--esp32-experiments .es-launcher .case-figure{max-width:320px}
+.case--esp32-experiments .es-launcher .case-figure-media{outline:1px solid var(--line)}
+.case--esp32-experiments .es-on{padding-block:var(--space) 0}
+.case--esp32-experiments .es-on h2{font-size:clamp(2rem,5.6vw,5.5rem);line-height:1.34}
+.case--esp32-experiments .es-on a{text-decoration-thickness:.04em;text-underline-offset:.3em;line-height:1.5}
+.case--esp32-experiments .es-on p{margin-top:18px}
+
+@media(max-width:860px){
+.case--esp32-experiments .es-mat,.case--esp32-experiments .es-piece{display:flex;flex-direction:column;align-items:stretch}
+.case--esp32-experiments .es-piece{margin-top:64px}
+.case--esp32-experiments .es-mat>.es-note{order:0;padding-block:20px 0}.case--esp32-experiments .case-hero{order:0}.case--esp32-experiments .es-sheet{order:1;margin-top:40px;align-self:auto}.case--esp32-experiments .es-piece{order:2}
+.case--esp32-experiments .es-piece .es-note{padding:16px 0 0}
+.case--esp32-experiments .es-lamp .case-figure{margin-left:22%}.case--esp32-experiments .es-desk .case-figure{margin-right:10%}.case--esp32-experiments .es-box .case-figure{margin-right:calc(0px - var(--edge))}
+.case--esp32-experiments .es-shared{display:flex;flex-direction:column}
+}

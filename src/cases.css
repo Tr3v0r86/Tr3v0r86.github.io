@@ -1,0 +1,113 @@
+/* Project pages: the shared frame, four layout families and the parts in case-kit.mjs.
+   A page's own rules live in src/pages/<slug>.css. Set colour there through --case-* on .case--<slug>. */
+.case{--case-accent:var(--accent);--case-ground:#e9e5dc;--case-ground-ink:var(--ink);--edge:max(var(--gutter),calc((100% - 1600px)/2 + var(--gutter)))}
+/* Every direct child reaches the window edge and pads itself, so a toned band needs no negative margins. */
+.case-main{max-width:none;padding-inline:0}
+.case-main>*{padding-inline:var(--edge)}
+
+.case-topline{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15px;color:var(--muted)}
+.case-topline a{display:flex;white-space:nowrap;align-items:center;min-height:44px;color:var(--ink);text-decoration:none}.case-topline a:hover{text-decoration:underline;color:var(--accent)}
+
+.case-heading{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:end;padding-block:clamp(20px,3.4vw,56px) clamp(28px,3.6vw,56px)}
+.case-heading h1{grid-column:1/9;font-size:clamp(2.75rem,7.4vw,7rem);line-height:1.24;overflow-wrap:break-word;margin-left:-.03em}
+.case-deck{grid-column:9/-1;font-size:clamp(1.25rem,1.9vw,1.875rem);line-height:1.22;text-wrap:balance;padding-bottom:.15em}
+
+/* figures */
+.case-figure{min-width:0}
+.case-figure-media{position:relative;border-radius:3px;overflow:hidden}
+.case-figure-media :is(img,video){display:block;width:100%;height:auto}
+.case-figure--contain .case-figure-media img{max-height:min(880px,86vh);object-fit:contain}
+.case-figure--cover .case-figure-media{aspect-ratio:var(--ratio,3/2)}
+.case-figure--cover .case-figure-media :is(img,video){width:100%;height:100%;object-fit:cover}
+.case-figure video{max-height:min(760px,82svh);width:auto;max-width:100%;margin-inline:auto;background:#000}
+.case-figure figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:var(--muted);max-width:60ch}
+.credit{display:block;margin-top:2px}
+.image-description{font-size:15px;color:var(--muted);max-width:60ch}.image-description summary{cursor:pointer;min-height:44px;align-content:center}.image-description p{padding-bottom:12px}
+
+/* story and facts */
+.case-intro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding-block:clamp(36px,5vw,80px) 0}
+.case-intro .case-story{grid-column:1/8}.case-intro .case-facts{grid-column:9/-1}
+.case-story p{font-size:clamp(1.2rem,1.62vw,1.625rem);line-height:1.42;max-width:38em}
+.case-meta{display:grid;gap:0;border-top:1px solid var(--ink)}
+.case-meta>div{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:12px;padding-block:11px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+.case-meta dt{color:var(--muted)}
+.project-links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:10px;font-size:16px}.project-links a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.case-split{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:start}
+.case-split .case-hero{grid-column:1/7}.case-split-text{grid-column:7/-1;display:grid;gap:clamp(28px,3vw,48px)}
+.case-split .case-story p{font-size:clamp(1.15rem,1.45vw,1.5rem)}
+
+/* bands */
+.case-section{padding-block:var(--space) 0}
+.case-section-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:end;margin-bottom:clamp(24px,3vw,48px)}
+.case-section-head h2{grid-column:1/8;font-size:clamp(1.875rem,3.9vw,3.5rem);line-height:1.34}
+.case-section-head p{grid-column:8/-1;max-width:44ch}
+.tone-dark,.tone-tint,.tone-card{padding-block:clamp(48px,6vw,104px);margin-top:var(--space)}
+.tone-dark{--paper:#151719;--card:#22262a;--ink:#f5f3ee;--muted:#b5b7bb;--line:#3a3e43;--accent:#a9b9ff;background:var(--paper);color:var(--ink)}
+.tone-tint{background:var(--case-ground);color:var(--case-ground-ink)}
+.tone-card{background:var(--card)}
+.tone-dark+.tone-dark,.tone-tint+.tone-tint{margin-top:0}
+.case-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px var(--gap);align-items:start}
+.case-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,4vw,64px) var(--gap);align-items:end}
+.case-gallery-grid--1{grid-template-columns:minmax(0,1fr)}.case-gallery-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.case-gallery-grid .is-wide{grid-column:1/-1}
+
+/* "A decision I made" */
+.case-decision{display:grid;gap:12px;max-width:46rem;border-left:3px solid var(--case-accent);padding-left:clamp(18px,2vw,32px)}
+.case-main>.case-decision{max-width:none;border:0;padding-block:var(--space) 0;padding-inline:var(--edge)}
+.case-main>.case-decision>*{max-width:46rem}
+.case-decision-label{font-size:15px;color:var(--muted)}
+.case-decision-question{font:600 clamp(1.5rem,2.6vw,2.5rem)/1.1 var(--display);text-wrap:balance}
+
+/* controls */
+.control{min-height:44px;padding:9px 16px;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit;font:500 16px/1.25 var(--font);cursor:pointer;transition:background .15s,color .15s}
+.control:hover{background:color-mix(in srgb,currentColor 9%,transparent)}
+.control[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.control:disabled{opacity:.45;cursor:default}
+.case-choices{display:flex;flex-wrap:wrap;gap:8px}
+/* Shown only when the page script has started. Scripts add .is-live to the demo. */
+[data-demo]:not(.is-live) .needs-script{display:none}
+
+/* continue */
+.case-related{padding-block:var(--space) clamp(24px,3vw,48px)}
+.case-related-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px var(--gap)}
+.case-next h2{font:500 16px/1.4 var(--font);letter-spacing:0;border-top:1px solid var(--ink);padding-block:12px}
+.case-next a{display:grid;gap:4px;text-decoration:none}
+.case-next strong{font:600 clamp(1.5rem,2.6vw,2.375rem)/1.34 var(--display);margin-top:12px}
+.case-next small{font-size:14px;line-height:1.4;color:var(--muted)}
+.case-next a:hover strong{text-decoration:underline;text-decoration-thickness:2px}
+.case-next-media{position:relative;aspect-ratio:16/10;border-radius:3px;overflow:hidden;background:var(--card)}
+.case-next-media img{width:100%;height:100%;object-fit:cover}
+.case-next-media.artifact--screen{display:flex;justify-content:center;align-items:center;padding:24px;background:color-mix(in oklch,var(--tint) 38%,var(--paper))}
+.case-next-media.artifact--screen img{width:auto;height:auto;max-width:100%;max-height:100%;min-height:0;object-fit:contain;border-radius:6px}
+.case-related-foot{display:flex;justify-content:space-between;margin-top:32px;border-top:1px solid var(--line)}.case-related-foot a{min-height:44px;display:flex;align-items:center;gap:6px;text-decoration:none}.case-related-foot a:hover{text-decoration:underline}
+
+/* layout families: small, deliberate differences. Pages add the rest. */
+.layout-digital .case-hero .case-figure-media{background:var(--case-ground);padding:clamp(24px,4vw,64px);display:flex;justify-content:center}
+.layout-digital .case-hero img{width:auto;max-height:min(720px,76vh);border-radius:10px;box-shadow:0 18px 40px -18px #0006}
+.layout-investigation .case-heading h1{font-size:clamp(2.75rem,6.4vw,6rem)}
+.layout-investigation .case-story p{font-size:clamp(1.25rem,1.9vw,1.875rem);line-height:1.36}
+
+@media(max-width:1000px){
+.case-heading h1{grid-column:1/-1}.case-deck{grid-column:1/-1;margin-top:16px;max-width:26ch}
+.case-intro .case-story{grid-column:1/-1}.case-intro .case-facts{grid-column:1/-1;margin-top:32px}
+.case-section-head h2,.case-section-head p{grid-column:1/-1}.case-section-head p{margin-top:14px}
+}
+@media(max-width:760px){
+.case-split{display:flex;flex-direction:column;gap:28px;align-items:stretch}
+.case-gallery-grid,.case-gallery-grid--3{grid-template-columns:1fr}
+.case-related-grid{grid-template-columns:1fr}
+}
+/* Six versions of the personal system, on the Second Brain Builder page. */
+.brain-evolution{padding-top:var(--space)}
+.brain-evolution-intro{max-width:650px;margin-bottom:2rem}
+.brain-evolution h2{font-size:clamp(1.875rem,3.9vw,3.5rem);line-height:1.34;}
+.brain-evolution-intro>p{margin-top:1rem}
+.brain-evolution-stages{list-style:none;padding:0;margin:0}
+.brain-evolution-stages>li{display:grid;grid-template-columns:140px 1.5fr 1fr;gap:2rem;padding:2rem 0;border-top:1px solid currentColor}
+.brain-version{display:flex;flex-direction:column;gap:.5rem}
+.brain-version strong{font:600 1.75rem/1.2 var(--font);font-variant-numeric:tabular-nums}
+.brain-version time,.brain-lesson>span{font-size:.875rem}
+.brain-evolution h3{font-size:1.5rem;line-height:1.3;margin:0 0 .5rem}
+.brain-lesson p{margin-top:.5rem}
+.brain-evolution-current{border-bottom:1px solid currentColor}
+@media(max-width:700px){.brain-evolution-stages>li{grid-template-columns:70px 1fr;gap:1rem}.brain-lesson{grid-column:2}}

@@ -4,38 +4,50 @@
     "origin": "https://trevorcardozo.com"
   },
   "expectedSlugs": [
-    "moss",
-    "pocketframe",
-    "trevos",
     "turnkeep",
+    "reggio-projects",
     "padlano",
     "papercolor-cal",
+    "moss",
     "elc-portal",
+    "minutes",
+    "trevos",
+    "daybook",
+    "trips",
     "second-brain-builder",
-    "jarvis",
+    "atlas",
     "bodybrain",
-    "reggio-projects",
+    "project-dashboard",
+    "custom-media-databank",
     "learning-and-making",
+    "pocketframe",
+    "jarvis",
+    "esp32-experiments",
     "pomodoist",
     "cal",
-    "project-dashboard",
-    "esp32-experiments",
-    "trips",
-    "custom-media-databank",
-    "minutes",
-    "daybook"
+    "station-keeper"
   ],
   "projects": [
     {
       "slug": "turnkeep",
       "title": "Turnkeep",
-      "descriptor": "A printed character case with a digital companion",
+      "descriptor": "Dice, a mini and a character, in one small case",
       "status": "Open-source prototype",
-      "role": "Case design, CAD and firmware",
-      "order": 4,
+      "role": "Case design, CAD, firmware and web app",
+      "order": 1,
       "featured": true,
+      "tier": "Signature",
+      "layout": "object",
+      "categories": [
+        "Objects",
+        "Software"
+      ],
+      "related": [
+        "trevos",
+        "reggio-projects"
+      ],
       "collectionFrame": "photo",
-      "summary": "I designed Turnkeep to put dice, a character display and the things I reach for during a tabletop game into one printed case. The physical prototype sits alongside an open design: editable CAD, printable parts, firmware and build instructions that other makers can adapt. The case is taking shape on the workbench; phone import and transfer are still simulated in the public demo.",
+      "summary": "Turnkeep holds dice, a mini and a small character screen in one printed case. The first version was heavy and thick, the lid warped, and the covering got in the way of the magnets. For version 2 I started again from what goes inside. It’s about a third of the volume, the lid turns over into a rolling tray, and two buttons keep track of damage and rests. Characters are made in a web app, with no account. I’ve test printed the case and I’m still working on the fit.",
       "cover": {
         "src": "/media/turnkeep-prototype-1000-07cfc67341.webp",
         "width": 1000,
@@ -58,155 +70,243 @@
           }
         ],
         "alt": "Physical Turnkeep prototype open on the workbench with dice and character components",
-        "caption": "The physical prototype, on the workbench"
+        "caption": "Version 1, on the workbench"
       },
       "gallery": [
+        {
+          "src": "/media/turnkeep-v2-case-1600-87e5af1b01.webp",
+          "width": 1600,
+          "height": 1281,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-case-480-695fe98959.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-case-960-d0f39df912.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-case-1600-87e5af1b01.webp",
+              "width": 1600,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Illustration of the open Turnkeep version 2 case, with seven red dice, a yellow pawn and an upright character screen in the base, and the lid docked behind it as a rolling tray",
+          "caption": "Illustration drawn from the CAD model",
+          "layout": "wide"
+        },
+        {
+          "src": "/media/turnkeep-v2-screen-main-340-18a2381c8d.webp",
+          "width": 340,
+          "height": 640,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-screen-main-340-18a2381c8d.webp",
+              "width": 340,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Turnkeep main screen for Mara Vale: 27 of 40 health with 5 temporary, armour class 18, save DC 13, and two rows of dots for uses left",
+          "caption": "Firmware simulator",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/turnkeep-v2-screen-damage-340-7e1ff1b54d.webp",
+          "width": 340,
+          "height": 640,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-screen-damage-340-7e1ff1b54d.webp",
+              "width": 340,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Turnkeep damage screen: minus 2 is counted in while the large number still shows 27",
+          "caption": "Firmware simulator",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/turnkeep-v2-screen-pools-340-e25866ca0a.webp",
+          "width": 340,
+          "height": 640,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-screen-pools-340-e25866ca0a.webp",
+              "width": 340,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Turnkeep pools screen listing a spell slot, Second Wind, Action Surge and hit dice, with an undo row",
+          "caption": "Firmware simulator",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/turnkeep-v2-screen-rest-340-b291a9c5a7.webp",
+          "width": 340,
+          "height": 640,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-screen-rest-340-b291a9c5a7.webp",
+              "width": 340,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Turnkeep rest screen showing what a short rest and a long rest would each give back",
+          "caption": "Firmware simulator",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/turnkeep-v2-app-editor-780-5bcd003126.webp",
+          "width": 780,
+          "height": 1556,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-app-editor-480-94edf8ede7.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-app-editor-780-5bcd003126.webp",
+              "width": 780,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Turnkeep web app on a phone-sized screen: the editor for Mara Vale, with a preview of the box’s screen and a Send to box button",
+          "caption": "The web app, with its made-up example character",
+          "layout": "detail"
+        },
+        {
+          "src": "/media/turnkeep-v2-screen-receiving-340-7be5f83071.webp",
+          "width": 340,
+          "height": 640,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-screen-receiving-340-7be5f83071.webp",
+              "width": 340,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Turnkeep screen showing Receiving, 61 percent",
+          "caption": "Firmware simulator",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/turnkeep-v2-cad-closed-1055-4d33bfaa88.webp",
+          "width": 1055,
+          "height": 644,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-cad-closed-480-64fbb9d85e.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-cad-closed-960-29bb4d48d1.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-cad-closed-1055-4d33bfaa88.webp",
+              "width": 1055,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "CAD model of the closed case: a blue lid on a stone-coloured base, with a stepped seam around the USB opening",
+          "caption": "CAD model",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/turnkeep-v2-cad-docked-1011-d98bd49009.webp",
+          "width": 1011,
+          "height": 766,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-cad-docked-480-6d108ce3d2.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-cad-docked-960-2f2045addf.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-cad-docked-1011-d98bd49009.webp",
+              "width": 1011,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "CAD model of the empty base with the lid turned over and docked behind it",
+          "caption": "CAD model",
+          "layout": "pair"
+        },
+        {
+          "src": "/media/turnkeep-v2-cad-exploded-801-7d9c58cf6a.webp",
+          "width": 801,
+          "height": 975,
+          "variants": [
+            {
+              "src": "/media/turnkeep-v2-cad-exploded-480-1c884df6e3.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/turnkeep-v2-cad-exploded-801-7d9c58cf6a.webp",
+              "width": 801,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Exploded CAD model: lid, button cap, display board, battery guard and battery above a base holding block versions of the dice and mini",
+          "caption": "CAD model · dice, mini, board and battery are stand-in shapes",
+          "layout": "detail"
+        },
         {
           "src": "/media/turnkeep-in-hand-be14fb95f3.mp4",
           "poster": "/media/turnkeep-in-hand-poster-478-0054db0128.webp",
           "width": 478,
           "height": 850,
           "alt": "Hands tapping through damage, character and spell screens on the Turnkeep display, then opening the case to the dice tray",
-          "caption": "In hand · the prototype in use",
+          "caption": "Version 1, in use",
           "layout": "detail"
-        },
-        {
-          "src": "/media/turnkeep-product-hero-1600-e2a49b2f9a.webp",
-          "width": 1600,
-          "height": 1219,
-          "variants": [
-            {
-              "src": "/media/turnkeep-product-hero-480-8556f22d82.webp",
-              "width": 480,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/turnkeep-product-hero-960-a3f98c826e.webp",
-              "width": 960,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/turnkeep-product-hero-1600-e2a49b2f9a.webp",
-              "width": 1600,
-              "type": "image/webp"
-            }
-          ],
-          "alt": "Open Turnkeep case with storage and a small character display",
-          "caption": "Open and docked · actual CAD render",
-          "layout": "wide"
-        },
-        {
-          "src": "/media/turnkeep-closed-1600-2a34c4f0f3.webp",
-          "width": 1600,
-          "height": 1244,
-          "variants": [
-            {
-              "src": "/media/turnkeep-closed-480-0bf35f4668.webp",
-              "width": 480,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/turnkeep-closed-960-89cec70b62.webp",
-              "width": 960,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/turnkeep-closed-1600-2a34c4f0f3.webp",
-              "width": 1600,
-              "type": "image/webp"
-            }
-          ],
-          "alt": "Closed Turnkeep case with ribbed sliding lid",
-          "caption": "Packed for the next game · CAD render",
-          "layout": "pair"
-        },
-        {
-          "src": "/media/turnkeep-exploded-1600-7e0d82a521.webp",
-          "width": 1600,
-          "height": 1244,
-          "variants": [
-            {
-              "src": "/media/turnkeep-exploded-480-24d0685ad5.webp",
-              "width": 480,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/turnkeep-exploded-960-5e6de6e26b.webp",
-              "width": 960,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/turnkeep-exploded-1600-7e0d82a521.webp",
-              "width": 1600,
-              "type": "image/webp"
-            }
-          ],
-          "alt": "Case body, sliding lid and display module separated",
-          "caption": "The parts behind the case · CAD render",
-          "layout": "pair"
-        },
-        {
-          "src": "/media/turnkeep-screen-320-33d7956be0.webp",
-          "width": 320,
-          "height": 170,
-          "variants": [
-            {
-              "src": "/media/turnkeep-screen-320-33d7956be0.webp",
-              "width": 320,
-              "type": "image/webp"
-            }
-          ],
-          "alt": "Simulated tabletop character display with health and actions",
-          "caption": "The offline companion · firmware simulator",
-          "layout": "wide"
         }
       ],
       "links": [
         {
-          "label": "Build Turnkeep",
+          "label": "Turnkeep site",
           "href": "/turnkeep/"
         },
         {
+          "label": "Open the web app",
+          "href": "/turnkeep/app/"
+        },
+        {
           "label": "View source",
-          "href": "https://github.com/Tr3v0r86/turnkeep"
+          "href": "https://github.com/Tr3v0r86/turnkeep/tree/v2"
         }
-      ],
-      "collectionCover": {
-        "src": "/media/turnkeep-tabletop-concept-1536-e985d9a939.webp",
-        "width": 1536,
-        "height": 1024,
-        "variants": [
-          {
-            "src": "/media/turnkeep-tabletop-concept-480-ca8730a515.webp",
-            "width": 480,
-            "type": "image/webp"
-          },
-          {
-            "src": "/media/turnkeep-tabletop-concept-960-c5fff88955.webp",
-            "width": 960,
-            "type": "image/webp"
-          },
-          {
-            "src": "/media/turnkeep-tabletop-concept-1536-e985d9a939.webp",
-            "width": 1536,
-            "type": "image/webp"
-          }
-        ],
-        "alt": "AI-generated Turnkeep concept with dice and a character display on a gaming table",
-        "caption": "AI-generated concept · physical prototype inside",
-        "layout": "wide"
-      }
+      ]
     },
     {
       "slug": "reggio-projects",
       "title": "Reggio projects",
-      "descriptor": "Children are makers · 15 years of Reggio-inspired projects",
+      "descriptor": "15 years of making things with children",
       "status": "Educational practice",
       "role": "Creating the conditions, sharing expertise and co-facilitating",
-      "order": 11,
+      "order": 2,
       "featured": true,
+      "tier": "Signature",
+      "layout": "investigation",
+      "categories": [
+        "Education"
+      ],
+      "related": [
+        "elc-portal",
+        "turnkeep"
+      ],
       "collectionFrame": "photo",
-      "summary": "Children are makers. Given time, trust and access to expertise, they can design, make and publish work at the intersection of creativity and functionality. For 15 years, I have explored that belief through Reggio-inspired projects with children in Bangkok: drawings become working circuits and moving machines; a Year 6 AI sprint becomes a student newspaper website. My role is to create the conditions, share tools and expertise, and document the process while keeping children’s ideas and authorship at the centre.",
+      "summary": "What happens when children get the same tools adults use to make things? For 15 years I’ve been asking that through Reggio-inspired projects in Bangkok. Drawings become working circuits and moving machines. A terrarium gets a humidity sensor. In a Year 6 AI sprint, children critique an AI-made draft of their newspaper website. My part is to create the conditions, share tools and expertise, and document what happens. The ideas and the authorship stay with the children.",
       "cover": {
         "src": "/media/reggio-garden-installation-1000-f434cac676.webp",
         "width": 1000,
@@ -285,29 +385,29 @@
             }
           ],
           "alt": "A projected pattern falls across a constructed model",
-          "caption": "Light, shadow and a constructed world",
+          "caption": "Light projected across a model",
           "layout": "pair",
           "credit": {
             "text": "Children’s project work; educational facilitation/documentation by Trevor Cardozo, ELC."
           }
         },
         {
-          "src": "/media/reggioprojects2-1000-a6f1551f56.webp",
+          "src": "/media/reggioprojects2-clean-1000-d1c42060c5.webp",
           "width": 1000,
           "height": 1778,
           "variants": [
             {
-              "src": "/media/reggioprojects2-480-c709aa13bb.webp",
+              "src": "/media/reggioprojects2-clean-480-dea26ceeb8.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/reggioprojects2-960-65f95e6da3.webp",
+              "src": "/media/reggioprojects2-clean-960-262dc7cdcc.webp",
               "width": 960,
               "type": "image/webp"
             },
             {
-              "src": "/media/reggioprojects2-1000-a6f1551f56.webp",
+              "src": "/media/reggioprojects2-clean-1000-d1c42060c5.webp",
               "width": 1000,
               "type": "image/webp"
             }
@@ -320,51 +420,46 @@
           }
         },
         {
-          "src": "/media/reggioprojects3-1000-8c3a398471.webp",
+          "src": "/media/reggioprojects3-clean-1000-2f4ba89e7c.webp",
           "width": 1000,
           "height": 1778,
           "variants": [
             {
-              "src": "/media/reggioprojects3-480-a2ea0a1562.webp",
+              "src": "/media/reggioprojects3-clean-480-45abe0e761.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/reggioprojects3-960-5e4ad0bb99.webp",
+              "src": "/media/reggioprojects3-clean-960-7677ccbf59.webp",
               "width": 960,
               "type": "image/webp"
             },
             {
-              "src": "/media/reggioprojects3-1000-8c3a398471.webp",
+              "src": "/media/reggioprojects3-clean-1000-2f4ba89e7c.webp",
               "width": 1000,
               "type": "image/webp"
             }
           ],
-          "alt": "Terrariums sit alongside electronics and project documentation",
-          "caption": "Living systems meet digital materials",
+          "alt": "Jars of soil samples beside a breadboard, an Arduino and an annotated sensor diagram",
+          "caption": "Soil samples beside a plan for a sensor",
           "layout": "pair",
           "credit": {
             "text": "Children’s project work; educational facilitation/documentation by Trevor Cardozo, ELC."
           }
         },
         {
-          "src": "/media/reggioprojects4-1000-453937794e.webp",
-          "width": 1000,
-          "height": 1778,
+          "src": "/media/reggioprojects4-clean-850-950debc641.webp",
+          "width": 850,
+          "height": 1480,
           "variants": [
             {
-              "src": "/media/reggioprojects4-480-1f3c09bcc9.webp",
+              "src": "/media/reggioprojects4-clean-480-f9e6019c69.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/reggioprojects4-960-51ad64a997.webp",
-              "width": 960,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/reggioprojects4-1000-453937794e.webp",
-              "width": 1000,
+              "src": "/media/reggioprojects4-clean-850-950debc641.webp",
+              "width": 850,
               "type": "image/webp"
             }
           ],
@@ -397,7 +492,7 @@
             }
           ],
           "alt": "A terrarium linked to an Arduino, humidity sensor and display",
-          "caption": "A living system, made measurable",
+          "caption": "A terrarium wired to a humidity sensor and a display",
           "layout": "pair",
           "credit": {
             "text": "Children’s project work; educational facilitation/documentation by Trevor Cardozo, ELC."
@@ -460,28 +555,28 @@
           }
         },
         {
-          "src": "/media/reggioprojects9-1600-f063ca8fac.webp",
-          "width": 1600,
-          "height": 900,
+          "src": "/media/reggioprojects9-clean-1096-891b5c0df5.webp",
+          "width": 1096,
+          "height": 676,
           "variants": [
             {
-              "src": "/media/reggioprojects9-480-90939c45da.webp",
+              "src": "/media/reggioprojects9-clean-480-b359ead284.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/reggioprojects9-960-77529d0583.webp",
+              "src": "/media/reggioprojects9-clean-960-b16caa5b62.webp",
               "width": 960,
               "type": "image/webp"
             },
             {
-              "src": "/media/reggioprojects9-1600-f063ca8fac.webp",
-              "width": 1600,
+              "src": "/media/reggioprojects9-clean-1096-891b5c0df5.webp",
+              "width": 1096,
               "type": "image/webp"
             }
           ],
           "alt": "Arduino, breadboard and sensor alongside a circuit explanation",
-          "caption": "Connecting diagrams with something you can test",
+          "caption": "A sensor circuit beside the sheet that explains it",
           "layout": "wide",
           "credit": {
             "text": "Children’s project work; educational facilitation/documentation by Trevor Cardozo, ELC."
@@ -528,7 +623,7 @@
           "credit": {
             "text": "Children’s design work; co-facilitated by Trevor, Goldie and Anat, ELC."
           },
-          "textEquivalent": "The critique asks for purposeful colours, a logo that looks more like an elephant, and a different sticky-note colour."
+          "textEquivalent": "Handwritten notes critiquing a draft of the student newspaper website. A tag says the website draft is by Claude. The notes say the colours feel random and not purposeful, the logo doesn’t look good and should be replaced with the children’s own, and the sticky note colour should change because it looks stereotypical. Small elephants and a hand-lettered logo are drawn around them."
         }
       ],
       "links": []
@@ -539,11 +634,20 @@
       "descriptor": "Padel rotations, scoring and leagues from one phone",
       "status": "Live web app",
       "role": "Web app design and development",
-      "order": 5,
+      "order": 3,
       "featured": true,
+      "tier": "Signature",
+      "layout": "digital",
+      "categories": [
+        "Software"
+      ],
+      "related": [
+        "trips",
+        "reggio-projects"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "chartreuse",
-      "summary": "I built Padlano for the organising that happens between games of padel. From one phone, it creates Americano rotations, records scores and ranks players by average points when someone sits out. Players can use it without an account, keep a session on their device or choose to share sessions and leagues. Latecomers can join mid-session, and a game can move between one and two courts. The notebook and electronics shown here belong to a related scoring-device experiment; the web app is live, and an Android version is in preparation.",
+      "summary": "Seven people turn up to play padel. There are two courts, someone is running late, and somebody has to work out who plays next. I made Padlano for that person. It runs Americano rotations, keeps score and ranks by average points when people sit out. Latecomers can join mid-session. You don’t need an account, and sharing is a choice. The web app is live and an Android version is in preparation. The notebook and electronics belong to a related scoring-device experiment.",
       "cover": {
         "src": "/media/padlano-court-390-4ddf100364.webp",
         "width": 390,
@@ -600,22 +704,22 @@
           "layout": "pair"
         },
         {
-          "src": "/media/padlano-puck-sketches-1000-c9ae3a2df0.webp",
+          "src": "/media/padlano-puck-sketches-clean-1000-6b94fa2e04.webp",
           "width": 1000,
-          "height": 1778,
+          "height": 1388,
           "variants": [
             {
-              "src": "/media/padlano-puck-sketches-480-f4599d3fb8.webp",
+              "src": "/media/padlano-puck-sketches-clean-480-e0d3de4bb1.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/padlano-puck-sketches-960-c51da83bf7.webp",
+              "src": "/media/padlano-puck-sketches-clean-960-2c572d8937.webp",
               "width": 960,
               "type": "image/webp"
             },
             {
-              "src": "/media/padlano-puck-sketches-1000-c9ae3a2df0.webp",
+              "src": "/media/padlano-puck-sketches-clean-1000-6b94fa2e04.webp",
               "width": 1000,
               "type": "image/webp"
             }
@@ -623,7 +727,7 @@
           "alt": "Hand-drawn Padlano Puck screens for scoring, rounds and standings beside a round display",
           "caption": "Working out the Padlano Puck on paper",
           "layout": "pair",
-          "textEquivalent": "The notebook explores a circular scoring interface, round previews, player names, standings and a pre-game view. These are sketches for the hardware companion, not features claimed for the live web app."
+          "textEquivalent": "The notebook explores a circular scoring interface, round previews, player names and standings. These are sketches for the hardware companion, not features claimed for the live web app."
         }
       ],
       "links": [
@@ -636,13 +740,23 @@
     {
       "slug": "papercolor-cal",
       "title": "PaperColor Calendar",
-      "descriptor": "A once-a-day calendar on a colour E Ink fridge display",
+      "descriptor": "A fridge calendar that wakes up once a day",
       "status": "Open-source prototype",
       "role": "Firmware, calendar data path and cradle design",
-      "order": 6,
+      "order": 4,
       "featured": true,
+      "tier": "Signature",
+      "layout": "object",
+      "categories": [
+        "Objects",
+        "Software"
+      ],
+      "related": [
+        "daybook",
+        "padlano"
+      ],
       "collectionFrame": "photo",
-      "summary": "PaperColor Calendar puts the day's Google Calendar on our fridge. An M5Stack PaperColor wakes itself at 04:00, fetches two weeks of events, draws today in six flat E Ink colours and powers off completely until the next morning. Three buttons walk through the days. There is no sign-in on the device: a small Apps Script on my own account serves the data. A 3D-printed magnetic cradle holds it on the door. It has run daily since late September; the firmware, tests and cradle files are public.",
+      "summary": "Every morning at four, a small computer on our fridge wakes up, fetches two weeks of Google Calendar, draws today in six flat colours and switches itself off. Unless someone presses a button to look at another day, that’s all it does. There’s no sign-in on the device; a small Apps Script on my own account serves the data. I designed a 3D-printed magnetic cradle to hold it on the door. It has run daily since late September 2026. The firmware, tests and cradle files are public.",
       "cover": {
         "src": "/media/papercolor-cal-fridge-1128-f2a8b4e42c.webp",
         "width": 1128,
@@ -752,13 +866,22 @@
     {
       "slug": "learning-and-making",
       "title": "A school for making",
-      "descriptor": "An alternative middle school built around making",
+      "descriptor": "An alternative middle school concept built around making",
       "status": "In development",
       "role": "Project lead: learning model, programme and spaces",
-      "order": 12,
+      "order": 16,
       "featured": true,
+      "tier": "Selected",
+      "layout": "investigation",
+      "categories": [
+        "Education"
+      ],
+      "related": [
+        "esp32-experiments",
+        "padlano"
+      ],
       "collectionFrame": "photo",
-      "summary": "This alternative middle school concept brings together my training in alternative education, professional work in school operations and practice as a maker. Young people investigate questions by designing, building and testing things in shared workshops. I lead the project, connecting that learning model with the programme, tools, materials and spaces it needs. A community maker space is a later ambition. The woodshop and fablab renders explore those conditions; the diagrams show the inquiry cycle. These are concept visualisations for a school in development.",
+      "summary": "This is a concept for an alternative middle school where young people investigate questions by designing, building and testing things in shared workshops. I lead the project, working out how the learning model, programme, tools, materials and rooms fit together. It draws on my training in alternative education, my work in school operations and my own practice as a maker. A community maker space is a later ambition. The woodshop and fablab are concept renders, not finished rooms; the diagrams show the inquiry cycle.",
       "cover": {
         "src": "/media/school-woodshop-concept-1600-d327961310.webp",
         "width": 1600,
@@ -816,27 +939,27 @@
           }
         },
         {
-          "src": "/media/school-concept-desk-1600-aa864b0c84.webp",
+          "src": "/media/school-concept-desk-clean-1600-3d5390d841.webp",
           "width": 1600,
-          "height": 903,
+          "height": 640,
           "variants": [
             {
-              "src": "/media/school-concept-desk-480-08ffd4d631.webp",
+              "src": "/media/school-concept-desk-clean-480-ea986e8a8b.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/school-concept-desk-960-24cc00625c.webp",
+              "src": "/media/school-concept-desk-clean-960-ee5b23e1c4.webp",
               "width": 960,
               "type": "image/webp"
             },
             {
-              "src": "/media/school-concept-desk-1600-aa864b0c84.webp",
+              "src": "/media/school-concept-desk-clean-1600-3d5390d841.webp",
               "width": 1600,
               "type": "image/webp"
             }
           ],
-          "alt": "A laptop showing an atelier moodboard beside notebook layout sketches, pens and making tools",
+          "alt": "A laptop showing an atelier moodboard of photographs and hand-drawn layouts, surrounded by pens and making tools",
           "caption": "At the desk: references, sketches and the first spatial ideas",
           "layout": "wide",
           "credit": {
@@ -844,22 +967,22 @@
           }
         },
         {
-          "src": "/media/school-concept-room-planning-1600-9220f168fb.webp",
+          "src": "/media/school-concept-room-planning-clean-1600-d1b4dcce1e.webp",
           "width": 1600,
           "height": 791,
           "variants": [
             {
-              "src": "/media/school-concept-room-planning-480-65c8a770a1.webp",
+              "src": "/media/school-concept-room-planning-clean-480-6ffa91cfda.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/school-concept-room-planning-960-9bfd25046f.webp",
+              "src": "/media/school-concept-room-planning-clean-960-d28d7a6a9d.webp",
               "width": 960,
               "type": "image/webp"
             },
             {
-              "src": "/media/school-concept-room-planning-1600-9220f168fb.webp",
+              "src": "/media/school-concept-room-planning-clean-1600-d1b4dcce1e.webp",
               "width": 1600,
               "type": "image/webp"
             }
@@ -917,40 +1040,6 @@
           "caption": "Learning through a cycle of practical inquiry",
           "layout": "pair",
           "textEquivalent": "A real question connects four recurring activities: investigate, make, share and reflect."
-        },
-        {
-          "src": "/media/corita-rules-clean-1000-2606447f11.webp",
-          "width": 1000,
-          "height": 1357,
-          "variants": [
-            {
-              "src": "/media/corita-rules-clean-480-85c354b8b4.webp",
-              "width": 480,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/corita-rules-clean-960-eefe9a9358.webp",
-              "width": 960,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/corita-rules-clean-1000-2606447f11.webp",
-              "width": 1000,
-              "type": "image/webp"
-            }
-          ],
-          "alt": "Corita Kent’s Immaculate Heart College Art Department Rules poster",
-          "caption": "A reference for the culture of the workshop",
-          "layout": "pair",
-          "credit": {
-            "text": "Corita Kent, Immaculate Heart College Art Department Rules. © Corita Art Center. Reference, not my work.",
-            "url": "https://www.corita.org/tenrules"
-          },
-          "accessibleLink": {
-            "label": "Read the art-department rules at Corita Art Center",
-            "href": "https://www.corita.org/tenrules"
-          },
-          "textEquivalent": "A guiding reference for a workshop culture built on trust, experimentation, sustained practice and learning with other people. The linked source provides the complete rules."
         }
       ],
       "links": [
@@ -963,14 +1052,24 @@
     {
       "slug": "elc-portal",
       "title": "Parent Portal",
-      "descriptor": "A family app, with a staff editor and database behind it",
+      "descriptor": "A school week on a parent’s phone",
       "status": "Live school platform",
       "role": "Family experience design, app and database development",
-      "order": 7,
+      "order": 6,
       "featured": true,
+      "tier": "Signature",
+      "layout": "digital",
+      "categories": [
+        "Software",
+        "Education"
+      ],
+      "related": [
+        "project-dashboard",
+        "moss"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "cobalt",
-      "summary": "Version 2 turns the parent portal from a website into a phone app with a database behind it. The app answers a parent’s practical questions: what is on this week, what can my child join and where do I go next? One codebase covers iPhone and Android and opens offline. Staff change events and pages in a browser editor, an approver publishes, and the app and calendar feeds update together. Version 1 is the live website. Version 2 is built and tested on my own machine, not yet released.",
+      "summary": "What’s on this week? What can my child join? Where do I go next? Parent Portal is there to answer those questions. Version 1 is a live website. Version 2 is an app for iPhone and Android, built from one codebase, that opens offline and has a database behind it. Staff change events and pages in a browser editor, an approver publishes, and the app and calendar feeds update together. Version 2 is built and tested on my own machine. It isn’t released yet.",
       "cover": {
         "src": "/media/parent-portal-v2-week-1170.webp",
         "width": 1170,
@@ -1117,13 +1216,24 @@
     {
       "slug": "pomodoist",
       "title": "Pomodoist",
-      "descriptor": "Todoist tasks and a focus timer, within reach",
+      "descriptor": "One task and a focus timer on a desk dial",
       "status": "Hardware/software prototype",
       "role": "Firmware, Todoist integration and interaction design",
-      "order": 13,
+      "order": 20,
       "featured": true,
+      "tier": "Workbench",
+      "layout": "world",
+      "categories": [
+        "Objects",
+        "Software",
+        "Experiments"
+      ],
+      "related": [
+        "trevos",
+        "bodybrain"
+      ],
       "collectionFrame": "photo",
-      "summary": "Pomodoist keeps one chosen task and a focus timer on my desk. I turn the puck’s dial to choose a Todoist task and session length, then work without reopening my task list on a laptop or phone. It runs as an independent app inside TrevOS, alongside Cal. The public source includes the app and its shared dependencies so other makers can adapt it to their own focus device.",
+      "summary": "I turn a dial to choose one Todoist task and a session length, then get to work without reopening the whole list on a laptop or phone. Pomodoist keeps that task and its timer on my desk. It runs as its own app inside TrevOS, next to Cal. The public source includes the app and the shared parts it depends on, so other makers can adapt it to their own focus device.",
       "cover": {
         "src": "/media/trevos-focus-360-6d063f99c1.webp",
         "width": 360,
@@ -1218,11 +1328,20 @@
       "descriptor": "A project-management tool in a single HTML file",
       "status": "Public source",
       "role": "Dashboard design, development and public template",
-      "order": 15,
+      "order": 14,
       "featured": true,
+      "tier": "Selected",
+      "layout": "digital",
+      "categories": [
+        "Software"
+      ],
+      "related": [
+        "elc-portal",
+        "moss"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "cobalt",
-      "summary": "I turned a tool from my school operations work into a single HTML file that other people can adapt and host. The dashboard keeps priorities, completion and weekly progress notes together, with browser storage and an optional shareable view. There is no server to set up for the basic version. The public demo uses sample projects, and the source includes instructions for making it your own.",
+      "summary": "How little software does a project dashboard need? This one is a single HTML file. It started as a tool from my school operations work and keeps priorities, completion and weekly progress notes together, saved in the browser, with an optional view to share. The basic version has no server to set up. The public demo uses sample projects, and the source comes with instructions for hosting it and making it your own.",
       "cover": {
         "src": "/media/dashboard-overview-960-e1df1feec6.webp",
         "width": 960,
@@ -1302,13 +1421,23 @@
     {
       "slug": "esp32-experiments",
       "title": "ESP32 experiments",
-      "descriptor": "TrevOS: a shared foundation for small devices",
+      "descriptor": "Boards, sketches and experiments from the electronics bench",
       "status": "Ongoing experiments",
       "role": "Board integration, firmware and interface experiments",
-      "order": 16,
+      "order": 19,
       "featured": true,
+      "tier": "Workbench",
+      "layout": "investigation",
+      "categories": [
+        "Objects",
+        "Experiments"
+      ],
+      "related": [
+        "trevos",
+        "learning-and-making"
+      ],
       "collectionFrame": "photo",
-      "summary": "I am building TrevOS, a shared launcher and software foundation for my ESP32 devices. A timer, a calendar and a desk display can reuse app logic while each board supplies its own screen and controls. This collection shows the work underneath individual products: board experiments, interface sketches and a saved launcher simulation. The aim is to carry what I learn from one device into the next, instead of starting again with every screen.",
+      "summary": "These are notes from my electronics bench: board experiments, interface sketches and a saved launcher simulation. The thread running through them is TrevOS, a shared launcher and software foundation I’m building for my ESP32 devices. A timer, a calendar and a desk display can reuse the same app logic while each board supplies its own screen and controls. I want to carry what I learn from one device into the next, instead of starting again with every screen.",
       "cover": {
         "src": "/media/espprojects-1000-90e2849eac.webp",
         "width": 1000,
@@ -1330,7 +1459,7 @@
             "type": "image/webp"
           }
         ],
-        "alt": "Three ESP32 development boards on top of handwritten project plans",
+        "alt": "Four ESP32 development boards on top of handwritten project plans",
         "caption": "A family of boards and possible projects"
       },
       "gallery": [
@@ -1360,22 +1489,22 @@
           "layout": "pair"
         },
         {
-          "src": "/media/espdev-1000-242248135e.webp",
+          "src": "/media/espdev-clean-1000-3203e2eb7e.webp",
           "width": 1000,
-          "height": 1778,
+          "height": 1386,
           "variants": [
             {
-              "src": "/media/espdev-480-cfc5b95bfc.webp",
+              "src": "/media/espdev-clean-480-ad415ad9da.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/espdev-960-5791d42a03.webp",
+              "src": "/media/espdev-clean-960-9728f1ef5e.webp",
               "width": 960,
               "type": "image/webp"
             },
             {
-              "src": "/media/espdev-1000-242248135e.webp",
+              "src": "/media/espdev-clean-1000-3203e2eb7e.webp",
               "width": 1000,
               "type": "image/webp"
             }
@@ -1484,11 +1613,20 @@
       "descriptor": "Guided questions that become a personal AI workspace",
       "status": "Live web app",
       "role": "Question flow, system design and development",
-      "order": 8,
+      "order": 11,
       "featured": true,
+      "tier": "Selected",
+      "layout": "digital",
+      "categories": [
+        "Software"
+      ],
+      "related": [
+        "atlas",
+        "jarvis"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "plum",
-      "summary": "Second Brain Builder turns the structure of my own knowledge system into a starting point for someone else. Guided questions become a plain-text blueprint for an AI-assisted workspace. Behind it is a personal system that has evolved through six versions: a command catalog, a working journey, a persistent home, shared rules, clearer navigation with reliability checks, and now lighter rules with a loop that follows commitments through. V6 is the current chapter. The builder and fictional interface concept show how those ideas can become a starting point.",
+      "summary": "Second Brain Builder asks you questions and turns the answers into a plain-text plan for your own AI-assisted workspace. It comes from the system I use myself, which has been through seven versions since July 2026. In the newest one, a small computer at home keeps the notes and runs short AI chats about them, and I can reach both from my PC, Mac or phone. You can try the builder's interface concept here, then read what changed and what I learned from each version.",
       "cover": {
         "src": "/media/second-brain-builder-app-v3-1440.webp",
         "width": 1440,
@@ -1514,30 +1652,6 @@
         ]
       },
       "gallery": [
-        {
-          "src": "/media/second-brain-builder-detail-v3-1440.webp",
-          "width": 1440,
-          "height": 2850,
-          "alt": "Second Brain Builder interactive interface concept: secondary app view with fictional sample content.",
-          "caption": "Generated blueprint · downloadable sample",
-          "variants": [
-            {
-              "src": "/media/second-brain-builder-detail-v3-480.webp",
-              "width": 480,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/second-brain-builder-detail-v3-960.webp",
-              "width": 960,
-              "type": "image/webp"
-            },
-            {
-              "src": "/media/second-brain-builder-detail-v3-1440.webp",
-              "width": 1440,
-              "type": "image/webp"
-            }
-          ]
-        },
         {
           "src": "/media/second-brain-builder-detail-v3-1440.webp",
           "width": 1440,
@@ -1626,6 +1740,10 @@
         {
           "label": "View source",
           "href": "https://github.com/Tr3v0r86/brain-builder"
+        },
+        {
+          "label": "See Atlas, my view of it all",
+          "href": "/work/atlas/"
         }
       ],
       "collectionCover": {
@@ -1656,14 +1774,24 @@
     {
       "slug": "jarvis",
       "title": "Jarvis",
-      "descriptor": "A Telegram assistant for my plain-text second brain",
+      "descriptor": "A Telegram assistant for my plain-text notes",
       "status": "In development",
       "role": "Design, system and assistant development",
-      "order": 9,
+      "order": 18,
       "featured": true,
+      "tier": "Workbench",
+      "layout": "investigation",
+      "categories": [
+        "Software",
+        "Experiments"
+      ],
+      "related": [
+        "second-brain-builder",
+        "moss"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "sea",
-      "summary": "Jarvis is my personal assistant on Telegram. It runs on a Raspberry Pi at home that also holds my second brain as plain Markdown files under Git. Version 1 has run since August 2026. It keeps everything I send, transcribes voice notes with Whisper and answers questions from the whole brain inside a read-only sandbox. Version 2 is built but not yet switched on. It is two-way: it reads photos, keeps each conversation as a page, suggests where a note belongs and files it only when I reply yes.",
+      "summary": "I message Jarvis on Telegram and it answers from my own notes. It runs on a Raspberry Pi at home, where the notes live as plain Markdown files under Git. Version 1 has run since August 2026. It keeps everything I send, transcribes voice notes with Whisper and reads the notes inside a read-only sandbox. Version 2 is built but not yet switched on. It reads photos, keeps each conversation as a page, suggests where a note belongs and files it only when I reply yes.",
       "cover": {
         "src": "/media/jarvis-harness-1400-566a20f1e8.webp",
         "width": 1400,
@@ -1736,14 +1864,23 @@
     {
       "slug": "trips",
       "title": "Trips",
-      "descriptor": "Custom apps for friends and loved ones",
+      "descriptor": "Small custom apps for friends and loved ones",
       "status": "Live web app",
       "role": "Personal guide design and web development",
-      "order": 17,
+      "order": 10,
       "featured": true,
+      "tier": "Selected",
+      "layout": "digital",
+      "categories": [
+        "Software"
+      ],
+      "related": [
+        "padlano",
+        "pocketframe"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "sea",
-      "summary": "I build small apps for friends and loved ones around something we want to do together. Trips turns a day out into an installable guide with stops, stories, practical details and a shared checklist. The Île d’Orléans guide shown here brings those pieces into a page people can keep on their phone and use offline. Since then I have added city guides for Hangzhou and Shanghai. It is a small piece of software made for a particular occasion and the people sharing it.",
+      "summary": "Some software only has to work for a few people on a particular day. Trips is where I make small guides for friends and loved ones: the stops, the stories, the practical details and a shared checklist, on a page they can install and use offline. The one shown here is for a day out on Île d’Orléans. Since then I’ve added city guides for Hangzhou and Shanghai.",
       "cover": {
         "src": "/media/trips-app-v3-1440.webp",
         "width": 1440,
@@ -1854,10 +1991,6 @@
           "href": "/prototypes/trips/"
         },
         {
-          "label": "Explore Trips",
-          "href": "https://trips.trevorcardozo.com/"
-        },
-        {
           "label": "View source",
           "href": "https://github.com/Tr3v0r86/trips"
         }
@@ -1890,14 +2023,23 @@
     {
       "slug": "bodybrain",
       "title": "Bodybrain",
-      "descriptor": "Training, nutrition, recovery and bloodwork in context",
+      "descriptor": "Training, food, recovery and bloodwork, read together",
       "status": "In development",
       "role": "Data system and product thesis",
-      "order": 10,
+      "order": 13,
       "featured": true,
+      "tier": "Selected",
+      "layout": "digital",
+      "categories": [
+        "Software"
+      ],
+      "related": [
+        "second-brain-builder",
+        "turnkeep"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "persimmon",
-      "summary": "Bodybrain began as a way to read my training, nutrition and recovery together, instead of opening separate apps and guessing how the pieces connect. It is a personal data system for one person, me. MacroFactor, InBody, Hevy, Google Health and bloodwork are the sources it connects, and it can now write an agreed training block into Hevy. Coaching other people is an idea I have not built. The screens here are illustrative concepts with fictional data.",
+      "summary": "I wanted to read my training, nutrition and recovery together, instead of opening separate apps and guessing how the pieces connect. Bodybrain is a personal data system for exactly one person: me. It connects MacroFactor, InBody, Hevy, Google Health and bloodwork, and it can now write an agreed training block into Hevy. Coaching other people is an idea I haven’t built. None of my own data is shown here. The screens are illustrative concepts with fictional data.",
       "cover": {
         "src": "/media/bodybrain-app-v3-1440.webp",
         "width": 1440,
@@ -1995,7 +2137,7 @@
           "alt": "Five illustrative cards for nutrition, body composition, strength training, daily movement and bloodwork lead to one coaching conversation",
           "caption": "Five sources, one coaching conversation · illustrative data",
           "layout": "wide",
-          "textEquivalent": "MacroFactor represents nutrition, InBody body composition, Hevy strength training, Google Fit daily movement, and bloodwork dated laboratory results. These fictional source cards explain the proposed intersection; they are not screenshots or a claim of five live integrations."
+          "textEquivalent": "MacroFactor represents nutrition, InBody body composition, Hevy strength training, Google Fit daily movement, and bloodwork dated laboratory results. These fictional source cards explain the proposed intersection; they are not screenshots and the numbers are not mine."
         },
         {
           "src": "/media/bodybrain-coaching-1400-9788cc76ad.webp",
@@ -2058,13 +2200,23 @@
     {
       "slug": "custom-media-databank",
       "title": "Custom Media Databank",
-      "descriptor": "Bringing learning documentation back into use",
+      "descriptor": "Finding the good photograph again",
       "status": "Internal working tool",
       "role": "Extraction pipeline, media library and editorial workflow",
-      "order": 18,
+      "order": 15,
       "featured": true,
+      "tier": "Selected",
+      "layout": "digital",
+      "categories": [
+        "Software",
+        "Education"
+      ],
+      "related": [
+        "learning-and-making",
+        "minutes"
+      ],
       "collectionFrame": "photo",
-      "summary": "I built Custom Media Databank to bring the best photographs, artwork and quotes out of project learning publications at a design-focused, Reggio-inspired school. It turns finished PDFs into a searchable editorial library, with source references, duplicate handling and quality flags, so strong material can be found again for publications and social media. Security and children’s safety shape the workflow: access stays behind institutional authentication, and attribution and reuse need human review. The examples here are fictional and anonymised.",
+      "summary": "Good photographs, artwork and quotes are hard to find again once they’re inside a finished PDF. I built this databank for a design-focused, Reggio-inspired school. It turns project learning publications into a searchable editorial library, with source references, duplicate handling and quality flags, so the material can be used again in publications and social media. Security and children’s safety shape the workflow: access stays behind institutional authentication, and a person reviews attribution and reuse. The examples here are fictional and anonymised.",
       "cover": {
         "src": "/media/databank-contact-sheet-v2.svg",
         "width": 900,
@@ -2138,51 +2290,47 @@
       ],
       "links": [],
       "collectionCover": {
-        "src": "/media/databank-contact-sheet-v2.svg",
+        "src": "/media/databank-contact-sheet-v2-900-dcaa45417d.webp",
         "width": 900,
         "height": 1200,
         "alt": "Editorial contact-sheet concept with material photographs and a selected item",
         "caption": "Contact-sheet concept · AI-generated material studies",
-        "textEquivalent": "A fictional editorial contact sheet shows AI-generated material studies, source-page references and selected candidates. The inspector keeps original source, attribution and permission review visible. Selecting an image does not approve it for publication."
+        "textEquivalent": "A fictional editorial contact sheet shows AI-generated material studies, source-page references and selected candidates. The inspector keeps original source, attribution and permission review visible. Selecting an image does not approve it for publication.",
+        "variants": [
+          {
+            "src": "/media/databank-contact-sheet-v2-480-f4bec7b834.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/databank-contact-sheet-v2-900-dcaa45417d.webp",
+            "width": 900,
+            "type": "image/webp"
+          }
+        ]
       }
     },
     {
       "slug": "trevos",
       "title": "TrevOS",
-      "descriptor": "A small OS for focus devices on the desk, from a dial to a paper-like screen",
+      "descriptor": "A small operating system for the devices on my desk",
       "status": "Hardware/software prototype",
       "role": "Firmware, interaction design and design system",
-      "order": 3,
+      "order": 8,
       "featured": true,
+      "tier": "Signature",
+      "layout": "world",
+      "categories": [
+        "Objects",
+        "Software"
+      ],
+      "related": [
+        "daybook",
+        "learning-and-making"
+      ],
       "collectionFrame": "photo",
-      "summary": "I wanted my plan within sight without opening another laptop tab or reaching for my phone. TrevOS puts that idea on small desk hardware and runs on two boards: the Waveshare ESP32-S3-Knob-Touch-LCD-1.8, a round dial puck where you turn, choose a task and stay with it, and the ESP32-S3-RLCD-4.2 desk display, Daybook. Its shared shell and design system host Pomodoist for Todoist focus sessions and Cal for a calendar glance. Makers can build the whole device or adapt one app.",
+      "summary": "I wanted my plan within sight without opening another laptop tab or reaching for my phone. TrevOS puts it on small desk hardware and runs on two boards: a round dial puck (Waveshare ESP32-S3-Knob-Touch-LCD-1.8), where I turn, choose a task and stay with it, and Daybook, a flat desk display (ESP32-S3-RLCD-4.2). They share a shell and a design system. Pomodoist runs Todoist focus sessions and Cal shows the calendar. Makers can build the whole device or adapt one app.",
       "cover": {
-        "src": "/media/trevos-product-concept-1536-d674f8d2f2.webp",
-        "width": 1536,
-        "height": 1024,
-        "variants": [
-          {
-            "src": "/media/trevos-product-concept-480-f5f5d5495e.webp",
-            "width": 480,
-            "type": "image/webp"
-          },
-          {
-            "src": "/media/trevos-product-concept-960-2f006d92e1.webp",
-            "width": 960,
-            "type": "image/webp"
-          },
-          {
-            "src": "/media/trevos-product-concept-1536-d674f8d2f2.webp",
-            "width": 1536,
-            "type": "image/webp"
-          }
-        ],
-        "alt": "AI-generated concept of the TrevOS desk puck with a blue dial and launcher screen",
-        "caption": "AI-generated product concept · illustrative enclosure",
-        "layout": "wide",
-        "textEquivalent": "AI-generated concept render. The enclosure and materials are illustrative; this is not a photograph of the physical device."
-      },
-      "collectionCover": {
         "src": "/media/pomodoist-desk-photo-1128-00763d91b9.webp",
         "width": 1128,
         "height": 2000,
@@ -2318,6 +2466,32 @@
           "caption": "AI-generated evening desk concept · illustrative enclosure",
           "layout": "wide",
           "textEquivalent": "AI-generated desk concept using a fictional writing task. Enclosure, materials and desk arrangement are illustrative; this is not a photograph of the physical device."
+        },
+        {
+          "src": "/media/trevos-product-concept-1536-d674f8d2f2.webp",
+          "width": 1536,
+          "height": 1024,
+          "variants": [
+            {
+              "src": "/media/trevos-product-concept-480-f5f5d5495e.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/trevos-product-concept-960-2f006d92e1.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/trevos-product-concept-1536-d674f8d2f2.webp",
+              "width": 1536,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "AI-generated concept of the TrevOS desk puck with a blue dial and launcher screen",
+          "caption": "AI-generated product concept · illustrative enclosure",
+          "layout": "wide",
+          "textEquivalent": "AI-generated concept render. The enclosure and materials are illustrative; this is not a photograph of the physical device."
         }
       ],
       "links": [
@@ -2349,11 +2523,22 @@
       "descriptor": "The shape of the day, one glance away",
       "status": "Hardware/software prototype",
       "role": "Calendar integration and glanceable interface design",
-      "order": 14,
+      "order": 21,
       "featured": true,
+      "tier": "Workbench",
+      "layout": "world",
+      "categories": [
+        "Objects",
+        "Software",
+        "Experiments"
+      ],
+      "related": [
+        "papercolor-cal",
+        "reggio-projects"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "sky",
-      "summary": "Cal gives my day a small, dedicated place on the desk. A glance at the puck shows calendar context without pulling me into a browser or phone. It runs beside Pomodoist in TrevOS, but the two apps stay independent: the calendar does not change my focus timer. The public module gives other makers a starting point for their own calendar display.",
+      "summary": "How do you fit a day inside a circle? Cal is my attempt. A glance at the puck on my desk shows what’s on the calendar without pulling me into a browser or phone. It runs beside Pomodoist in TrevOS, but the two apps stay independent: the calendar does not change my focus timer. The module is public, as a starting point for other makers who want a calendar display of their own.",
       "cover": {
         "src": "/media/trevos-cal-360-705b825f7c.webp",
         "width": 360,
@@ -2434,13 +2619,23 @@
     {
       "slug": "pocketframe",
       "title": "Pocketframe",
-      "descriptor": "A little camera with a wireless shutter and review screen",
+      "descriptor": "A small camera with a wireless shutter and pocket screen",
       "status": "In development",
       "role": "Hardware, firmware planning and enclosure design",
-      "order": 2,
+      "order": 17,
       "featured": true,
+      "tier": "Workbench",
+      "layout": "object",
+      "categories": [
+        "Objects",
+        "Experiments"
+      ],
+      "related": [
+        "papercolor-cal",
+        "reggio-projects"
+      ],
       "collectionFrame": "photo",
-      "summary": "I’m building a small camera that saves photos to its own SD card and works on its own. A StickS3 becomes a wireless shutter and a pocket screen for checking what I’ve captured. The first version will run from a USB power bank; a printed enclosure, physical viewfinder and LiPo power come as the build develops. These are concept renders and draft CAD; firmware and physical fit are next.",
+      "summary": "I’m building a small camera that saves photos to its own SD card and works on its own. A StickS3 becomes the wireless shutter, and a pocket screen for checking what I’ve captured. The first version will run from a USB power bank. A printed enclosure, a physical viewfinder and LiPo power come as the build develops. So far there are concept renders and draft CAD. Firmware and physical fit are next.",
       "cover": {
         "src": "/media/pocketframe-concept-1536.webp",
         "width": 1536,
@@ -2515,12 +2710,22 @@
       "descriptor": "A little life for your focus",
       "status": "Hardware/software prototype",
       "role": "Game design, firmware and web farm",
-      "order": 1,
+      "order": 5,
       "featured": true,
+      "tier": "Signature",
+      "layout": "world",
+      "categories": [
+        "Objects",
+        "Software"
+      ],
+      "related": [
+        "pomodoist",
+        "elc-portal"
+      ],
       "collectionFrame": "screen",
       "collectionTint": "chartreuse",
-      "dateLabel": "2026 — ongoing",
-      "summary": "Moss is a small physical focus companion. Finish a 25-minute session and a pixel creature grows a little. I’m building a round-screen device for the desk and an invite-only web farm where raised companions can settle into a collection. Twelve species are in the game: five common woodland companions and seven rare elementals. It is a gentler reason to return to focused work: something alive to come back to, with no penalty for stepping away.",
+      "dateLabel": "Since 2026",
+      "summary": "Finish a 25-minute focus session and a pixel creature grows a little. Walk away and nothing bad happens to it. Moss is a round-screen companion I’m building for the desk, with an invite-only web farm where the creatures you’ve raised can settle into a collection. There are twelve species: five common woodland companions and seven rare elementals. I wanted a gentler reason to come back to focused work, something alive that doesn’t punish you for stepping away.",
       "cover": {
         "src": "/media/moss-garden.webp",
         "width": 1440,
@@ -2604,43 +2809,53 @@
       "descriptor": "A meeting recorder that can lock but never unlock",
       "status": "Hardware/software prototype",
       "role": "Product design, firmware and laptop software",
-      "order": 19,
+      "order": 7,
       "featured": true,
+      "tier": "Signature",
+      "layout": "object",
+      "categories": [
+        "Objects",
+        "Software"
+      ],
+      "related": [
+        "daybook",
+        "turnkeep"
+      ],
       "collectionFrame": "photo",
-      "summary": "Minutes is a one-button meeting recorder that can lock a recording but never unlock it. It encrypts each minute on-device as it records, with a public key only, and its firmware has no Wi-Fi code. Audio leaves over one USB cable to one paired laptop, which holds the unlocking key and transcribes locally with Whisper. Speakers come pre-named from the invite and introductions, and nothing is filed until I approve it. No account, no subscription, no audio upload. Version 0.2 is in use; an open-source release is in preparation.",
+      "summary": "I built a meeting recorder that can’t listen to its own recordings. It has one button for recording. Each minute is encrypted on the device as it records, with a public key only, and the firmware has no Wi-Fi code. Audio leaves over one USB cable to one paired laptop, which holds the unlocking key and transcribes locally with Whisper. Speakers come pre-named from the invite and introductions, and nothing is filed until I approve it. Version 0.2 is in use; an open-source release is in preparation.",
       "cover": {
-        "src": "/media/minutes-device-448-4f7decc97f.webp",
+        "src": "/media/minutes-device-clean-448-f1252b3cba.webp",
         "width": 448,
         "height": 560,
         "variants": [
           {
-            "src": "/media/minutes-device-448-4f7decc97f.webp",
+            "src": "/media/minutes-device-clean-448-f1252b3cba.webp",
             "width": 448,
             "type": "image/webp"
           }
         ],
-        "alt": "Photo of the working prototype: a small white device on a notebook page, its e-paper screen showing the earlier design, with READY, the next meeting at 07:50 and a battery reading of 86 percent",
-        "caption": "The prototype showing the earlier screen · photo"
+        "alt": "Photo of the working prototype: a small white device on a notebook page, its e-paper screen showing the earlier design, with READY, the next meeting at 07:50, its name blurred, and a battery reading of 86 percent",
+        "caption": "The prototype showing the earlier screen · photo, meeting name blurred"
       },
       "gallery": [
         {
-          "src": "/media/minutes-notebook-902-5d9d54745d.webp",
+          "src": "/media/minutes-sketch-902-5d570237ca.webp",
           "width": 902,
-          "height": 1600,
+          "height": 575,
           "variants": [
             {
-              "src": "/media/minutes-notebook-480-3c7064f596.webp",
+              "src": "/media/minutes-sketch-480-dcccb70c52.webp",
               "width": 480,
               "type": "image/webp"
             },
             {
-              "src": "/media/minutes-notebook-902-5d9d54745d.webp",
+              "src": "/media/minutes-sketch-902-5d570237ca.webp",
               "width": 902,
               "type": "image/webp"
             }
           ],
-          "alt": "Photo of a notebook page dated 17 November 2026 with the first sketch of the device and handwritten design questions about on-device transcription, Wi-Fi, microphone quality and consent, with the working prototype and a pen resting on the page",
-          "caption": "The first sketch, with the prototype on top · photo",
+          "alt": "Photo of a notebook page stamped 17 November 2026 with a pen drawing of a small device, its microphone and two buttons labelled, and the notes Meeting buddy prototype, ideal board, on-device transcription and local storage first",
+          "caption": "The first sketch · photo",
           "layout": "detail"
         },
         {
@@ -2701,14 +2916,24 @@
     {
       "slug": "daybook",
       "title": "Daybook",
-      "descriptor": "A paper-like desk screen for Google Calendar and Todoist",
+      "descriptor": "A paper-like desk screen for my calendar and tasks",
       "role": "Product design, firmware",
       "status": "Hardware/software prototype",
-      "dateLabel": "2026 — in daily use",
-      "order": 20,
+      "dateLabel": "2026, in daily use",
+      "order": 9,
       "featured": true,
+      "tier": "Selected",
+      "layout": "object",
+      "categories": [
+        "Objects",
+        "Software"
+      ],
+      "related": [
+        "trevos",
+        "trips"
+      ],
       "collectionFrame": "photo",
-      "summary": "Daybook is a black-and-white desk display that answers two questions without opening a laptop: what is left of today, and which tasks matter most. The left column shows a rolling seven hours of Google Calendar, with the meeting in progress filled in and counting down. The right side lists high-priority Todoist tasks first, filtered so recurring chores stay off the desk. It runs TrevOS on the Waveshare ESP32-S3-RLCD-4.2, a 4.2-inch reflective screen with no backlight. Its source is not public yet; I plan to open-source it.",
+      "summary": "Daybook answers two questions without opening a laptop: what’s left of today, and which tasks matter most. The left column shows a rolling seven hours of Google Calendar, with the meeting I’m in filled in and counting down. The right side lists high-priority Todoist tasks first and keeps recurring chores off the desk. It runs TrevOS on a Waveshare ESP32-S3-RLCD-4.2, a 4.2-inch reflective screen with no backlight. The source isn’t public yet; I plan to open it.",
       "cover": {
         "src": "/media/daybook-device-1600-1cf8f85973.webp",
         "width": 1600,
@@ -2827,6 +3052,324 @@
           "href": "/work/cal/"
         }
       ]
+    },
+    {
+      "slug": "atlas",
+      "title": "Atlas",
+      "descriptor": "A private page that shows me all my notes and projects",
+      "status": "Internal working tool",
+      "role": "Idea, rules and direction; code by AI agents",
+      "order": 12,
+      "featured": true,
+      "collectionFrame": "screen",
+      "collectionTint": "chartreuse",
+      "summary": "Atlas is a private web page that shows me my whole second brain: the notes and code I keep on a small computer at home. I wanted one place to see all of it, spot what I'd forgotten and read any page from my phone. It can look, but it can't change a file. I decided what it should do and what it must never do. AI coding agents wrote the code. The screens here show an invented set of notes, because the real ones are private.",
+      "cover": {
+        "src": "/media/atlas-map-1600-6db133192f.webp",
+        "width": 1600,
+        "height": 1000,
+        "variants": [
+          {
+            "src": "/media/atlas-map-480-f63cd65331.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/atlas-map-960-0ebfa46d94.webp",
+            "width": 960,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/atlas-map-1600-6db133192f.webp",
+            "width": 1600,
+            "type": "image/webp"
+          }
+        ],
+        "alt": "Atlas Map view with demo data: folders for an allotment, a cookbook, a bicycle, code and a furniture studio drawn as boxes, coloured by how recently their files changed.",
+        "caption": "Each box is a folder or file, coloured by age. Demo data.",
+        "textEquivalent": "Atlas has a menu on the left with Today, Map, Projects, Instructions and Links. The Map fills the middle with nested boxes, one per folder or file. Area is the number of files. Green means changed in the last week, pale green the last month, yellow the last 90 days, orange the last year and grey older. This demo shows 1,085 files and hides 682 more in folders of build output and dependencies."
+      },
+      "collectionCover": {
+        "src": "/media/atlas-map-detail-1520-65b51fcf26.webp",
+        "width": 1520,
+        "height": 1480,
+        "variants": [
+          {
+            "src": "/media/atlas-map-detail-480-518c3081cd.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/atlas-map-detail-960-08a47660ef.webp",
+            "width": 960,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/atlas-map-detail-1520-65b51fcf26.webp",
+            "width": 1520,
+            "type": "image/webp"
+          }
+        ],
+        "alt": "Close view of the Atlas treemap with demo data: nested folder boxes labelled with file counts, shaded from green for recent to brown and grey for older.",
+        "caption": "Box size is file count, colour is age. Demo data."
+      },
+      "gallery": [
+        {
+          "src": "/media/atlas-today-due-1469-8e44362a19.webp",
+          "width": 1469,
+          "height": 871,
+          "variants": [
+            {
+              "src": "/media/atlas-today-due-480-359f0a9769.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-today-due-960-c1057c16df.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-today-due-1469-8e44362a19.webp",
+              "width": 1469,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Due list in Atlas with demo data: one date passed, one today and four in the next fourteen days, each with an add to tray button.",
+          "caption": "Open promises by date, late ones first. Demo data."
+        },
+        {
+          "src": "/media/atlas-map-detail-1520-65b51fcf26.webp",
+          "width": 1520,
+          "height": 1480,
+          "variants": [
+            {
+              "src": "/media/atlas-map-detail-480-518c3081cd.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-map-detail-960-08a47660ef.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-map-detail-1520-65b51fcf26.webp",
+              "width": 1520,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Close view of the Atlas treemap with demo data: nested folder boxes labelled with file counts, shaded from green for recent to brown and grey for older.",
+          "caption": "Box size is file count, colour is age. Demo data."
+        },
+        {
+          "src": "/media/atlas-project-detail-1100-fc9df408a8.webp",
+          "width": 1100,
+          "height": 1352,
+          "variants": [
+            {
+              "src": "/media/atlas-project-detail-480-b9a0603433.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-project-detail-960-2c8a2e6533.webp",
+              "width": 960,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-project-detail-1100-fc9df408a8.webp",
+              "width": 1100,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Side panel for a demo allotment project: a Pick this up in Orca button, recent commits, uncommitted and unpushed work, and the written next step.",
+          "caption": "Where a project stopped and what is unfinished. Demo data."
+        },
+        {
+          "src": "/media/atlas-tray-639-0e1553ec37.webp",
+          "width": 639,
+          "height": 837,
+          "variants": [
+            {
+              "src": "/media/atlas-tray-480-d4cc140688.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-tray-639-0e1553ec37.webp",
+              "width": 639,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "The Orca tray with demo data: a typed instruction, two file paths, and buttons to send to Orca or copy.",
+          "caption": "Nothing is sent until Start chat is pressed. Demo data."
+        },
+        {
+          "src": "/media/atlas-today-phone-824-ec212dfd5d.webp",
+          "width": 824,
+          "height": 1830,
+          "variants": [
+            {
+              "src": "/media/atlas-today-phone-480-43e6032acb.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-today-phone-824-ec212dfd5d.webp",
+              "width": 824,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Atlas Today view on a phone with demo data: the latest note, earlier notes and due dates above a bottom bar.",
+          "caption": "Today, on the phone. Demo data."
+        },
+        {
+          "src": "/media/atlas-reader-phone-824-f9e4f3b016.webp",
+          "width": 824,
+          "height": 1830,
+          "variants": [
+            {
+              "src": "/media/atlas-reader-phone-480-a59fbe5bf8.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/atlas-reader-phone-824-f9e4f3b016.webp",
+              "width": 824,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "An allotment season plan open in Atlas on a phone, with demo data: a note box and a checklist.",
+          "caption": "A page open on the phone. Demo data."
+        }
+      ],
+      "links": [
+        {
+          "label": "Second Brain, the system it shows",
+          "href": "/work/second-brain-builder/"
+        }
+      ],
+      "tier": "Selected",
+      "layout": "digital",
+      "categories": [
+        "Software"
+      ],
+      "related": [
+        "second-brain-builder",
+        "papercolor-cal"
+      ]
+    },
+    {
+      "slug": "station-keeper",
+      "title": "Station Keeper",
+      "descriptor": "Collect local radio by being there",
+      "status": "Concept",
+      "role": "Concept and product design",
+      "order": 22,
+      "featured": false,
+      "tier": "Workbench",
+      "layout": "investigation",
+      "categories": [
+        "Objects",
+        "Experiments"
+      ],
+      "related": [
+        "trevos",
+        "moss"
+      ],
+      "summary": "A concept for collecting local independent radio stations by being where they broadcast. A pocket scanner would catch a station off the air when I am close enough and stay tuned for a minute. Back home, an old Philips portable would play the collection from its tuning dial. The radio is real, and the scanner would start from a small receiver I plan to buy. Nothing else is built yet.",
+      "dateLabel": "Concept, January 2027",
+      "cover": {
+        "src": "/media/philips-portable-850-1016bd6ec1.webp",
+        "width": 850,
+        "height": 900,
+        "variants": [
+          {
+            "src": "/media/philips-portable-480-d8eb876225.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "/media/philips-portable-850-1016bd6ec1.webp",
+            "width": 850,
+            "type": "image/webp"
+          }
+        ],
+        "alt": "Philips portable radio with a silver tuning scale, black speaker grille, ribbed tuning wheel and raised telescopic aerial, on a red box",
+        "caption": "My Philips portable, as it is today."
+      },
+      "gallery": [
+        {
+          "src": "/media/philips-portable-dial-780-6cba810f3e.webp",
+          "width": 780,
+          "height": 172,
+          "variants": [
+            {
+              "src": "/media/philips-portable-dial-480-f35a665498.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/philips-portable-dial-780-6cba810f3e.webp",
+              "width": 780,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "Close view of the radio's printed scale: FM 87 to 104 megahertz above, medium wave 550 to 200 metres below, and a red pointer near 101 megahertz",
+          "caption": "The printed FM and medium wave scales.",
+          "layout": "wide"
+        },
+        {
+          "src": "/media/lilygo-t-embed-front-1024-0a02c57027.webp",
+          "width": 1024,
+          "height": 599,
+          "variants": [
+            {
+              "src": "/media/lilygo-t-embed-front-480-3088d09114.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/lilygo-t-embed-front-1024-0a02c57027.webp",
+              "width": 1024,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "A small receiver in a translucent green case, lying on grey cloth: a lit screen reading 107.90 MHz on the left, a large orange knob on the right, a metal toggle switch and the foot of an aerial on top",
+          "caption": "The receiver I would start from. This one is not mine.",
+          "credit": {
+            "text": "Photo: ATS Mini project, MIT licence",
+            "url": "https://github.com/esp32-si4732/ats-mini"
+          },
+          "layout": "wide"
+        },
+        {
+          "src": "/media/lilygo-t-embed-inside-1024-e819e3f021.webp",
+          "width": 1024,
+          "height": 785,
+          "variants": [
+            {
+              "src": "/media/lilygo-t-embed-inside-480-769952fc10.webp",
+              "width": 480,
+              "type": "image/webp"
+            },
+            {
+              "src": "/media/lilygo-t-embed-inside-1024-e819e3f021.webp",
+              "width": 1024,
+              "type": "image/webp"
+            }
+          ],
+          "alt": "The same kind of receiver opened on a wooden table: green case halves, a battery and wiring, and a black circuit board marked T-Embed-SI4732 with its tuner chip and a thin black aerial wire",
+          "caption": "Inside one. The radio tuner is on the black board.",
+          "credit": {
+            "text": "Photo: ATS Mini project, MIT licence",
+            "url": "https://github.com/esp32-si4732/ats-mini"
+          },
+          "layout": "wide"
+        }
+      ],
+      "links": []
     }
   ]
 }

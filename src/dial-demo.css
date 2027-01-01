@@ -1,0 +1,116 @@
+/* The playable scanner, after the photographed receiver: green plastic round a clear grey face, a dark screen, its own orange knob and seven lights. */
+.dial-demo{container-type:inline-size;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:clamp(8px,2.5vw,32px);font-size:16px;line-height:1.35}
+.dial-demo [hidden]{display:none!important}.dial-demo p{margin:0;max-width:none}
+.dial-demo .dial-nojs{font-weight:600;text-align:center}
+.dial-nojs:not([hidden])~.dial-status,.dial-nojs:not([hidden])~.dial-hint{display:none}
+.dial-places{border:0;padding:0;margin:0 auto;min-width:0;max-width:440px}.dial-places legend{padding:0;margin:0 auto 6px;font-weight:600}
+.dial-places>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--muted);background:var(--paper);border-radius:6px;padding:3px;gap:3px}
+.dial-places label{position:relative;display:grid;place-items:center;min-height:44px;border-radius:4px;font-size:15px;text-align:center}
+.dial-places input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.dial-places label:has(:checked){background:var(--ink);color:var(--paper);font-weight:700}
+.dial-places label:has(:focus-visible){outline:3px solid var(--sea);outline-offset:3px}
+.dial-device{position:relative;padding-top:30px;max-width:420px;margin:0 auto}
+.dial-aerial{position:absolute;right:92px;top:-34px;width:7px;height:68px;background:linear-gradient(90deg,#8d908c,#fff 45%,#7b7e7a);border:1px solid #4c504d;border-radius:4px;rotate:64deg;transform-origin:bottom}
+.dial-aerial::before,.dial-aerial::after{content:'';position:absolute;left:-3px;background:linear-gradient(#e4e6e3,#6f736f)}
+.dial-aerial::before{top:-3px;width:11px;height:11px;border-radius:50%}.dial-aerial::after{bottom:-2px;width:11px;height:12px;border-radius:3px}
+.dial-case{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;gap:10px;background:linear-gradient(#72e08c,#2fae52 14%,#23994a 84%,#48c768);border:2px solid #0f6b2d;box-shadow:inset 0 2px 1px #d2ffdb,inset 0 -3px 5px #0b5f27,0 5px 12px #0002;border-radius:32px 32px 120px 120px;padding:20px 16px 22px}
+/* The clear face, with two small screws. */
+.dial-case::before{content:'';position:absolute;z-index:-1;inset:10px;border-radius:24px 24px 110px 110px;--screw:radial-gradient(circle,#5c625e 0 2px,#eef1ef 2.5px 4px,#6d746f 5px 6px,#0000 6.5px);background:var(--screw) left 3px bottom 96px/16px 16px no-repeat,var(--screw) right 3px bottom 96px/16px 16px no-repeat,linear-gradient(168deg,#d3dcd5,#a6b3aa 38%,#95a29a 62%,#bac6bd);box-shadow:inset 0 0 16px #12a04acc,0 0 0 1px #fffc,0 0 0 4px #8ff0a866}
+.dial-screen{align-self:stretch;min-width:0;background:var(--ink);color:var(--paper);border-radius:10px;padding:10px;font-size:14px;box-shadow:0 0 0 2px #dfe3e0,0 0 0 4px #59605b}
+.dial-band{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:8px}
+.dial-tally{display:flex;flex-direction:column;align-items:flex-end;gap:2px;white-space:nowrap}
+.dial-demo .dial-hood{color:var(--line);line-height:1.25}
+.dial-demo .dial-bandchip{background:var(--chartreuse);color:var(--ink);border-radius:4px;padding:0 6px;font-weight:700}
+.dial-demo .dial-city{font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-.03em}
+.dial-demo [data-bandcount]{font-variant-numeric:tabular-nums}
+.dial-scale{position:relative;height:60px;overflow:hidden;border-block:1px solid var(--muted)}
+.dial-static{position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 3px,#f3f1ec38 3px 4px),repeating-linear-gradient(62deg,transparent 0 5px,#f3f1ec30 5px 6px)}
+.dial-track{position:absolute;inset:0 22px}
+.dial-track::before{content:'';position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100%/19));background-size:calc(100% + 1px) 100%}
+.dial-track>span{position:absolute;z-index:2;top:24px;translate:-50%;padding:0 2px;background:var(--ink);font-size:14px;line-height:1.2;font-variant-numeric:tabular-nums}
+.dial-pointer{position:absolute;z-index:1;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--persimmon)}
+.dial-flag{position:absolute;top:4px;width:2px;height:16px;margin-left:-1px;background:var(--paper)}
+.dial-flag::after{content:'';position:absolute;top:0;left:2px;width:10px;height:8px;background:var(--chartreuse)}
+.dial-tuner{position:relative}
+.dial-arrive{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;text-align:center;font-size:18px;font-weight:700;background:repeating-linear-gradient(115deg,transparent 0 3px,#f3f1ec38 3px 4px),repeating-linear-gradient(62deg,transparent 0 5px,#f3f1ec30 5px 6px),var(--ink)}
+.dial-arrive p{position:relative}.dial-arrive span{background:var(--ink);padding:0 8px;border-radius:4px}
+.dial-demo .dial-arriveplace{font-size:40px;font-weight:800;line-height:1.2;letter-spacing:-.03em}
+.dial-wipe{position:absolute;inset:0;opacity:0;pointer-events:none;background:repeating-linear-gradient(115deg,var(--ink) 0 2px,var(--line) 2px 4px,var(--muted) 4px 5px)}
+.dial-arrive .dial-wipe{animation:dial-wipe .5s linear}
+@keyframes dial-wipe{from{opacity:1;clip-path:inset(0)}60%{opacity:1}to{opacity:0;clip-path:inset(0 0 0 100%)}}
+.dial-bigstamp{position:absolute;z-index:3;left:50%;top:50%;translate:-50% -50%;rotate:-7deg;font-size:30px;font-weight:800;line-height:1.1;color:var(--sea);background:var(--paper);border:4px double var(--sea);border-radius:8px;padding:1px 16px;animation:dial-land .25s ease-out}
+@keyframes dial-land{from{scale:1.8;opacity:0}}
+.dial-readout{margin-top:6px}
+.dial-demo .dial-freq{font-size:46px;font-weight:600;line-height:1;letter-spacing:-.04em}
+.dial-freq>span{display:inline-block;min-width:2em}
+.dial-freq small{font-size:16px;font-weight:500;letter-spacing:0}
+.dial-demo .dial-name{min-height:28px;font-size:19px;font-weight:600;line-height:28px;white-space:nowrap;transition:opacity .25s}
+.dial-demo .dial-state{display:flex;align-items:center;min-height:66px;border-radius:4px;font-size:18px;font-weight:600}
+.dial-demo .dial-state.dial-far{background:var(--chartreuse);color:var(--ink);padding:4px 8px;font-size:14px;line-height:1.3}
+.dial-bar{margin-top:6px;height:6px;background:var(--muted);border-radius:3px;overflow:hidden}.dial-bar i{display:block;width:0;height:100%;background:var(--chartreuse);transition:width .1s linear}
+.dial-demo .dial-progress p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 10px;margin-top:4px}
+.dial-progress small{font-size:14px;color:var(--line)}
+.dial-turn{align-self:stretch;min-width:0;padding-inline:10px;text-align:center;color:var(--ink);font-weight:700}
+.dial-thumb{display:block;position:relative;top:6px;width:28px;height:34px;margin-left:calc(8px + (100% - 44px)*var(--at));background:linear-gradient(90deg,transparent 12px,var(--persimmon) 12px 16px,transparent 16px),var(--paper)}
+.dial-strip{height:46px;border-radius:8px;background:repeating-linear-gradient(90deg,var(--muted) 0 2px,transparent 2px 10px) center/calc(100% - 44px) 14px no-repeat,var(--ink)}
+.dial-strip:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+/* The thumb is as wide as twice the scale's track inset, so its centre sits under the pointer. */
+.dial-strip input{display:block;width:100%;height:46px;margin:0;appearance:none;-webkit-appearance:none;background:none;cursor:ew-resize;touch-action:pan-y;outline:0}
+.dial-strip input::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:46px;border:0;background:linear-gradient(90deg,transparent 20px,var(--persimmon) 20px 24px,transparent 24px),linear-gradient(var(--paper),var(--paper)) center/28px 34px no-repeat}
+.dial-strip input::-moz-range-thumb{width:44px;height:46px;border:0;border-radius:0;background:linear-gradient(90deg,transparent 20px,var(--persimmon) 20px 24px,transparent 24px),linear-gradient(var(--paper),var(--paper)) center/28px 34px no-repeat}
+.dial-turn label{display:block;margin-top:4px}
+/* A clear collar round the knob; the lights sit in its smoked ring. */
+.dial-knobbox{position:relative;display:grid;place-items:center;flex:none;width:202px;height:202px;border-radius:50%;background:radial-gradient(closest-side,#101312 74%,#454d48 76%,#2b302d 94%,#eef4ef 96%,#7f8d83);box-shadow:0 2px 6px #0005}
+.dial-light{position:absolute;left:calc(50% - 6px);top:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:#79827c;transform:rotate(var(--turn)) translateY(-89px)}
+.dial-light.dial-lit{background:var(--chartreuse);box-shadow:0 0 8px 2px #d4e157b0}
+.dial-pulse .dial-light{animation:dial-pulse .4s 3}
+@keyframes dial-pulse{50%{scale:1.12;background:var(--paper)}}
+.dial-demo .dial-knob{position:relative;display:grid;place-items:center;width:152px;height:152px;padding:0;border:3px solid #0000;border-radius:50%;background:none;color:var(--paper);font:700 19px/1.15 var(--font);text-align:center}
+/* The face is the photographed knob itself (ATS Mini project, MIT). It turns with the dial. */
+.dial-notch{position:absolute;inset:0;border-radius:50%;pointer-events:none;background:var(--persimmon) url(/media/lilygo-t-embed-knob-244-ebc69f8676.webp) center/cover;box-shadow:0 2px 5px #0008;transition:rotate .1s}
+.dial-notch::after{content:'';position:absolute;left:calc(50% - 4px);top:5px;width:8px;height:17px;border-radius:4px;background:var(--ink);box-shadow:0 0 0 1px #fff9}
+.dial-knob span{position:relative;display:grid;place-items:center;width:98px;height:98px;padding:6px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px #0004}
+.dial-demo button{font-family:var(--font);cursor:pointer}
+.dial-demo button.dial-knob:not([aria-disabled=true]){border-color:var(--chartreuse)}
+.dial-demo button.dial-knob{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.dial-demo button.dial-knob[aria-disabled=true]{font-size:16px}
+.dial-demo button.dial-knob:active:not([aria-disabled=true]){scale:.97}
+.dial-demo button.dial-knob:focus-visible{outline:3px solid var(--chartreuse);outline-offset:4px}
+.dial-demo .dial-status{min-height:2.7em;margin-top:6px;color:var(--sea);font-weight:700;text-align:center;text-wrap:balance}
+.dial-demo .dial-hint{min-height:2.7em;text-align:center;text-wrap:balance}
+.dial-book{margin-top:20px}
+.dial-bookhead{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--muted);padding-bottom:8px;margin-bottom:12px;font-weight:600}
+.dial-demo .dial-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0;padding:0;max-width:none;list-style:none}
+.dial-demo .dial-slot{display:grid;margin:0;padding:0;max-width:none;min-width:0;min-height:84px;border:1px dashed var(--muted);border-radius:6px}
+.dial-empty{place-self:center;font-size:36px;color:var(--muted)}
+.dial-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.dial-demo .dial-slot:has(.dial-card:not([hidden])){background:var(--paper);border:1px solid var(--ink)}
+.dial-card{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:8px 5px;font-size:14px;line-height:1.3;overflow-wrap:break-word}.dial-card strong{font-size:14px;line-height:1.2;text-wrap:balance}
+.dial-stamp{margin-top:auto;align-self:flex-end;border:2px solid var(--sea);color:var(--sea);border-radius:4px;padding:0 7px;font-weight:700;rotate:-6deg;animation:dial-land .3s ease-out}
+.dial-demo .dial-again{display:block;width:100%;max-width:320px;min-height:48px;margin:12px auto 0;background:var(--paper);border:1px solid var(--ink);border-radius:6px;color:var(--ink);font-size:16px}
+.dial-demo .dial-again:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+@container (min-width:300px){.dial-demo .dial-slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container (min-width:760px){
+.dial-device{max-width:940px}
+.dial-aerial{right:200px}
+.dial-case{display:grid;grid-template-columns:minmax(0,1fr) 276px;column-gap:24px;align-items:center;border-radius:128px;padding:22px 30px 16px 58px}
+.dial-case::before{inset:13px;border-radius:115px;background:var(--screw) left 20px center/16px 16px no-repeat,var(--screw) right 12px center/16px 16px no-repeat,linear-gradient(168deg,#d3dcd5,#a6b3aa 38%,#95a29a 62%,#bac6bd)}
+.dial-screen{padding:12px 20px;border-radius:12px}
+.dial-demo .dial-city{font-size:32px}
+.dial-arrive{font-size:22px}.dial-demo .dial-arriveplace{font-size:60px}
+.dial-scale{height:62px}.dial-track>span{top:25px}
+.dial-readout{display:flex;align-items:end;gap:24px;margin-top:6px}
+.dial-demo .dial-freq{font-size:54px}
+.dial-demo .dial-name{font-size:26px;line-height:34px}
+.dial-demo .dial-state{min-height:46px}
+.dial-bar{margin-top:2px}
+.dial-strip,.dial-strip input{height:44px}
+.dial-turn{grid-column:1;padding-inline:20px}
+.dial-knobbox{grid-column:2;grid-row:1/3;justify-self:center;width:262px;height:262px}
+.dial-demo .dial-knob{width:198px;height:198px;font-size:23px}
+.dial-knob span{width:124px;height:124px;padding:10px}
+.dial-light{left:calc(50% - 7px);top:calc(50% - 7px);width:14px;height:14px;transform:rotate(var(--turn)) translateY(-115px)}
+.dial-demo .dial-slots{grid-template-columns:repeat(6,minmax(0,1fr))}
+.dial-demo .dial-slot{min-height:164px}
+}
+@media (prefers-reduced-motion:reduce){.dial-demo *{transition:none!important;animation:none!important}}

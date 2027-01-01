@@ -2,12 +2,13 @@ import {test,expect} from '@playwright/test';
 import {readFile} from 'node:fs/promises';
 const {projects}=JSON.parse(await readFile(new URL('../content/projects.json',import.meta.url),'utf8'));
 
-test('Turnkeep uses its concept on the index and preserves physical evidence inside',async({page})=>{
- const p=projects.find(p=>p.slug==='turnkeep');await page.goto('/?order=catalog');
- await expect(page.locator('[data-project="turnkeep"] img')).toHaveAttribute('src',p.collectionCover.src);
- await expect(page.locator('[data-project="turnkeep"] img')).toHaveAttribute('alt',/AI-generated/);
- await page.locator('.project-picker select').selectOption('3');await page.locator('[data-project="turnkeep"]').click();
+test('Turnkeep leads with the version 1 photograph and labels the version 2 illustration inside',async({page})=>{
+ const p=projects.find(p=>p.slug==='turnkeep');await page.goto('/work/');
+ await expect(page.locator('[data-project="turnkeep"] img')).toHaveAttribute('src',p.cover.src);
+ await expect(page.locator('[data-project="turnkeep"] img')).toHaveAttribute('alt',/Physical Turnkeep prototype/);
+ await page.locator('[data-project="turnkeep"]').click();
  await expect(page.locator('.case-hero img')).toHaveAttribute('src',p.cover.src);
+ await expect(page.locator('main img[alt^="Illustration of the open Turnkeep"]')).toHaveCount(1);
  for(const m of p.gallery)await expect(page.locator(`main ${m.poster?"video":"img"}[src="${m.src}"]`)).toHaveCount(1);
 });
 

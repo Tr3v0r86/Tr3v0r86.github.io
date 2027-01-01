@@ -1,0 +1,43 @@
+.case--learning-and-making{--board:#33413a;--sage:#e4e8dc;--clay:#e9d2bb;--case-accent:#4a6036}
+.case--learning-and-making .case-figure-media img{max-height:none}
+.case--learning-and-making .lm-tag{position:absolute;z-index:1;left:0;top:0;padding:8px 14px;background:var(--paper);color:var(--ink);font:600 16px/1.2 var(--font);border-radius:0 0 3px 0}
+
+/* the idea and a room it could lead to, at one height */
+.case--learning-and-making .lm-pair{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.774fr);gap:var(--gap)}
+
+/* plan */
+.case--learning-and-making .lm-plan-band{--paper:var(--board);--ink:#f6f3ea;--muted:#c9cfc6;--line:#61705f;--accent:#f0cf9a;background:var(--board);color:var(--ink);margin-top:var(--space);padding-block:clamp(48px,6vw,104px)}
+.case--learning-and-making .lm-controls{margin-bottom:20px}
+.case--learning-and-making .lm-sheet{position:relative;container-type:inline-size;transform-origin:0 0;transition:transform .55s cubic-bezier(.3,0,.1,1)}
+.case--learning-and-making .lm-card{position:absolute;padding:1cqw;background:#fbfaf5;color:#191a1c;font:600 1.55cqw/1.24 var(--font);box-shadow:0 .1cqw .5cqw #0004}
+.case--learning-and-making .lm-rooms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px var(--gap);margin-top:clamp(32px,3.4vw,56px)}
+.case--learning-and-making .lm-rooms>div{border-top:1px solid var(--line);padding-top:12px}
+.case--learning-and-making .lm-rooms>.is-shown{border-color:var(--accent);box-shadow:inset 0 3px var(--accent)}
+.case--learning-and-making .lm-rooms h3{font-size:1.5rem;margin-bottom:8px}
+.case--learning-and-making .lm-rooms ul{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.55}
+
+/* fablab */
+.case--learning-and-making .lm-pin,.case--learning-and-making .lm-number{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--board);color:#fff;font:600 18px/1 var(--font)}
+.case--learning-and-making .lm-pin{position:absolute;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
+.case--learning-and-making .lm-key{display:flex;flex-wrap:wrap;gap:12px clamp(24px,3vw,48px);list-style:none;margin:24px 0 0;padding:0}
+.case--learning-and-making .lm-key li{display:flex;align-items:center;gap:10px}
+
+/* first ideas */
+.case--learning-and-making .lm-first{background:var(--clay);margin-top:var(--space);padding-block:clamp(48px,6vw,104px);--muted:#4d4a46}
+.case--learning-and-making .lm-first-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--gap);align-items:start}
+
+/* poster */
+.case--learning-and-making .lm-rules{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.case--learning-and-making .lm-rules .case-section-head{grid-column:1/6;display:block}
+.case--learning-and-making .lm-poster{grid-column:7/-1}
+.case--learning-and-making .lm-poster{display:grid;gap:20px;max-width:36rem;align-content:start}
+
+@media(max-width:1000px){.case--learning-and-making .lm-rooms{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+.case--learning-and-making :is(.lm-pair,.lm-first-grid){grid-template-columns:minmax(0,1fr);gap:28px}
+.case--learning-and-making .lm-rules{display:block}
+.case--learning-and-making .is-live .lm-plan .case-figure-media{margin-inline:calc(var(--edge)*-1);border-radius:0}
+.case--learning-and-making .is-live.is-close .lm-plan .case-figure-media{aspect-ratio:1/1}
+.case--learning-and-making .lm-rooms{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case--learning-and-making .lm-pin,.case--learning-and-making .lm-number{width:28px;height:28px;font-size:15px}
+}

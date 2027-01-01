@@ -1,0 +1,95 @@
+.case--reggio-projects{--sun:#f3c437;--case-accent:#a8480f;
+/* --edge counts from its own container, so nested figures need the window width to reach the same line */
+--bleed:max(var(--gutter),calc((100vw - 1600px)/2 + var(--gutter)))}
+.case--reggio-projects :is(.rp-open,.rp-living-grid,.rp-light,.rp-machines-grid,.rp-newspaper-grid,.rp-table) .case-figure-media img{max-height:none}
+
+/* opening: colour to one window edge, the garden to the other */
+.case--reggio-projects .rp-open{display:grid;grid-template-columns:minmax(0,1fr) min(46%,900px);padding-right:0;padding-left:0;margin-top:8px}
+.case--reggio-projects .rp-open-text{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(28px,3.2vw,56px) clamp(24px,5vw,88px) clamp(32px,3.6vw,64px) var(--bleed);background:var(--sun);color:var(--ink)}
+.case--reggio-projects .rp-open .case-heading{display:block;padding:0}
+.case--reggio-projects .rp-open h1{font-size:clamp(3.5rem,8.6vw,9.5rem);line-height:1.34}
+.case--reggio-projects .rp-open .case-deck{margin-top:clamp(18px,2vw,32px);max-width:20ch}
+.case--reggio-projects .case-story p{font-size:clamp(1.15rem,1.55vw,1.625rem);line-height:1.4;max-width:33em}
+.case--reggio-projects .case-hero{position:relative;display:flex;flex-direction:column}
+.case--reggio-projects .case-hero .case-figure-media{border-radius:0;flex:1;min-height:min(54vw,1080px)}
+.case--reggio-projects .case-hero img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 62%}
+.case--reggio-projects .case-hero figcaption{padding:0 var(--gutter) 0 16px}
+
+/* the table and the way in */
+.case--reggio-projects .rp-table{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding-top:var(--space)}
+.case--reggio-projects .rp-table-photo{grid-column:1/6}
+.case--reggio-projects .rp-table-text{grid-column:7/-1;display:flex;flex-direction:column;justify-content:space-between;gap:56px}
+.case--reggio-projects .rp-follow h2{font:500 18px/1.4 var(--font);letter-spacing:0;margin-bottom:12px}
+.case--reggio-projects .rp-follow ul{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--ink)}
+.case--reggio-projects .rp-follow li{border-top:1px solid var(--ink)}
+.case--reggio-projects .rp-follow a{display:block;padding:.42em 0 .5em;font:600 clamp(1.625rem,3.3vw,3.25rem)/1.34 var(--display);text-decoration:none;text-wrap:balance}
+.case--reggio-projects .rp-follow a:hover{color:var(--ink);background:linear-gradient(var(--sun),var(--sun)) 0 100%/100% 8px no-repeat}
+
+.case--reggio-projects .rp-credit{margin-top:clamp(28px,3vw,44px);font-size:14px;line-height:1.45;color:var(--muted);max-width:60ch}
+.case--reggio-projects .rp-words{margin:0}
+.case--reggio-projects .rp-words p{font:600 clamp(2rem,4.3vw,4.5rem)/1.34 var(--display);text-wrap:balance}
+.case--reggio-projects .rp-words p::before{content:'“';margin-left:-.42em}.case--reggio-projects .rp-words p::after{content:'”'}
+.case--reggio-projects .rp-words footer{margin-top:18px;font-size:16px;color:var(--muted);max-width:36ch}
+.case--reggio-projects :is(.rp-living-grid,.rp-machines-grid,.rp-newspaper-grid){display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:clamp(48px,6vw,104px)}
+
+/* living systems */
+.case--reggio-projects .rp-terrarium{grid-column:1/8;margin-left:calc(var(--bleed)*-1)}
+.case--reggio-projects .rp-terrarium .case-figure-media{border-radius:0 3px 3px 0}
+.case--reggio-projects .rp-terrarium figcaption{padding-left:var(--bleed);max-width:none}
+.case--reggio-projects .rp-soil{grid-column:9/-1;align-self:end}
+.case--reggio-projects .rp-living .rp-words{grid-column:1/5;align-self:center}
+.case--reggio-projects .rp-living .rp-words p{font-size:clamp(2rem,3.5vw,3.75rem)}
+.case--reggio-projects .rp-ph{grid-column:5/-1;margin-right:calc(var(--bleed)*-1)}
+.case--reggio-projects .rp-ph .case-figure-media{border-radius:3px 0 0 3px}
+
+/* light */
+.case--reggio-projects .rp-light{--paper:#1b1822;--line:#403b4b;overflow:clip}
+.case--reggio-projects .rp-light{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.case--reggio-projects .rp-light .case-section-head{grid-column:1/6;display:block;margin:0}
+.case--reggio-projects .rp-light h2{font-size:clamp(3rem,5.7vw,6rem);line-height:1.34}
+.case--reggio-projects .rp-house{grid-column:6/-1}
+.case--reggio-projects .rp-light .rp-credit{grid-column:1/-1}
+.case--reggio-projects .rp-strip{grid-column:1/-1;margin:clamp(56px,7vw,112px) calc(var(--bleed)*-1) 0}
+.case--reggio-projects .rp-strip .case-figure-media{border-radius:0}
+.case--reggio-projects .rp-strip img{max-height:none}
+.case--reggio-projects .rp-strip figcaption{padding-left:var(--bleed);max-width:none}
+
+/* machines */
+.case--reggio-projects .rp-machines{background:#fff;padding-bottom:clamp(56px,7vw,112px)}
+.case--reggio-projects .rp-drawing{max-width:1060px;margin:0 auto clamp(64px,8vw,136px)}
+.case--reggio-projects .rp-drawing img{max-height:none}
+.case--reggio-projects .rp-machines .rp-words{grid-column:1/6;align-self:start}
+.case--reggio-projects .rp-robot{grid-column:6/-1}
+.case--reggio-projects .rp-wings{grid-column:1/9;align-self:end}
+.case--reggio-projects .rp-apart{grid-column:9/-1}
+.case--reggio-projects .rp-apart .case-figure-media{aspect-ratio:1000/1500}
+.case--reggio-projects .rp-apart img{height:100%;object-fit:cover;object-position:50% 0}
+
+/* newspaper */
+.case--reggio-projects .rp-newspaper-grid{align-items:end}
+.case--reggio-projects .rp-critique{grid-column:1/8;max-width:680px}
+.case--reggio-projects .rp-critique .case-figure-media{background:#fff;padding:clamp(12px,2vw,28px)}
+.case--reggio-projects .rp-note{grid-column:8/-1;font-size:clamp(1.15rem,1.5vw,1.5rem);line-height:1.42;max-width:32em}
+
+@media(max-width:1000px){
+.case--reggio-projects .rp-table-text{grid-column:6/-1}
+}
+@media(max-width:760px){
+.case--reggio-projects .rp-open{display:flex;flex-direction:column}
+.case--reggio-projects .rp-open-text{padding-right:var(--edge);gap:32px}
+.case--reggio-projects .case-hero .case-figure-media{min-height:0;flex:none;aspect-ratio:1000/1240}
+.case--reggio-projects .case-hero figcaption{padding-left:var(--edge)}
+.case--reggio-projects :is(.rp-table,.rp-living-grid,.rp-machines-grid,.rp-newspaper-grid){display:flex;flex-direction:column;gap:48px}
+.case--reggio-projects .rp-light{display:block}.case--reggio-projects .rp-light .rp-house{margin-top:28px}
+.case--reggio-projects .rp-table-photo{order:2}
+.case--reggio-projects .rp-terrarium{margin-inline:calc(var(--bleed)*-1)}.case--reggio-projects .rp-terrarium .case-figure-media{border-radius:0}
+.case--reggio-projects .rp-terrarium figcaption{padding-right:var(--edge)}
+.case--reggio-projects :is(.rp-soil,.rp-apart){width:78%;align-self:flex-end}
+.case--reggio-projects .rp-living .rp-words{align-self:auto}
+.case--reggio-projects .rp-words p::before{margin-left:0}
+.case--reggio-projects .rp-ph{margin-left:calc(var(--bleed)*-1)}.case--reggio-projects .rp-ph .case-figure-media{border-radius:0}
+.case--reggio-projects .rp-ph figcaption{padding-inline:var(--edge)}
+.case--reggio-projects .rp-drawing{margin-inline:calc(var(--bleed)*-1 + 8px)}.case--reggio-projects .rp-drawing :is(figcaption,details){margin-inline:calc(var(--edge) - 8px)}
+.case--reggio-projects .rp-strip .case-figure-media{height:150px}.case--reggio-projects .rp-strip img{width:auto;height:100%;max-width:none}
+.case--reggio-projects .rp-strip figcaption{padding-right:var(--edge)}
+}

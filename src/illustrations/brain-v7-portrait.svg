@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2360" viewBox="0 0 640 1180">
+ <rect width="640" height="1180" fill="#232419"/>
+ <rect x="14" y="14" width="612" height="1152" rx="24" fill="none" stroke="#cbd6a0" stroke-width="2" stroke-dasharray="8 8"/>
+ <g fill="none" stroke="#74785a" stroke-width="2">
+  <rect x="96" y="92" width="508" height="192" rx="20"/>
+  <rect x="88" y="496" width="524" height="650" rx="20"/>
+ </g>
+ <g fill="none" stroke="#9aa077" stroke-width="3">
+  <path d="M350 430V486M562 284V486"/>
+  <path d="M222 854V946"/>
+  <path d="M446 854V960"/>
+  <path d="M96 188H44V1035H92"/>
+ </g>
+ <g fill="#9aa077">
+  <path d="M350 496l-9-14h18zM562 496l-9-14h18z"/>
+  <path d="M222 840l-9 14h18zM222 960l-9-14h18z"/>
+  <path d="M446 840l-9 14h18z"/>
+  <path d="M104 1035l-14-9v18z"/>
+ </g>
+ <g font-family="Arial,sans-serif" font-size="28" fill="#f1eedf">
+  <text x="44" y="60" fill="#cbd6a0" letter-spacing="1">PRIVATE NETWORK · TAILSCALE</text>
+  <text x="120" y="136" fill="#cbd6a0">BIG JOBS RUN HERE</text>
+  <rect x="120" y="162" width="222" height="98" rx="16" fill="#383d2a"/>
+  <text x="144" y="224" font-size="36">PC</text>
+  <rect x="358" y="162" width="222" height="98" rx="16" fill="#383d2a"/>
+  <text x="382" y="224" font-size="36">Mac</text>
+  <rect x="180" y="308" width="340" height="122" rx="16" fill="#383d2a"/>
+  <text x="208" y="362" font-size="36">Phone</text>
+  <text x="208" y="404" fill="#bec5a3">Reads and replies</text>
+  <text x="112" y="540" fill="#cbd6a0">HOME SERVER · RASPBERRY PI</text>
+  <rect x="104" y="566" width="236" height="274" rx="16" fill="#383d2a"/>
+  <text x="128" y="608" fill="#cbd6a0">TO ASK</text>
+  <text x="128" y="660" font-size="36">Orca</text>
+  <g fill="#bec5a3">
+   <text x="128" y="714">Claude</text>
+   <text x="128" y="756">Codex</text>
+   <text x="128" y="798">Antigravity</text>
+  </g>
+  <rect x="356" y="566" width="236" height="274" rx="16" fill="#383d2a"/>
+  <text x="380" y="608" fill="#cbd6a0">TO LOOK</text>
+  <text x="380" y="660" font-size="36">Atlas</text>
+  <g fill="#bec5a3">
+   <text x="380" y="714">A read-only</text>
+   <text x="380" y="756">web page</text>
+  </g>
+  <rect x="104" y="960" width="488" height="168" rx="16" fill="#e8ebd8"/>
+  <text x="128" y="1004" fill="#536637">OWNED BY ME</text>
+  <text x="128" y="1054" font-size="36" fill="#25271d">The notes</text>
+  <text x="128" y="1098" fill="#536637">Markdown files in Git</text>
+  <g fill="#cbd6a0">
+   <text x="238" y="920">read and edit</text>
+   <text x="462" y="920">reads only</text>
+   <text transform="translate(78 396) rotate(-90)" text-anchor="middle">finished work</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,81 @@
+.case--papercolor-cal{--pc-ink:#16142a;--pc-white:#eceee7;--pc-blue:#2f57a5;--pc-green:#93a63f;--pc-red:#b2352a;--pc-yellow:#ecd23c;--case-accent:#566318;--case-ground:var(--pc-green);--case-ground-ink:var(--pc-ink)}
+
+/* The fridge door runs to the window edge; the words stand beside it. */
+.case--papercolor-cal .pc-open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-left:0;column-gap:clamp(28px,5vw,96px);margin-top:8px}
+.case--papercolor-cal .pc-open-text{display:flex;flex-direction:column;gap:clamp(28px,3vw,48px)}
+.case--papercolor-cal .case-heading{display:block;padding-block:clamp(12px,2.4vw,40px) 0;margin-bottom:auto}
+.case--papercolor-cal .case-heading h1{font-size:clamp(2.75rem,6.1vw,7.25rem);line-height:1.34}
+.case--papercolor-cal .case-deck{margin-top:clamp(16px,1.8vw,28px);max-width:20ch}
+.case--papercolor-cal .case-story p{font-size:clamp(1.125rem,1.4vw,1.5rem)}
+.case--papercolor-cal .case-hero .case-figure-media{border-radius:0}
+.case--papercolor-cal .case-hero img{object-position:50% 46%}
+.case--papercolor-cal .case-hero figcaption{padding-left:var(--gutter)}
+
+/* The demo takes the colour of the face's date band. */
+.case--papercolor-cal .pc-demo{margin-top:var(--space);padding-inline:0;background:var(--pc-green);color:var(--pc-ink)}
+.case--papercolor-cal .pc-demo[data-band=blue]{background:var(--pc-blue);color:#fff}
+.case--papercolor-cal .pc-demo :focus-visible{outline-color:currentColor}
+.case--papercolor-cal .pc-demo-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(28px,5vw,96px);padding:clamp(48px,6vw,104px) var(--edge)}
+.case--papercolor-cal .pc-demo-text{display:flex;flex-direction:column;gap:clamp(24px,3vw,44px)}
+.case--papercolor-cal .pc-demo h2{font-size:clamp(2.25rem,5vw,5.25rem);line-height:1.34}
+.case--papercolor-cal .pc-buttons{display:flex;flex-wrap:wrap;gap:10px}
+.case--papercolor-cal .pc-buttons .control{min-height:52px;padding-inline:20px;border-width:2px}
+.case--papercolor-cal .pc-buttons .control:hover{background:transparent;text-decoration:underline;text-underline-offset:.25em}
+.case--papercolor-cal .pc-buttons .control:active{background:currentColor}
+.case--papercolor-cal .pc-buttons .control[aria-disabled=true]{border-style:dashed;cursor:default;text-decoration:none}
+.case--papercolor-cal .pc-said{margin-top:16px;max-width:34ch}
+.case--papercolor-cal .pc-said:empty{margin:0}
+.case--papercolor-cal .pc-said.is-spoken{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.case--papercolor-cal .pc-note{margin-top:auto;font-size:16px;max-width:40ch}
+.case--papercolor-cal .pc-device{width:min(100%,520px);justify-self:end;padding:9.5% 11% 13%;background:#dfe4e1;border:3px solid #f7f7f2;border-radius:22px}
+.case--papercolor-cal .pc-face{display:block;width:100%;height:auto;font-family:var(--font);font-weight:700}
+.case--papercolor-cal .pc-face[hidden]{display:none}
+.case--papercolor-cal .pc-big{font-size:33px;letter-spacing:.01em}.case--papercolor-cal .pc-text{font-size:24px}.case--papercolor-cal .pc-small{font-size:18px}
+.case--papercolor-cal .pc-ink{fill:var(--pc-ink)}.case--papercolor-cal .pc-white{fill:var(--pc-white)}.case--papercolor-cal .pc-blue{fill:var(--pc-blue)}.case--papercolor-cal .pc-green{fill:var(--pc-green)}.case--papercolor-cal .pc-red{fill:var(--pc-red)}.case--papercolor-cal .pc-yellow{fill:var(--pc-yellow)}
+/* A short two-step blink stands in for the panel's refresh. */
+.case--papercolor-cal .is-refreshing .pc-face{animation:pc-refresh .5s steps(1)}
+@keyframes pc-refresh{0%{filter:invert(1)}45%{filter:none;opacity:.1}100%{opacity:1}}
+
+/* 24 hours, nearly all of it off */
+.case--papercolor-cal .pc-night{background:var(--pc-ink);color:var(--pc-white);padding:clamp(32px,4vw,64px) var(--edge)}
+.case--papercolor-cal .pc-night h3{font-size:clamp(1.375rem,2vw,2rem)}
+.case--papercolor-cal .pc-strip{margin-block:clamp(20px,2.4vw,36px) 20px}
+.case--papercolor-cal .pc-strip-bar{position:relative;height:clamp(56px,7vw,112px);border-block:1px solid var(--pc-white)}
+.case--papercolor-cal .pc-strip-bar i{position:absolute;inset-block:0;width:5px;background:var(--pc-yellow)}
+.case--papercolor-cal .pc-strip-bar .pc-press{background:var(--pc-white)}
+.case--papercolor-cal .pc-strip-hours{position:relative;height:28px;margin-top:8px;font-size:15px;font-variant-numeric:tabular-nums}
+.case--papercolor-cal .pc-strip-hours span{position:absolute;transform:translateX(-50%)}
+.case--papercolor-cal .pc-strip-hours span:first-child{transform:none}.case--papercolor-cal .pc-strip-hours span:last-child{transform:translateX(-100%)}
+.case--papercolor-cal .pc-night p{max-width:56ch}
+
+.case--papercolor-cal .pc-look{padding-top:var(--space)}
+.case--papercolor-cal .pc-look h2,.case--papercolor-cal .pc-cradle h2{font-size:clamp(1.875rem,3.9vw,3.5rem);line-height:1.34}
+.case--papercolor-cal .pc-look-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start;margin-top:clamp(24px,3vw,48px)}
+.case--papercolor-cal .pc-look .case-figure-media{border-radius:0}
+.case--papercolor-cal .pc-look .case-figure-media img{max-height:none}
+.case--papercolor-cal .pc-inks{list-style:none;margin:0;padding:0;display:grid;align-self:stretch;grid-auto-rows:1fr;margin-bottom:31px}
+.case--papercolor-cal .pc-inks li{display:flex;align-items:end;padding:10px 16px;min-height:52px;font-weight:600}
+.case--papercolor-cal .pc-ink-black{background:var(--pc-ink);color:#fff}.case--papercolor-cal .pc-ink-white{background:var(--pc-white)}.case--papercolor-cal .pc-ink-yellow{background:var(--pc-yellow)}.case--papercolor-cal .pc-ink-red{background:var(--pc-red);color:#fff}.case--papercolor-cal .pc-ink-blue{background:var(--pc-blue);color:#fff}.case--papercolor-cal .pc-ink-green{background:var(--pc-green)}
+
+/* The ground is the render's own background, so the object sits on the page. */
+.case--papercolor-cal .pc-cradle{margin-top:var(--space);padding-block:clamp(48px,6vw,104px) clamp(32px,4vw,64px);background:#f7f4ed}
+.case--papercolor-cal .pc-cradle-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px var(--gap)}
+.case--papercolor-cal .pc-cradle-head p{max-width:36ch}
+.case--papercolor-cal .pc-cradle .case-figure-media img{max-height:none;object-position:top}
+
+@media(max-width:1000px){.case--papercolor-cal .pc-odd{display:none}}
+@media(max-width:760px){
+.case--papercolor-cal .pc-open{display:flex;flex-direction:column;padding-right:0;gap:28px}
+.case--papercolor-cal .pc-open-text{display:contents}
+.case--papercolor-cal .pc-open-text>*{margin-inline:var(--gutter)}
+.case--papercolor-cal .case-heading{order:-1;margin-bottom:0}
+.case--papercolor-cal .pc-demo-grid{display:flex;flex-direction:column;gap:28px}
+.case--papercolor-cal .pc-demo-text{display:contents}
+.case--papercolor-cal .pc-demo h2{order:-3}.case--papercolor-cal .pc-device{order:-2;justify-self:auto;width:100%;border-radius:16px}.case--papercolor-cal .needs-script{order:-1}
+.case--papercolor-cal .pc-look-grid{grid-template-columns:1fr;gap:20px}
+.case--papercolor-cal .pc-inks{grid-template-columns:repeat(3,1fr);margin:0}
+.case--papercolor-cal .pc-buttons{display:grid;grid-template-columns:repeat(3,1fr)}.case--papercolor-cal .pc-buttons .control{padding-inline:6px}
+/* Close in on the object: the render's own small labels would be unreadable here, and the text above repeats them. */
+.case--papercolor-cal .pc-cradle .case-figure-media{--ratio:1250/770}
+.case--papercolor-cal .pc-cradle .case-figure-media img{width:128%;max-width:none;height:auto;margin:-8.8% 0 0 -14%}
+}

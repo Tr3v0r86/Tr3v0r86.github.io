@@ -2,11 +2,12 @@ import {readFile,writeFile,mkdir,cp,rm,readdir,stat} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import sharp from 'sharp';
-import {searchMetadata} from '../src/seo.mjs';
-import {renderHome,renderCase,renderAbout,render404,escape} from '../src/templates.mjs';
+import {curated,checkCuration} from '../src/curation.mjs';
+import {pageFiles,pageSlugs} from '../src/pages.mjs';
+import {renderHome,renderWork,renderCase,renderAbout,render404} from '../src/templates.mjs';
 import about from '../content/about.json' with {type:'json'};
 export const root=path.resolve(fileURLToPath(new URL('..',import.meta.url)));
-const statuses=new Set(['Live web app','Live school platform','Open-source prototype','Educational practice','In development','Hardware/software prototype','Public source','Ongoing experiments','Internal working tool']);
+const statuses=new Set(['Live web app','Live school platform','Open-source prototype','Educational practice','In development','Hardware/software prototype','Public source','Ongoing experiments','Internal working tool','Concept']);
 function fail(context,message){throw new Error(`${context}: ${message}`);}
 const str=(value,context)=>{if(typeof value!=='string'||!value.trim())fail(context,'must be a non-empty string');};
 const keys=(value,allowed,context)=>{for(const key of Object.keys(value))if(!allowed.includes(key))fail(context+'.'+key,'unknown/private field must not enter public catalog');};
@@ -48,7 +49,7 @@ export function validateCatalog(catalog){
   media(p.cover,ctx+'.cover');if(p.collectionCover)media(p.collectionCover,ctx+'.collectionCover');if([p.cover,p.collectionCover].some(m=>m?.poster))fail(ctx+'.cover','video belongs in the gallery');p.gallery.forEach((m,i)=>media(m,ctx+'.gallery['+i+']'));
   if(new Set([p.cover.src,...p.gallery.map(m=>m.src)]).size<2)fail(ctx+'.gallery','must contain a distinct view');
   if(!Array.isArray(p.links))fail(ctx+'.links','array required');p.links.forEach((l,i)=>link(l,ctx+'.links['+i+']'));
-  const allowed=new Set(['slug','title','descriptor','status','role','order','featured','summary','cover','collectionCover','collectionFrame','collectionTint','gallery','links','dateLabel']);for(const k of Object.keys(p))if(!allowed.has(k))fail(ctx+'.'+k,'unknown/private field must not enter public catalog');
+  const allowed=new Set(['slug','title','descriptor','status','role','order','featured','summary','cover','collectionCover','collectionFrame','collectionTint','gallery','links','dateLabel','tier','layout','categories','related']);for(const k of Object.keys(p))if(!allowed.has(k))fail(ctx+'.'+k,'unknown/private field must not enter public catalog');
   if(p.collectionFrame!==undefined&&!['photo','screen'].includes(p.collectionFrame))fail(ctx+'.collectionFrame','must be photo or screen');
   if(p.collectionTint!==undefined&&!['sea','persimmon','cobalt','plum','chartreuse','sky'].includes(p.collectionTint))fail(ctx+'.collectionTint','must be sea, persimmon, cobalt, plum, chartreuse or sky');
   if(p.collectionFrame==='screen'&&p.collectionTint===undefined)fail(ctx+'.collectionTint','required when collectionFrame is screen');
@@ -56,8 +57,9 @@ export function validateCatalog(catalog){
   if(p.slug==='learning-and-making'&&(p.dateLabel||p.links.some(l=>l.href!=='https://specifics.trevorcardozo.com/')||/\belc\b|tauquil|payal|bangkok|elc\.ac\.th/i.test(JSON.stringify(p))))fail(ctx,'school case must remain anonymous and undated');
  }
  if(catalog.expectedSlugs.length!==ids.size||catalog.expectedSlugs.some(id=>!ids.has(id)))fail('catalog','release slug manifest differs from projects');
+ checkCuration(catalog.projects,fail);
  if(!catalog.projects.some(p=>p.featured))fail('catalog','at least one featured project required');
- return [...catalog.projects].sort((a,b)=>a.order-b.order);
+ return curated(catalog.projects);
 }
 export async function verifyMedia(projects,publicDir=path.join(root,'public')){
  const seen=new Set();for(const p of projects)for(const m of [p.cover,...(p.collectionCover?[p.collectionCover]:[]),...p.gallery])for(const item of [{src:m.poster||m.src,width:m.width,height:m.height},...(m.variants||[])]){
@@ -67,22 +69,20 @@ export async function verifyMedia(projects,publicDir=path.join(root,'public')){
 }
 export async function build(){
  let catalog;try{catalog=JSON.parse(await readFile(path.join(root,'content/projects.json'),'utf8'));}catch(err){fail('catalog','cannot read/parse content/projects.json: '+err.message);}
- const projects=validateCatalog(catalog);for(const p of projects)for(const m of p.gallery)if(m.poster)await stat(path.join(root,'public',m.src.slice(1))).catch(()=>fail(p.slug,m.src+' missing video'));await verifyMedia([...projects,{slug:'about',cover:about.portrait,gallery:[]}]);
+ const projects=validateCatalog(catalog);for(const slug of pageSlugs())if(!projects.some(p=>p.slug===slug))fail('src/pages/'+slug+'.mjs','no project with this slug in the catalog');
+ for(const p of projects)for(const m of p.gallery)if(m.poster)await stat(path.join(root,'public',m.src.slice(1))).catch(()=>fail(p.slug,m.src+' missing video'));await verifyMedia([...projects,{slug:'about',cover:about.portrait,gallery:[]}]);
  const publicDir=path.join(root,'public');if((await readFile(path.join(publicDir,'CNAME'),'utf8')).trim()!=='trevorcardozo.com')fail('CNAME','must remain trevorcardozo.com');
  if((await readdir(publicDir)).includes('turnkeep'))fail('public','must not shadow the existing Turnkeep project');
- const dest=path.join(root,'dist');await rm(dest,{recursive:true,force:true});await mkdir(dest,{recursive:true});await cp(publicDir,dest,{recursive:true});await mkdir(path.join(dest,'assets'),{recursive:true});
- for(const f of ['styles.css','collection.js','moss.css','moss.js'])await cp(path.join(root,'src',f),path.join(dest,'assets',f));
+ // DIST lets several people build side by side. Releases use dist/.
+ const dest=path.resolve(root,process.env.DIST||'dist');if(dest===root||root.startsWith(dest+path.sep)||dest===publicDir)fail('DIST','must be its own folder');await rm(dest,{recursive:true,force:true});await mkdir(dest,{recursive:true});await cp(publicDir,dest,{recursive:true});await mkdir(path.join(dest,'assets'),{recursive:true});
+ // Every stylesheet and script in src/ and src/pages/ is served from /assets/. Pages link only the ones they use.
+ for(const [dir,files] of [['src',await readdir(path.join(root,'src'))],['src/pages',pageFiles]])for(const f of files)if(/\.(css|js)$/.test(f)){
+  const target=path.join(dest,'assets',f);if(await stat(target).catch(()=>null))fail('assets',f+' exists in both src/ and src/pages/');await cp(path.join(root,dir,f),target);}
  await writeFile(path.join(dest,'index.html'),renderHome(projects));await writeFile(path.join(dest,'404.html'),render404());
- await mkdir(path.join(dest,'about'),{recursive:true});await writeFile(path.join(dest,'about/index.html'),renderAbout());
- for(const p of projects){const dir=path.join(dest,'work',p.slug);await mkdir(dir,{recursive:true});let html=renderCase(p,projects);
-  if(p.slug==='pocketframe'){
-   const url='https://trevorcardozo.com/work/pocketframe/';
-   const seo=searchMetadata({title:'Pocketframe · Trevor Cardozo',description:p.summary,path:'/work/pocketframe/',cover:p.cover});
-   const metadata=`<title>${escape(seo.title)}</title><meta name="description" content="${escape(seo.description)}"><meta name="robots" content="${seo.robots}"><link rel="canonical" href="${url}"><meta property="og:title" content="${escape(seo.title)}"><meta property="og:description" content="${escape(seo.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="https://trevorcardozo.com${p.cover.src}"><script type="application/ld+json">${seo.jsonLd}</script>`;
-   html=(await readFile(path.join(root,'content/pocketframe.html'),'utf8')).replace('<!-- PROJECT_METADATA -->',metadata);
-  }
-  await writeFile(path.join(dir,'index.html'),html);}
- await writeFile(path.join(dest,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/','/about/',...projects.map(p=>'/work/'+p.slug+'/')].map(p=>`<url><loc>https://trevorcardozo.com${escape(p)}</loc></url>`).join('')}</urlset>`);
+ await mkdir(path.join(dest,'about'),{recursive:true});await writeFile(path.join(dest,'about/index.html'),renderAbout(projects));
+ await mkdir(path.join(dest,'work'),{recursive:true});await writeFile(path.join(dest,'work/index.html'),renderWork(projects));
+ for(const p of projects){const dir=path.join(dest,'work',p.slug);await mkdir(dir,{recursive:true});await writeFile(path.join(dir,'index.html'),renderCase(p,projects));}
+ await writeFile(path.join(dest,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/','/work/','/about/',...projects.map(p=>'/work/'+p.slug+'/')].map(p=>`<url><loc>https://trevorcardozo.com${escape(p)}</loc></url>`).join('')}</urlset>`);
  await writeFile(path.join(dest,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: https://trevorcardozo.com/sitemap.xml\n');await writeFile(path.join(dest,'.nojekyll'),'');
  const allowed=new Set(['media','fonts','assets','work','about','prototypes','shadesofbkk','index.html','404.html','favicon.svg','favicon.png','apple-touch-icon.png','icon-credits.txt','CNAME','robots.txt','sitemap.xml','.nojekyll']);for(const name of await readdir(dest))if(!allowed.has(name))fail('artifact','unapproved output '+name);
  console.log(`Built ${projects.length} cases. Media decoded, content validated, Turnkeep route preserved.`);

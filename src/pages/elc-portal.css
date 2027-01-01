@@ -1,0 +1,102 @@
+/* Aubergine, cream and one brick red, taken from the version 2 app. */
+.case--elc-portal{--case-accent:#a33a31;--case-ground:#2f2249;--case-ground-ink:#f6f3ea;--pp-violet:#6d5290;--pp-lilac:#e8e1ef;--pp-cream:#f6f3ea;--pp-rule:#d6d0c1;--pp-dim:#5d5866}
+.case--elc-portal .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.case--elc-portal .case-hero .case-figure-media{background:#cdbfde}
+.case--elc-portal .case-split{align-items:stretch}
+.case--elc-portal .case-split-text{align-content:space-between;padding-bottom:30px}
+.case--elc-portal .case-split .case-story p{font-size:clamp(1.2rem,1.75vw,1.875rem);line-height:1.38}
+
+/* the sample week */
+.case--elc-portal .pp-week .case-section-head p{color:#d9d0e6}
+.case--elc-portal .pp-app{background:var(--pp-cream);color:#221b33;border-top:5px solid #8d72b0;border-radius:3px}
+.case--elc-portal .pp-app>*{padding-inline:clamp(16px,2.6vw,40px)}
+.case--elc-portal .pp-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;padding-block:18px;border-bottom:1px solid var(--pp-rule);font-size:15px;color:var(--pp-dim)}
+.case--elc-portal .pp-name{font:600 20px/1.2 var(--font);letter-spacing:-.02em;color:#2f2249}
+.case--elc-portal .pp-filter{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding-block:22px 0}
+.case--elc-portal .pp-app .control[aria-pressed=true]{background:#2f2249;border-color:#2f2249;color:var(--pp-cream)}
+.case--elc-portal .pp-app .control{border-color:#8a8194}
+.case--elc-portal .pp-app :is(button):focus-visible{outline-color:var(--case-accent)}
+.case--elc-portal .pp-days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding-block:22px 0}
+.case--elc-portal .pp-day{display:flex;flex-direction:column;gap:8px;min-height:176px;padding:12px 14px 16px;text-align:left;background:#fdfcf8;color:inherit;border:1px solid var(--pp-rule);border-top:4px solid var(--pp-rule);border-radius:4px;font:500 16px/1.3 var(--font);cursor:pointer;transition:background .15s}
+.case--elc-portal .pp-day:hover{background:#f3eef7}
+.case--elc-portal .pp-day[aria-pressed=true]{background:var(--pp-lilac);border-color:var(--pp-violet)}
+.case--elc-portal .pp-day-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:8px;border-bottom:1px solid var(--pp-rule)}
+.case--elc-portal .pp-day-head strong{font:500 28px/1 var(--font)}
+.case--elc-portal .pp-day-event:not([hidden]){display:block;padding-left:16px;text-indent:-16px;overflow-wrap:break-word}
+.case--elc-portal .pp-day-none{color:var(--pp-dim);font-weight:400}
+.case--elc-portal .pp-mark{display:inline-block;width:9px;height:9px;margin-right:7px;text-indent:0;background:var(--pp-violet);border-radius:50%}
+.case--elc-portal .pp-mark--children{background:#8a6420;border-radius:0;transform:rotate(45deg) scale(.86)}
+.case--elc-portal .pp-mark--closed{background:transparent;border:2px solid #3f6f43}
+.case--elc-portal .pp-below{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(24px,4vw,64px);padding-block:30px clamp(28px,3vw,44px);font-size:17px}
+.case--elc-portal .pp-below h3{font-weight:500;font-size:clamp(1.5rem,2.2vw,2rem);padding-bottom:12px;border-bottom:1px solid #221b33}
+.case--elc-portal .pp-detail ul{list-style:none;margin:0;padding:0}
+.case--elc-portal .pp-detail li{padding-block:14px;border-bottom:1px solid var(--pp-rule)}
+.case--elc-portal .pp-detail li:last-child{border:0}
+.case--elc-portal .pp-event{font-weight:650;font-size:19px;line-height:1.3}
+.case--elc-portal .pp-where{color:var(--case-accent);font-weight:500}
+.case--elc-portal .pp-for{color:var(--pp-dim);font-size:15px;margin-top:4px}
+.case--elc-portal .pp-signup .pp-event{padding-top:14px}
+.case--elc-portal .pp-none{padding-top:14px;color:var(--pp-dim)}
+.case--elc-portal .pp-go{margin-top:16px;background:var(--pp-violet);border-color:var(--pp-violet)!important;color:#fff}
+.case--elc-portal .pp-go:hover{background:#573f76}
+/* Without the script every day is listed, so give the list room. */
+.case--elc-portal .pp-app:not(.is-live) .pp-below{grid-template-columns:minmax(0,1fr)}
+.case--elc-portal .pp-app:not(.is-live) .pp-detail{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 32px}
+/* Holds the height of the busiest day so choosing one does not move the page. */
+.case--elc-portal .pp-app.is-live .pp-detail{min-height:325px}
+
+/* two versions */
+.case--elc-portal .pp-versions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);border-top:1px solid var(--ink)}
+.case--elc-portal .pp-version{display:grid;gap:28px var(--gap);padding-top:20px;align-items:start;align-content:start}
+.case--elc-portal .pp-version--live{padding-right:clamp(20px,3vw,48px)}
+.case--elc-portal .pp-version--next{grid-template-columns:repeat(2,minmax(0,1fr));padding-left:clamp(20px,3vw,48px);border-left:1px solid var(--ink)}
+.case--elc-portal .pp-version--next .pp-version-text{grid-column:1/-1}
+.case--elc-portal .pp-version h3{font-size:clamp(1.625rem,2.5vw,2.375rem)}
+.case--elc-portal .pp-state{font-weight:650;margin-top:6px;color:#2d6336}
+.case--elc-portal .pp-version--next .pp-state{color:var(--case-accent)}
+.case--elc-portal .pp-version-text{min-height:9.5em}
+.case--elc-portal .pp-version-text p:last-child{max-width:36em;margin-top:4px}
+.case--elc-portal .pp-version .case-figure-media img{max-height:none}
+.case--elc-portal .pp-version .case-figure-media{border:1px solid var(--pp-rule);border-radius:10px}
+
+/* staff side */
+.case--elc-portal .pp-staff{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:start}
+.case--elc-portal .pp-editor{grid-column:1/9}
+.case--elc-portal .pp-editor .case-figure-media{border:1px solid var(--pp-rule)}
+.case--elc-portal .pp-steps{grid-column:9/-1;list-style:none;margin:0;padding:0 0 0 clamp(4px,1vw,20px)}
+.case--elc-portal .pp-steps>li{position:relative;padding:0 0 30px 34px;border-left:2px solid var(--pp-violet)}
+.case--elc-portal .pp-steps>li::before{content:"";position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--pp-violet)}
+.case--elc-portal .pp-steps>li:last-child{border-color:transparent;padding-bottom:0}
+.case--elc-portal .pp-steps>li:last-child::before{background:var(--pp-violet)}
+.case--elc-portal .pp-steps h3{font-size:1.5rem;margin-bottom:6px}
+.case--elc-portal .pp-both ul{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;margin:12px 0 0;padding:0}
+.case--elc-portal .pp-both li{padding:14px;background:#2f2249;color:var(--pp-cream);border-radius:3px;font-weight:500;line-height:1.3}
+
+@media(max-width:1000px){
+.case--elc-portal .pp-days{grid-template-columns:repeat(3,minmax(0,1fr))}
+.case--elc-portal .pp-day{min-height:140px}
+.case--elc-portal .pp-editor,.case--elc-portal .pp-steps{grid-column:1/-1}
+.case--elc-portal .pp-steps{margin-top:36px}
+}
+@media(max-width:760px){
+.case--elc-portal .pp-week{padding-inline:0}
+.case--elc-portal .pp-week .case-section-head{padding-inline:var(--gutter)}
+.case--elc-portal .pp-app{border-radius:0}
+.case--elc-portal .pp-app>:not(.pp-days){padding-inline:var(--gutter)}
+.case--elc-portal .pp-app .case-choices{display:grid;grid-template-columns:1fr 1fr;width:100%}
+.case--elc-portal .pp-app .control{padding-inline:10px}
+.case--elc-portal .pp-days{grid-template-columns:minmax(0,1fr);gap:0;padding-inline:0;margin-top:22px}
+.case--elc-portal .pp-day{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:2px 14px;min-height:56px;padding:12px var(--gutter);border-width:1px 0 0 5px;border-left-color:transparent;border-radius:0;align-items:start}
+.case--elc-portal .pp-day>:not(.pp-day-head){grid-column:2}
+.case--elc-portal .pp-day-head{border:0;padding:0;grid-row:1/4;justify-content:flex-start;gap:10px}
+.case--elc-portal .pp-day-head span{min-width:2.3rem}
+.case--elc-portal .pp-day-head strong{font-size:22px}
+.case--elc-portal .pp-day:focus-visible{outline-offset:-3px}
+.case--elc-portal .pp-below{grid-template-columns:minmax(0,1fr);border-top:1px solid var(--pp-rule)}
+.case--elc-portal .pp-app.is-live .pp-detail{min-height:0}
+.case--elc-portal .pp-versions{grid-template-columns:minmax(0,1fr)}
+.case--elc-portal .pp-version{padding-inline:0!important;border-left:0!important}
+.case--elc-portal .pp-version--next{margin-top:44px;border-top:1px solid var(--ink);column-gap:14px}
+.case--elc-portal .pp-version--live .case-figure{max-width:300px}
+.case--elc-portal .pp-version-text{min-height:0}
+}
